@@ -1,0 +1,547 @@
+=== ad-exchange ===
+
+Home / Glossary / Ad Exchange
+
+What Is an Ad Exchange?
+
+An ad exchange is a digital marketplace where publishers' ad impressions are bought and sold through real-time auctions. It connects supply from publishers with demand from advertisers, agencies and DSPs.
+
+For publishers and apps
+
+Earn more from every ad slot
+
+Adster helps publishers and app developers sell their ad space to more buyers and earn more per impression.
+
+Publishers report 50%+ average revenue uplift
+
+SDKs for Android, iOS, web and Unity
+
+10+ DSP integrations with AI-tuned floors
+
+Ad exchanges explained: how an ad exchange works, ad exchange vs ad network vs SSP, a worked example, metrics to track and mistakes to avoid.
+
+=== ad-mediation ===
+
+Home / Glossary / Ad Mediation
+
+What Is Ad Mediation?
+
+Ad mediation is software inside a mobile app that manages many ad networks at once and picks the best-paying ad for each impression. It lets app developers earn more without coding each network by hand.
+
+SDKs for Android, iOS, web, and Unity
+
+Ad mediation explained for app developers: how mediation platforms work, waterfall vs bidding, a worked example, metrics and mistakes to avoid.
+
+=== ad-network ===
+
+Home / Glossary / Ad Network
+
+What Is an Ad Network?
+
+An ad network is a company that collects ad space from many publishers and sells it to advertisers in packages, acting as a middleman between the two.
+
+Ad networks explained: what they do, how they work for publishers and advertisers, ad network vs ad exchange, a worked example and mistakes to avoid.
+
+=== ad-placement ===
+
+Home / Glossary / Ad Placement
+
+What Is Ad Placement?
+
+Ad placement is where an ad appears on a page, app screen, or video, such as above the fold, in a feed, between game levels or before a video. It decides how often ads are seen and what buyers pay.
+
+Ad placement explained for publishers and app developers: the main placement types, how placement affects revenue, a worked example and mistakes to avoid.
+
+=== ad-tech ===
+
+Home / Glossary / Ad Tech
+
+What Is Ad Tech?
+
+Ad tech, short for advertising technology, is the software that advertisers, agencies and publishers use to buy, sell, serve, target, and measure digital ads.
+
+Ad tech explained: the main platforms in the advertising technology stack, how they connect, a worked example and mistakes to avoid.
+
+=== ads-txt ===
+
+Home / Glossary / Ads.txt
+
+What Is Ads.txt?
+
+Ads.txt is a public text file on a publisher's domain that lists every company allowed to sell its ad space. Buyers check it before bidding, so ads.txt protects publishers and advertisers from fake inventory.
+
+Ads.txt explained for publishers: what the file does, its line format, how to set it up, app-ads.txt, a worked example and mistakes to avoid.
+
+=== amazon-dsp ===
+
+Home / Glossary / Amazon DSP
+
+What Is Amazon DSP?
+
+Amazon DSP is Amazon's demand-side platform. It lets advertisers buy display, video, audio and streaming TV ads programmatically, on and off Amazon, using Amazon's shopping data to target audiences.
+
+Run programmatic under your own brand
+
+Adster DSP is a white-label DSP for agencies, with Google, Meta and programmatic in one login.
+
+Fees of 10%, 8% or 6% of spend by tier
+
+No setup fee and no monthly minimum
+
+Log-level reporting on every tier
+
+Amazon DSP explained: what it is, how it works, Amazon shopper data, Amazon DSP vs Sponsored Ads, a worked example and mistakes to avoid.
+
+=== audience-targeting ===
+
+Home / Glossary / Audience Targeting
+
+What Is Audience Targeting?
+
+Audience targeting is showing ads to people based on who they are or what they do, such as their interests, behavior, location or past visits. The ad follows the person across sites, apps and screens.
+
+Audience targeting explained: the main types, how it works in programmatic, a worked example, metrics to track and mistakes to avoid.
+
+=== banner-ads ===
+
+Home / Glossary / Banner Ads
+
+What Are Banner Ads?
+
+Banner ads are rectangular image or animated ads shown in set spaces on websites and apps, usually at the top, side or bottom of a page or inside content.
+
+Banner ads explained: what they are, the most common banner sizes, how they are bought and priced, a worked example and mistakes to avoid.
+
+=== connected-tv ===
+
+Home / Glossary / Connected TV (CTV)
+
+What Is Connected TV (CTV)?
+
+Connected TV (CTV) is any television connected to the internet to stream content, through a smart TV, streaming stick or game console. CTV advertising places video ads inside that streamed content.
+
+Connected TV (CTV) explained for advertisers: how CTV ads are bought, the main formats, a worked example, metrics to track and mistakes to avoid.
+
+=== content-monetization ===
+
+Home / Glossary / Content Monetization
+
+What Is Content Monetization?
+
+Content monetization is earning money from content, such as articles, videos, apps or games, through ads, subscriptions, sponsorships, affiliate links, or a mix of these.
+
+Content monetization explained for publishers: the main revenue models, how ad monetization works, a worked example and mistakes to avoid.
+
+=== contextual-targeting ===
+
+Home / Glossary / Contextual Targeting
+
+What Is Contextual Targeting?
+
+Contextual targeting places ads based on the content someone is viewing, such as showing running shoe ads on a marathon training article. It works without personal tracking data, which makes it privacy-friendly.
+
+Contextual targeting explained: how contextual advertising works without cookies, contextual vs behavioral targeting, a worked example and mistakes to avoid.
+
+=== cpa ===
+
+Home / Glossary / CPA
+
+What Is CPA in Advertising?
+
+CPA, or cost per acquisition, is what an advertiser pays for each conversion, such as a sale, sign-up, install or lead. It is ad spend divided by the number of conversions.
+
+CPA explained: what cost per acquisition means, the CPA formula, CPA vs CPC vs CPM, a worked example, what moves it and mistakes to avoid.
+
+=== cpc ===
+
+Home / Glossary / CPC
+
+What Is CPC in Advertising?
+
+CPC, or cost per click, is what an advertiser pays each time someone clicks an ad. It is ad spend divided by the number of clicks.
+
+CPC explained: what cost per click means, the CPC formula, CPC vs CPM and CPA, a worked example, what moves it and mistakes to avoid.
+
+=== cpm ===
+
+Home / Glossary / CPM
+
+What Is CPM in Advertising?
+
+CPM, or cost per mille, is the price an advertiser pays for 1,000 ad impressions. Mille is Latin for thousand. CPM is the main pricing unit in display, video and programmatic advertising.
+
+CPM explained: what cost per mille means, the CPM formula, CPM vs CPC vs eCPM, a worked example, metrics to track and mistakes to avoid.
+
+=== cpv ===
+
+Home / Glossary / CPV
+
+What Is CPV in Advertising?
+
+CPV, or cost per view, is what an advertiser pays each time a video ad is viewed. It is video ad spend divided by the number of views.
+
+CPV explained: what cost per view means, how a view is counted, CPV vs CPM and CPCV, a worked example and mistakes to avoid.
+
+=== ctr ===
+
+Home / Glossary / CTR
+
+What Is CTR in Advertising?
+
+CTR, or click-through rate, is the share of people who click an ad after seeing it. It is clicks divided by impressions, shown as a percentage.
+
+CTR explained: what click-through rate means, the CTR formula, typical benchmarks by format, a worked example and mistakes to avoid.
+
+=== customer-data-platform ===
+
+Home / Glossary / Customer Data Platform
+
+What Is a Customer Data Platform (CDP)?
+
+A customer data platform, or CDP, is software that collects first-party customer data from every source, joins it into one profile per person, and makes those profiles available to marketing, ads and analytics tools.
+
+For retailers and marketplaces
+
+Launch your own retail media business
+
+Adster's white-label Retail Media Platform lets marketplaces and retailers sell ads on their own app and site.
+
+Sponsored listings, banners, video and brand stores
+
+Runs under your brand
+
+One partner across buy side, sell side and retail media
+
+Customer data platform explained: what a CDP does, CDP vs DMP vs CRM, how CDPs power ads and retail media, a worked example and mistakes to avoid.
+
+=== demand-side-platform ===
+
+Home / Glossary / Demand-Side Platform (DSP)
+
+What Is a Demand-Side Platform (DSP)?
+
+A demand-side platform, or DSP, is software that advertisers and agencies use to buy ad impressions automatically across many sites, apps and streaming services. It bids on each impression in real time based on targeting and budget.
+
+Demand-side platforms explained for agencies and brands: what a DSP does, DSP vs SSP, self-serve vs managed, a worked example and mistakes to avoid.
+
+=== display-advertising ===
+
+Home / Glossary / Display Advertising
+
+What Is Display Advertising?
+
+Display advertising is visual advertising on websites and apps, such as banners, images, rich media and native units, shown in set ad spaces next to content.
+
+Display advertising explained: what it is, banner, native and rich media formats, how display ads are bought, a worked example and mistakes to avoid.
+
+=== dv360 ===
+
+Home / Glossary / DV360
+
+What Is DV360?
+
+DV360, or Display & Video 360, is Google's enterprise demand-side platform. It is part of Google Marketing Platform and lets agencies and brands buy display, video, audio and CTV programmatically, including YouTube.
+
+DV360 explained: what Google Display & Video 360 is, how it works, YouTube and exchange access, DV360 vs Google Ads, and mistakes to avoid.
+
+=== ecpm ===
+
+Home / Glossary / eCPM
+
+What Is eCPM? Formula and Meaning
+
+eCPM, or effective cost per mille, is the revenue or cost for every 1,000 ad impressions, no matter how the ad was actually sold. It puts CPM, CPC and CPA deals on one scale so they can be compared.
+
+eCPM explained for publishers and app developers: the formula, how it differs from CPM and RPM, a worked example and ways to raise it.
+
+=== fill-rate ===
+
+Home / Glossary / Fill Rate
+
+What Is Fill Rate in Advertising?
+
+Fill rate is the share of ad requests that actually get an ad. It is calculated as impressions served divided by ad requests, and it shows how much of your ad space is turning into revenue.
+
+Fill rate explained for publishers and app developers: the formula, what a low fill rate means, a worked example, metrics and mistakes to avoid.
+
+=== google-ad-manager ===
+
+Home / Glossary / Google Ad Manager (GAM)
+
+What Is Google Ad Manager (GAM)?
+
+Google Ad Manager (GAM) is Google's ad server for publishers. It decides which ad fills each slot on a site or app, choosing between direct deals, Google's Ad Exchange (AdX) and other demand.
+
+Google Ad Manager explained for publishers: what GAM does, how it picks ads, how it differs from AdSense, MCM access and mistakes to avoid.
+
+=== google-admob ===
+
+Home / Glossary / Google AdMob
+
+What Is Google AdMob?
+
+Google AdMob is Google's platform for earning money from mobile apps. App developers add its SDK to show ads from Google and other networks, and use its mediation tools to fill more ad requests.
+
+Google AdMob explained for app developers: ad formats, how mediation works, a worked example, metrics to track and mistakes to avoid.
+
+=== google-adsense ===
+
+Home / Glossary / Google AdSense
+
+What Is Google AdSense?
+
+Google AdSense is Google's ad program for website owners. It places ads on your pages automatically, sells them to advertisers through Google, and pays you a share of the revenue.
+
+Google AdSense explained: how it works, how publishers get paid, AdSense vs Ad Manager and AdMob, a worked example and mistakes to avoid.
+
+=== google-display-network ===
+
+Home / Glossary / Google Display Network
+
+What Is the Google Display Network?
+
+The Google Display Network, or GDN, is the network of websites, apps and Google properties where display ads bought through Google Ads can appear. Google says it reaches over 90% of internet users.
+
+Google Display Network explained: what the GDN is, how ads reach its sites and apps, targeting options, GDN vs DV360, and mistakes to avoid.
+
+=== header-bidding ===
+
+Home / Glossary / Header Bidding
+
+What Is Header Bidding?
+
+Header bidding is a way for publishers to offer each ad impression to many buyers at the same moment, before the ad server makes its final call. More bidders compete, so the publisher usually earns more per impression.
+
+Header bidding explained for publishers: how the auction works, client side vs server side, a worked example, metrics to track and mistakes to avoid.
+
+=== interstitial-ad ===
+
+Home / Glossary / Interstitial Ad
+
+What Is an Interstitial Ad?
+
+An interstitial ad is a full-screen ad that appears at a natural break in an app or website, such as between game levels or screens, and covers the content until the user closes it.
+
+Interstitial ads explained for app and web publishers: how they work, where to place them, a worked example, metrics and mistakes to avoid.
+
+=== media-buying ===
+
+Home / Glossary / Media Buying
+
+What Is Media Buying?
+
+Media buying is the work of purchasing ad space and time across channels, such as websites, apps, TV, radio and social, at the right price to reach a target audience.
+
+Media buying explained: what media buyers do, direct vs programmatic buying, pricing models, a worked example and mistakes to avoid.
+
+=== multiple-customer-management ===
+
+Home / Glossary / Google MCM
+
+What Is Google MCM (Multiple Customer Management)?
+
+Multiple Customer Management, or MCM, is a Google Ad Manager program that lets an approved partner manage and sell ad inventory on behalf of other publishers. It opens Google AdX demand to publishers who could not reach it alone.
+
+Google MCM explained for publishers: how Multiple Customer Management works, MCM partners, Manage Account vs Manage Inventory and mistakes to avoid.
+
+=== native-advertising ===
+
+Home / Glossary / Native Advertising
+
+What Is Native Advertising?
+
+Native advertising is paid advertising that matches the look and feel of the content around it, such as an article card in a news feed or a sponsored listing, while still being labeled as an ad.
+
+Native advertising explained: how native ads work, the main formats, a worked example, metrics to track and mistakes to avoid.
+
+=== offerwall ===
+
+Home / Glossary / Offerwall
+
+What Is an Offerwall?
+
+An offerwall is an in-app page that lists tasks, such as installing an app, reaching a game level or completing a survey, that users can finish to earn in-app currency or rewards.
+
+Offerwall explained: how offerwalls work in apps and games, how publishers earn, offerwall vs rewarded video, a worked example and mistakes to avoid.
+
+=== onsite-vs-offsite-retail-media ===
+
+Home / Glossary / Onsite vs Offsite Retail Media
+
+Onsite vs Offsite Retail Media: What Is the Difference?
+
+Onsite retail media runs ads on a retailer's own site and app, such as sponsored listings. Offsite retail media uses the retailer's shopper data to reach people on other sites, social media and streaming TV.
+
+Onsite vs offsite retail media explained for retailers and marketplaces: how each works, ad formats, a worked example, metrics and mistakes to avoid.
+
+=== price-floor ===
+
+Home / Glossary / Price Floor
+
+What Is a Price Floor in Advertising?
+
+A price floor is the lowest price a publisher will accept for an ad impression. Bids below the floor are rejected, which protects the value of ad space but can leave impressions unsold if set too high.
+
+Price floors explained for publishers: hard vs soft vs dynamic floors, how floors affect revenue and fill, a worked example and mistakes to avoid.
+
+=== private-marketplace ===
+
+Home / Glossary / Private Marketplace (PMP)
+
+What Is a Private Marketplace (PMP)?
+
+A private marketplace, or PMP, is an invite-only programmatic auction where a publisher offers selected inventory to chosen buyers. It uses real-time bidding, with more control over who buys and at what price.
+
+Private marketplaces explained: how PMP deals work, PMP vs open auction vs programmatic guaranteed, a worked example, metrics and mistakes to avoid.
+
+=== programmatic-advertising ===
+
+Home / Glossary / Programmatic Advertising
+
+What Is Programmatic Advertising?
+
+Programmatic advertising is the automated buying and selling of digital ad space through software, where every impression is priced and sold in milliseconds, without manual insertion orders.
+
+Programmatic advertising explained: how real-time bidding works, the main deal types, a worked example, metrics to track and mistakes to avoid.
+
+=== programmatic-guaranteed ===
+
+Home / Glossary / Programmatic Guaranteed (PG)
+
+What Is Programmatic Guaranteed (PG)?
+
+Programmatic guaranteed, or PG, is a deal where a buyer and publisher agree a fixed price and a fixed number of impressions in advance, then serve them through programmatic pipes. It combines a direct deal's certainty with programmatic delivery.
+
+Programmatic guaranteed explained: how PG deals work, PG vs PMP vs preferred deals, a worked example for agencies, metrics and mistakes to avoid.
+
+=== real-time-bidding ===
+
+Home / Glossary / Real-Time Bidding (RTB)
+
+What Is Real-Time Bidding (RTB)?
+
+Real-time bidding, or RTB, is the instant auction that decides which ad appears in an ad slot. Buyers bid on each impression in milliseconds, while the page or app is loading.
+
+Real-time bidding explained: how an RTB auction works in milliseconds, RTB vs programmatic direct, a worked example, metrics and mistakes to avoid.
+
+=== retail-media-network ===
+
+Home / Glossary / Retail Media Network (RMN)
+
+What Is a Retail Media Network (RMN)?
+
+A retail media network, or RMN, is an advertising business run by a retailer or marketplace. It sells ad space on the retailer's site, app and other channels to brands and sellers, using the retailer's shopper data.
+
+Sponsored listings, banners, video, and brand stores
+
+Retail media networks explained for retailers and marketplaces: how an RMN works, ad formats, a worked example, metrics and mistakes to avoid.
+
+=== retargeting ===
+
+Home / Glossary / Retargeting
+
+What Is Retargeting?
+
+Retargeting is showing ads to people who have already interacted with your brand, such as visiting your site, using your app or adding items to a cart, to bring them back to complete an action.
+
+Retargeting explained: how it works, pixel vs list-based retargeting, retargeting vs remarketing, a worked example and mistakes to avoid.
+
+=== rewarded-ad ===
+
+Home / Glossary / Rewarded Ad
+
+What Is a Rewarded Ad?
+
+A rewarded ad is a full-screen video or playable ad that a user chooses to watch in exchange for an in-app reward, such as extra lives, coins or premium content. Because users opt in, rewarded ads tend to earn high eCPMs.
+
+Rewarded ads explained for app developers: how rewarded video works, where to place it, a worked example, metrics to track and mistakes to avoid.
+
+=== roas ===
+
+Home / Glossary / ROAS
+
+What Is ROAS in Advertising?
+
+ROAS, or return on ad spend, is the revenue a campaign earns for every unit of money spent on ads. A ROAS of 4 means $4 of revenue for every $1 spent.
+
+ROAS explained: what return on ad spend means, the ROAS formula, ROAS vs ROI, a worked example, what moves it and mistakes to avoid.
+
+=== sponsored-products ===
+
+Home / Glossary / Sponsored Products
+
+What Are Sponsored Products?
+
+Sponsored products are ads that promote individual product listings in a retailer's or marketplace's search results and product pages. They look like normal listings with a sponsored label.
+
+Sponsored products explained: how retail search ads work, how they are priced, a worked example for marketplaces, metrics and mistakes to avoid.
+
+=== ssai ===
+
+Home / Glossary / SSAI
+
+What Is SSAI in Video Advertising?
+
+SSAI, or server-side ad insertion, stitches video ads into the content stream on the server, so ads and content reach the viewer as one continuous stream. It is also called ad stitching or dynamic ad insertion.
+
+SSAI explained: how server-side ad insertion stitches ads into video streams, SSAI vs CSAI, why it matters for CTV, and mistakes to avoid.
+
+=== supply-side-platform ===
+
+Home / Glossary / Supply-Side Platform (SSP)
+
+What Is a Supply-Side Platform (SSP)?
+
+A supply-side platform, or SSP, is software that helps publishers and app developers sell their ad space to many buyers automatically. It runs auctions and connects inventory to DSPs and ad exchanges.
+
+Supply-side platforms explained for publishers: what an SSP does, SSP vs DSP vs ad exchange, a worked example, metrics and mistakes to avoid.
+
+=== the-trade-desk ===
+
+Home / Glossary / The Trade Desk
+
+What Is The Trade Desk?
+
+The Trade Desk is an independent demand-side platform. Agencies and brands use it to buy display, video, audio, native and CTV ads programmatically across the open internet.
+
+The Trade Desk explained: what the DSP does, how agencies use it, UID2 and Kokai, how it compares with DV360 and Amazon DSP, and mistakes to avoid.
+
+=== third-party-cookies ===
+
+Home / Glossary / Third-Party Cookies
+
+What Are Third-Party Cookies?
+
+Third-party cookies are small files set by a domain other than the website you are visiting, usually an ad tech company, so it can recognize your browser across many sites.
+
+Third-party cookies explained: what they are, how ad tech used them, what changed in Chrome and Safari, the alternatives and mistakes to avoid.
+
+=== video-advertising ===
+
+Home / Glossary / Video Advertising
+
+What Is Video Advertising?
+
+Video advertising is any ad that uses video to deliver its message, shown before, during or around online content, in social feeds, inside articles or on connected TV.
+
+Video advertising explained: in-stream, outstream and CTV formats, how video ads are bought, the metrics that matter, a worked example and mistakes to avoid.
+
+=== viewability ===
+
+Home / Glossary / Viewability
+
+What Is Ad Viewability?
+
+Viewability measures whether an ad had a real chance to be seen. Under the MRC standard, a display ad counts as viewable when at least 50 percent of its pixels are on screen for one second, and a video ad for two seconds.
+
+Ad viewability explained: the MRC standard for display and video, how viewability is measured, a worked example and ways to improve it.
+
+=== white-label-dsp ===
+
+Home / Glossary / White-Label DSP
+
+What Is a White-Label DSP?
+
+A white-label DSP is a demand-side platform that an agency or ad tech company runs under its own brand. The provider supplies the technology, and the agency owns the client relationship, the pricing and the brand.
+
+White-label DSPs explained for agencies: how they work, white-label vs renting a seat vs building, a worked example, metrics and mistakes to avoid.
