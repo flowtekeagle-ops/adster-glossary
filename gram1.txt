@@ -1,0 +1,2006 @@
+=== ad-exchange ===
+What Is an Ad Exchange?
+
+Ad Exchange Explained
+
+Think of an ad exchange as a stock exchange for ad space. Publishers bring impressions to sell, buyers bring budgets, and the exchange runs an auction for each impression. Prices are set by live demand through real-time bidding, so the same slot can sell for different prices to different buyers.
+
+Exchanges grew out of ad networks. A network buys inventory from many publishers, bundles it and resells it, often at a markup. An exchange is more open. Buyers can see and bid on individual impressions, and publishers can see who bought. Well-known examples include Google AdX, along with exchanges run by many SSPs.
+
+Today, the lines between exchanges, SSPs and networks have blurred. Most SSPs run their own exchange, and many exchanges offer SSP tools.
+
+What matters for publishers is how much demand an exchange brings, how transparent its fees are and how well it keeps out bad ads. For buyers, it is about quality supply and a clean supply chain.
+
+For buyers, an exchange is one of many routes to the same impression. A single page view can reach a DSP through several SSPs and exchanges at once, each adding its own fee.
+
+That is why buyers use supply path optimization to pick the cleanest and cheapest routes, and why publishers benefit from being on the paths buyers prefer.
+
+A publisher that lists its partners correctly in ads.txt, keeps its sellers.json entries accurate and works with exchanges that block poor ads tends to get more bids. In short, the exchange is the meeting point, and trust on both sides decides how much money flows through it.
+
+How Ad Exchange Works
+
+An ad exchange sells each impression in four steps.
+
+Supply arrives
+
+A publisher's SSP or ad server sends an impression to the exchange with its details.
+
+Buyers are called
+
+The exchange sends bid requests to connected DSPs and buyers.
+
+Auction runs
+
+Bids come back, the exchange checks floors and rules, and the highest valid bid wins.
+
+Sale is settled
+
+The ad is served, the exchange takes its fee, and both sides see the result in reports.
+
+Ad Exchange vs Similar Tools
+
+Ad network
+
+Buys and resells bundled inventory, usually with less transparency on price.
+
+Ad exchange
+
+A real-time marketplace for single impressions, open to many buyers.
+
+SSP
+
+The publisher's tool for managing sales across exchanges and buyers.
+
+DSP
+
+The advertiser's tool for bidding across exchanges and SSPs.
+
+A Worked Example
+
+The Scenario
+
+Say a lifestyle magazine sells ads through two ad networks. It sees one payment each month, with no detail on who bought its inventory or why prices change.
+
+The magazine connects to ad exchanges through its SSPs and Adster, which adds 10+ DSP integrations. Now each impression is auctioned to many buyers, and reports show which advertisers win and what they pay. The magazine can set floors, block unwanted categories and offer its best sections through private deals.
+
+How to Measure Ad Exchange
+
+eCPM: Earnings per 1,000 impressions, by exchange.
+
+Fill rate: How much of your inventory each exchange sells.
+
+Exchange fee: The share of each sale the exchange keeps.
+
+Discrepancy: Gaps between exchange reports and your ad server.
+
+Common Ad Exchange Mistakes
+
+Duplicate paths
+
+Selling through many exchanges that reach the same buyers adds cost without demand.
+
+Unchecked fees
+
+Fees vary between exchanges. Compare net revenue after fees across exchanges.
+
+Weak quality controls
+
+Exchanges without ad quality checks can let malvertising through.
+
+Missing ads.txt lines
+
+Exchanges not listed in ads.txt lose bids from most buyers.
+
+How Adster Helps
+
+Adster connects both sides of the exchange. Its Publisher Platform brings 10+ DSP integrations, private marketplaces and AI-tuned floors to sell inventory, and Adster DSP buys through Google Authorized Buyers, OpenRTB partners and private marketplaces.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ad Exchange FAQs
+
+What is an ad exchange?
+
+A digital marketplace where ad impressions are bought and sold one at a time through real-time auctions.
+
+What is the difference between an ad exchange and an ad network?
+
+An ad network buys and resells bundled inventory. An ad exchange runs open auctions for individual impressions.
+
+What is the difference between an ad exchange and an SSP?
+
+The exchange is the marketplace. The SSP is the publisher's tool to manage selling, and many SSPs run their own exchange.
+
+What is Google AdX?
+
+Google Ad Exchange, Google's programmatic marketplace, which publishers reach through Google Ad Manager or an MCM partner.
+
+Related Terms
+
+
+
+=== ad-mediation ===
+What Is Ad Mediation?
+
+Ad Mediation Explained
+
+An app that works with only one ad network gets only that network's buyers. When that network has no ad, the slot goes empty, and when it pays little, there is no competition to push the price up. Ad mediation adds many networks to the same app through one SDK and one dashboard.
+
+The mediation platform sits between the app and the networks. Each network connects through an adapter. When the app needs an ad, the platform asks the networks for ads, compares what they will pay and serves the winner. Popular platforms include Google AdMob mediation and other app monetization tools.
+
+Mediation used to run as a waterfall, calling networks one by one in a ranked order. Today most platforms add in-app bidding, where networks bid at the same time in a real-time auction. Many apps run a mix of both, with bidding networks in a live auction and waterfall networks filling the gaps.
+
+Choosing networks is where most of the gains come from. Each network has strengths in certain formats, countries and audiences, so the right mix depends on where an app's users are and which ad formats it runs.
+
+A gaming app with many users in the US and Europe needs different demand from a utility app used mostly in Southeast Asia.
+
+Mediation platforms show eCPM and fill by network, country and format, which makes it easy to spot weak partners and test new ones. The best setups review this data every month and add or remove networks based on results.
+
+How Ad Mediation Works
+
+A mediated ad request moves through four steps.
+
+App requests an ad
+
+A user reaches an ad moment, such as a level end, and the app calls the mediation SDK.
+
+Networks compete
+
+Bidding networks submit live bids, and waterfall networks are checked against their expected eCPM.
+
+Winner is picked
+
+The platform chooses the highest paying ad that clears the floor.
+
+Ad is shown
+
+The winning network's ad loads through its adapter and the impression is counted.
+
+Parts of a Mediation Setup
+
+Mediation SDK
+
+The main code library in the app that runs the auction and loads ads.
+
+Network adapters
+
+Small connectors that let each ad network talk to the mediation platform.
+
+Mediation groups
+
+Rules that set which networks serve which formats, countries and platforms.
+
+Unified reporting
+
+One view of revenue, eCPM and fill across every network.
+
+A Worked Example
+
+The Scenario
+
+Say a US fitness app uses a single ad network for interstitials. Its fill is weak outside the US, and its eCPM has been flat for months because no other network is bidding against the incumbent.
+
+The team sets up mediation with in-app bidding, adds three bidding networks and keeps two waterfall networks for backup. They also add Adster's demand through its Publisher Platform SDK, so more DSPs compete for each impression.
+
+Within a few weeks, fill improves in Europe and Latin America, and the higher competition lifts eCPM across the board.
+
+How to Measure Ad Mediation
+
+ARPDAU: Average ad revenue per daily active user.
+
+eCPM by network: Which networks earn the most per 1,000 impressions.
+
+Fill rate: How often ad requests return an ad.
+
+Ad load time: How quickly ads appear after a request.
+
+Common Ad Mediation Mistakes
+
+SDK bloat
+
+Adding every network inflates app size and crash risk. Keep only the ones that earn.
+
+Stale waterfalls
+
+Manual waterfalls go out of date quickly. Review eCPM tiers often or move to bidding.
+
+Too few bidders
+
+A bidding setup with one or two networks still leaves money unclaimed.
+
+Ignoring discrepancies
+
+Network and mediation reports can differ. Check them regularly to catch losses.
+
+How Adster Helps
+
+Mediation earns more when there is more demand to choose from. Adster's Publisher Platform offers SDKs for Android, iOS, web and Unity and brings 10+ DSP integrations with AI-tuned floors, so more buyers compete for every app impression.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ad Mediation FAQs
+
+What is ad mediation in mobile apps?
+
+It is a platform inside an app that connects many ad networks and chooses the best-paying ad for each impression.
+
+What is the difference between mediation and bidding?
+
+Mediation is the overall system that manages ad networks. Bidding is one way it runs the auction, with networks bidding at the same time.
+
+Is AdMob a mediation platform?
+
+Yes. Google AdMob includes mediation, letting apps add other ad networks alongside AdMob's own demand.
+
+Does mediation increase ad revenue?
+
+Usually yes, because more networks compete for each impression, which tends to raise both fill rate and eCPM.
+
+Related Terms
+
+
+
+=== ad-network ===
+What Is an Ad Network?
+
+Ad Network Explained
+
+Before programmatic, most online advertising went through ad networks. A network signs up many sites and apps, groups their inventory by audience, topic or format, and sells it to advertisers who do not want to deal with each publisher.
+
+Ad networks often buy inventory at one price and sell at another, keeping the difference. That makes them simple to use, but less transparent than an ad exchange, where buyers and sellers meet in an open auction.
+
+Today most networks also buy and sell programmatically. Some are vertical networks focused on one topic, some are premium networks with selected publishers, and some focus on mobile apps and plug into ad mediation.
+
+For publishers, a network is an easy way to fill ad space and raise fill rate. For better prices, larger publishers usually add header bidding and direct deals.
+
+How Ad Network Works
+
+An ad network works in four steps.
+
+Publishers join
+
+Sites and apps add the network's tags or SDK.
+
+Inventory is grouped
+
+The network packages impressions by audience, topic or format.
+
+Advertisers buy
+
+Advertisers buy those packages, often on CPM or CPC.
+
+Revenue is shared
+
+The network pays publishers after keeping its share.
+
+Types of Ad Networks
+
+Topic-focused
+
+Inventory from sites on one subject, such as finance.
+
+Selected sites
+
+Higher-quality publishers at higher prices.
+
+App networks
+
+Built for apps, often via SDKs and mediation.
+
+Format-focused
+
+Video, native or other single formats.
+
+A Worked Example
+
+The Scenario
+
+Say a recipe site fills its ads through one ad network and earns a steady but low eCPM. It has no visibility into who bought its inventory.
+
+It keeps the network as a backfill and adds header bidding with several SSPs and Google Ad Manager. Now the network competes with other demand for each impression, and eCPM rises because the highest bidder wins.
+
+How to Measure Ad Network
+
+eCPM: Revenue per 1,000 impressions.
+
+Fill rate: Share of ad requests filled.
+
+Revenue share: What the network pays out.
+
+Viewability: Share of ads seen.
+
+Common Ad Network Mistakes
+
+Relying on one network
+
+With one buyer there is no price competition, and slots go empty when it has no ad. Keep the network as backfill and add header bidding or more partners.
+
+Not checking ad quality
+
+Some networks serve misleading or low-quality ads that hurt readers' trust. Review creatives and use category blocks.
+
+Missing ads.txt lines
+
+Buyers skip inventory from sellers that are not listed. Add every line the network gives you and recheck monthly.
+
+Not knowing the margin
+
+Networks buy low and resell high. Get the revenue share in writing and compare net eCPM with other partners.
+
+How Adster Helps
+
+Adster helps publishers and apps go beyond a single ad network, with Google Ad Manager, header bidding, mediation and more demand partners competing for every impression.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ad Network FAQs
+
+What is an ad network?
+
+A company that buys ad space from many publishers and resells it to advertisers.
+
+What is the difference between an ad network and an ad exchange?
+
+A network packages and resells inventory. An exchange runs open auctions between buyers and sellers.
+
+How do ad networks pay publishers?
+
+Usually as a revenue share or a fixed rate per 1,000 impressions or per click.
+
+Is Google AdSense an ad network?
+
+Yes. AdSense works as an ad network for websites.
+
+Related Terms
+
+
+
+=== ad-placement ===
+What Is Ad Placement?
+
+Ad Placement Explained
+
+Placement is the position of an ad. On a website it means spots like the top banner, the sidebar, inside the article or a sticky bar at the bottom. In an app it means banners, interstitials at natural breaks or rewarded videos. In video, it means pre-roll, mid-roll and post-roll slots.
+
+For publishers, placement is one of the biggest levers on revenue. Ads people actually see earn more, because buyers pay for viewable impressions. A well-placed ad can earn several times more than one buried at the bottom of a page.
+
+For advertisers, placement also means where their ads run: which sites, apps and positions. They choose placements to reach the right audience and avoid low-quality or unsafe spots.
+
+How Ad Placement Works
+
+Placement affects revenue in four ways.
+
+Visibility
+
+Ads that come into view earn more, so higher and in-content spots usually pay best.
+
+Engagement
+
+Ads near what people read or play get more attention and clicks.
+
+Competition
+
+Premium placements attract more buyers, which raises the price of each impression.
+
+Experience
+
+Good placements keep readers and players coming back, protecting long-term revenue.
+
+Common Ad Placements
+
+Above the fold
+
+Visible without scrolling. High viewability, but too many ads here hurt experience.
+
+In-content
+
+Between paragraphs where readers are already looking.
+
+Sticky anchor
+
+A banner fixed to the bottom of the screen as users scroll.
+
+Natural breaks
+
+Interstitials and rewarded ads between levels or tasks.
+
+A Worked Example
+
+The Scenario
+
+Say a sports news site has a top banner, a sidebar and a footer ad. On mobile, the sidebar drops below the article and is almost never seen, so its eCPM is a fraction of the top slot's.
+
+The site removes the footer, adds one in-content unit after the third paragraph and a sticky anchor on mobile, with lazy loading. With Adster tuning floors for each placement, viewability rises and page RPM grows with fewer total ads.
+
+How to Measure Ad Placement
+
+Viewability: The share of impressions in each placement that were seen.
+
+eCPM: Earnings per 1,000 impressions, by placement.
+
+CTR: Clicks per impression, a sign of attention.
+
+Page RPM: Total revenue per 1,000 page views across all placements.
+
+Common Ad Placement Mistakes
+
+Too many ads
+
+Stacking ads above the fold slows pages and can breach Better Ads Standards on mobile, such as ad density over 30%.
+
+Layout shift
+
+Ad slots without reserved space make content jump and hurt Core Web Vitals.
+
+Accidental clicks
+
+Ads placed right next to buttons create invalid clicks and policy risk.
+
+Never testing
+
+Placements need A/B tests by device. What works on desktop often fails on mobile.
+
+How Adster Helps
+
+The right placements earn more with fewer ads. Adster's Publisher Platform tunes floors and refresh rates for each placement across web, app and CTV, and brings 10+ DSP integrations and private deals to compete for every slot.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ad Placement FAQs
+
+What is ad placement?
+
+The position where an ad appears on a page, app screen or video, such as above the fold, in-content or between game levels.
+
+What is the best ad placement on a website?
+
+In-content and above-the-fold placements usually get the highest viewability and eCPMs, as long as they don't crowd the content.
+
+Does ad placement affect revenue?
+
+Yes. Placement drives viewability and attention, which decide how much buyers bid for each impression.
+
+What is placement targeting in advertising?
+
+It is when an advertiser chooses specific sites, apps or positions where its ads should run.
+
+Related Terms
+
+
+
+=== ad-tech ===
+What Is Ad Tech?
+
+Ad Tech Explained
+
+Ad tech covers every tool that moves an ad from an advertiser's budget to a person's screen. On the buy side, advertisers and agencies use DSPs, ad servers and data platforms. On the sell side, publishers use ad servers, SSPs and monetization platforms to sell their space.
+
+In the middle sit ad exchanges and ad networks, where buyers and sellers meet, plus tools for measurement, brand safety and fraud checks. Together these form the ad tech stack.
+
+Ad tech is different from martech. Martech manages a company's own customers through email, CRM and automation. Ad tech reaches new people through paid media on sites, apps and screens the company doesn't own.
+
+How Ad Tech Works
+
+A single ad impression passes through the ad tech stack in four steps.
+
+The publisher's side
+
+A page or app loads, and the publisher's ad server and SSP offer the slot for sale.
+
+The marketplace
+
+An ad exchange runs the auction and sends bid requests to buyers.
+
+The buyer's side
+
+DSPs check audiences and budgets, then bid for their advertisers.
+
+The checks
+
+Verification tools check viewability, brand safety and fraud, and both sides report.
+
+The Main Parts of the Ad Tech Stack
+
+DSP
+
+Lets advertisers and agencies buy impressions across many sources in one place.
+
+SSP and monetization
+
+Lets publishers and apps sell their impressions to many buyers at once.
+
+Ad servers
+
+Decide which ad shows in each slot and count impressions and clicks.
+
+Data and verification
+
+Audience data, measurement, brand safety and fraud detection.
+
+A Worked Example
+
+The Scenario
+
+Say a regional news publisher runs AdSense on its site and an app with AdMob. Revenue is flat, and it has no idea which buyers want its audience.
+
+It moves to Google Ad Manager with header bidding and adds the Adster SDK to its app. Now more buyers bid on every impression, floors are set by country and device, and one dashboard shows revenue by partner, so the team can see what each part of its ad tech stack earns.
+
+How to Measure Ad Tech
+
+eCPM: What each 1,000 impressions earns or costs.
+
+Fill rate: How much inventory actually sells.
+
+Ad tech fees: The share of spend that goes to intermediaries before it reaches the publisher.
+
+Viewability: How much of what is bought is actually seen.
+
+Common Ad Tech Mistakes
+
+Too many tools
+
+Every extra platform adds fees and latency. Keep the stack as short as the job needs.
+
+Hidden fees
+
+Layered intermediaries can take a large share of spend. Ask each partner what it keeps.
+
+Slow pages
+
+Heavy ad code hurts Core Web Vitals and user experience. Load ads lazily.
+
+No supply checks
+
+Missing ads.txt or sellers.json lets fraud and resellers eat into revenue.
+
+How Adster Helps
+
+Most publishers don't need more ad tech, they need the right stack run well. Adster's Publisher Platform brings web, app and CTV monetization together with 10+ DSP integrations, private marketplaces and AI-tuned floors, and Adster also offers a white-label DSP for agencies and a retail media platform.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ad Tech FAQs
+
+What does ad tech mean?
+
+Ad tech means advertising technology: the software used to buy, sell, serve, target and measure digital ads.
+
+What is the difference between ad tech and martech?
+
+Ad tech reaches new audiences through paid media. Martech manages a company's existing customers through tools like CRM and email.
+
+What are examples of ad tech platforms?
+
+DSPs, SSPs, ad exchanges, ad servers, data management platforms and ad verification tools.
+
+What is an ad tech stack?
+
+An ad tech stack is the full set of tools a company uses for advertising, from buying or selling to measurement.
+
+Related Terms
+
+
+
+=== ads-txt ===
+What Is Ads.txt?
+
+Ads.txt Explained
+
+Ads.txt stands for Authorized Digital Sellers. The IAB Tech Lab created it to fight domain spoofing, where fraudsters pretend to sell ads on a well-known site. Before ads.txt, a buyer had no easy way to know whether a seller was really allowed to sell that site's inventory.
+
+The file sits at the root of the domain, such as example.com/ads.txt. Each line names an ad system, the publisher's account ID in that system, whether the relationship is DIRECT or RESELLER, and an optional certification ID. DSPs crawl these files and skip bids on inventory that comes from a seller not listed.
+
+Ads.txt works with sellers.json, where SSPs list the sellers they represent, and the SupplyChain object, which shows every hop an impression took.
+
+Apps use the same idea through app-ads.txt, placed on the developer website listed in the app store. Together, these files help buyers trust that they are paying the real owner of the ad space.
+
+The file is easy to set up but easy to get wrong over time. Partners change, new resellers get added and old ones drop off, and the file often lags behind.
+
+Many ad platforms, including Google Ad Manager and AdSense, flag ads.txt problems in their dashboards, so it pays to check those alerts every month and keep one owner in charge of the file.
+
+How Ads.txt Works
+
+Ads.txt protects the sale of an impression in four steps.
+
+Publisher lists sellers
+
+The publisher adds a line for every SSP, exchange and partner allowed to sell its inventory.
+
+Buyers crawl the file
+
+DSPs read ads.txt files across the web and store the list of authorized sellers.
+
+Bid request arrives
+
+When an impression is offered, the DSP checks that the seller ID matches a line in the file.
+
+Bid or skip
+
+Authorized inventory gets bids. Unlisted sellers are ignored, which cuts off spoofed supply.
+
+The Four Fields of an Ads.txt Line
+
+Ad system domain
+
+The domain of the SSP or exchange, such as google.com.
+
+Publisher account ID
+
+Your seller ID inside that ad system, which buyers match against.
+
+DIRECT or RESELLER
+
+DIRECT if you own the account, RESELLER if a partner sells on your behalf.
+
+Certification ID
+
+An optional ID from the TAG registry that identifies the ad system.
+
+A Worked Example
+
+The Scenario
+
+Say a recipe site signs up with two new monetization partners. Their ads start serving, but revenue from one partner is far lower than expected. The ad ops lead checks the site's ads.txt and finds the new partner's RESELLER lines were never added.
+
+Without those lines, many DSPs treat the inventory as unauthorized and simply do not bid. The team adds every line their partners supplied, including the lines for Adster, checks the file loads at the root domain, and sets a monthly review.
+
+Bids from major DSPs return within days, and revenue from that partner rises to where it should be.
+
+How to Measure Ads.txt
+
+Bid rate: How often DSPs bid after the file is fixed.
+
+eCPM: Whether authorized supply earns better prices.
+
+Fill rate: Whether more requests return paid ads.
+
+Error count: Ads.txt errors flagged in your ad platforms.
+
+Common Ads.txt Mistakes
+
+Missing partner lines
+
+Every partner that sells your inventory needs its lines added, or buyers skip it.
+
+Typos in IDs
+
+A wrong account ID or domain makes the line useless. Copy partner lines exactly.
+
+Wrong file location
+
+The file must load at the root domain over HTTP or HTTPS, with no login or redirects that break crawlers.
+
+Never cleaning up
+
+Old partners left in the file add risk. Remove lines for partners you no longer use.
+
+How Adster Helps
+
+A clean ads.txt file keeps buyers bidding on your inventory. When you monetize with Adster's Publisher Platform, you add Adster's lines to ads.txt or app-ads.txt, and its 10+ DSP integrations can then bid on your web, app and CTV inventory with confidence.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Ads.txt FAQs
+
+What does ads.txt stand for?
+
+It stands for Authorized Digital Sellers. It is a public file that lists the companies allowed to sell a publisher's ad space.
+
+Where do I put my ads.txt file?
+
+At the root of your domain, so it loads at yourdomain.com/ads.txt. Apps use app-ads.txt on the developer website listed in the app store.
+
+What is the difference between DIRECT and RESELLER?
+
+DIRECT means you control the seller account. RESELLER means another company sells your inventory through its own account.
+
+Is ads.txt required?
+
+No law requires it. Most major buyers and Google Ad Manager expect it, and without it many DSPs will not bid on your inventory.
+
+Related Terms
+
+
+
+=== amazon-dsp ===
+What Is Amazon DSP?
+
+Amazon DSP Explained
+
+A demand-side platform lets buyers purchase ads across many sites and apps from one place. Amazon DSP does that, with one big difference: it can target people based on what they browse and buy on Amazon.
+
+Amazon DSP reaches Amazon-owned inventory such as Amazon.com, Fire TV, Prime Video and Twitch, along with third-party sites and apps through exchanges. Advertisers do not need to sell on Amazon to use it.
+
+It is different from Sponsored Products and Sponsored Brands, which are search ads inside Amazon's store bought on CPC. Amazon DSP is bought mainly on CPM and is used for reach, retargeting and full-funnel campaigns.
+
+Amazon DSP can be used self-serve or managed by Amazon. The managed service has historically needed a sizeable minimum spend, so many brands work through agencies that run it self-serve.
+
+How Amazon DSP Works
+
+Amazon DSP works in four steps.
+
+Build audiences
+
+Buyers pick Amazon shopping audiences, lookalikes or their own first-party data.
+
+Set up the line
+
+They choose formats, budgets, bids and supply such as Prime Video or open exchanges.
+
+Bid in real time
+
+The DSP bids on matching impressions through real-time bidding.
+
+Measure sales
+
+Reports show reach, detail page views and purchases, including off-Amazon sales where tracked.
+
+What Shapes Amazon DSP Results
+
+Shopper signals
+
+Audiences built on purchase behaviour are its main strength.
+
+Where ads run
+
+Prime Video and Fire TV inventory costs more than open web display.
+
+Platform cost
+
+Agency and platform fees reduce working media.
+
+Product type
+
+Brands with products on Amazon see the most closed-loop data.
+
+A Worked Example
+
+The Scenario
+
+Say a home appliances brand sells on Amazon and on its own site. It runs Sponsored Products for search and uses Amazon DSP to reach people who viewed air purifiers in the last 30 days but did not buy.
+
+The agency compares Amazon DSP with an open-web campaign run on another DSP. Amazon DSP wins on detail page views, while the open-web line reaches more new households at a lower CPM, so the brand keeps both and splits budget by funnel stage.
+
+How to Measure Amazon DSP
+
+ROAS: Sales returned per unit of spend.
+
+DPVR: Detail page view rate after an ad.
+
+CPM: Cost per 1,000 impressions.
+
+New-to-brand: Share of buyers new to the brand.
+
+Common Amazon DSP Mistakes
+
+Using it only for retargeting
+
+Retargeting Amazon shoppers shows high ROAS but reaches people already buying. Add in-market and lookalike audiences to find new customers.
+
+Ignoring total fees
+
+Platform plus agency or managed-service fees can be heavy on small budgets. Check cost against working media before scaling.
+
+No off-Amazon tracking
+
+Sales on your own site go unreported. Add Amazon's pixel or Amazon Attribution so off-Amazon sales are counted.
+
+Judging DSP by search ROAS
+
+Sponsored Products catches buyers at search, while the DSP builds demand earlier. Judge the DSP on new-to-brand sales and detail page views.
+
+How Adster Helps
+
+Adster DSP gives agencies one login for Google, Meta and open programmatic, so they can run walled-garden and open-web budgets side by side, compare them on log-level data and keep their own brand on the platform.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Amazon DSP FAQs
+
+Do I need to sell on Amazon to use Amazon DSP?
+
+No. Brands that do not sell on Amazon can still buy Amazon DSP ads and audiences.
+
+How is Amazon DSP priced?
+
+Mainly on CPM, plus platform fees. The managed service has a minimum spend that Amazon sets.
+
+What is the difference between Amazon DSP and Sponsored Products?
+
+Sponsored Products are search ads in the Amazon store paid per click. Amazon DSP buys display, video and streaming TV on and off Amazon.
+
+Can I run Prime Video ads through Amazon DSP?
+
+Yes. Prime Video and Fire TV inventory is available through Amazon DSP.
+
+Related Terms
+
+
+
+=== audience-targeting ===
+What Is Audience Targeting?
+
+Audience Targeting Explained
+
+Audience targeting chooses the person, not the page. An advertiser defines who it wants to reach, such as small business owners in Chicago or people who viewed a product but didn't buy, and the ad platform finds those people wherever they browse or stream.
+
+Audiences are built from data. That includes first-party data like a brand's customer list or site visitors, third-party segments sold by data providers, and signals from the platform itself. In programmatic buying, the DSP matches each impression to these audiences before it bids.
+
+As browsers block third-party cookies and apps limit tracking, audience targeting is shifting toward first-party data, contextual signals and privacy-safe identifiers. The goal stays the same: spend on the people most likely to respond.
+
+How Audience Targeting Works
+
+Programmatic audience targeting works in four steps.
+
+Define the audience
+
+The advertiser picks segments or uploads first-party data, such as a CRM list or site visitors.
+
+Match the data
+
+The DSP matches those people to device IDs, cookies or hashed emails it can recognize.
+
+Bid on matches
+
+When a matched user shows up in a bid request, the DSP bids, often higher for the most valuable segments.
+
+Learn and adjust
+
+Results by segment show which audiences convert, and budget shifts toward them.
+
+The Main Types of Audience Targeting
+
+Behavioral
+
+People grouped by what they browse, watch or buy over time.
+
+Retargeting
+
+People who visited a site or used an app but didn't convert.
+
+Lookalike
+
+New people who share traits with a brand's best customers.
+
+Demographic and location
+
+Age, gender, income band, city or a radius around a store.
+
+A Worked Example
+
+The Scenario
+
+Say an agency runs ads for an online tutoring company. Its client's best customers are parents in large cities who visited the pricing page but didn't sign up.
+
+In Adster DSP, the agency activates the client's first-party site visitor list for retargeting, builds a lookalike audience from paying customers, and adds a contextual segment on education content. It caps frequency, compares cost per signup by audience each week, and moves budget to the best one.
+
+How to Measure Audience Targeting
+
+Cost per acquisition: What each signup or sale costs by audience.
+
+Conversion rate: How many people in each audience took the action.
+
+Reach: How many unique people each audience actually reached.
+
+Incremental lift: Extra results caused by targeting, measured with a holdout group.
+
+Common Audience Targeting Mistakes
+
+Audiences too narrow
+
+Very small segments cost more and barely deliver. Balance precision with reach.
+
+Stale data
+
+Old segments target people who already bought or moved on. Refresh lists often.
+
+No exclusions
+
+Showing acquisition ads to existing customers wastes budget. Exclude them.
+
+Ignoring privacy rules
+
+Using personal data without consent breaks laws like GDPR and the CCPA.
+
+How Adster Helps
+
+Audience targeting is only as good as the data and the platform that activates it. Adster DSP lets agencies activate their clients' first-party data across display, video, native and CTV, with Google, Meta and programmatic in one login.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Audience Targeting FAQs
+
+What is the difference between audience targeting and contextual targeting?
+
+Audience targeting picks people based on data about them. Contextual targeting picks pages or videos based on their content, without using personal data.
+
+Does audience targeting still work without third-party cookies?
+
+Yes. It relies more on first-party data, privacy-safe IDs, platform signals and contextual data.
+
+What is a lookalike audience?
+
+A lookalike audience is a group of new people who share traits with an existing customer list, used to find similar prospects.
+
+What data is used for audience targeting?
+
+First-party data from the brand, second-party data from partners, third-party segments from data providers and platform signals.
+
+Related Terms
+
+
+
+=== banner-ads ===
+What Are Banner Ads?
+
+Banner Ads Explained
+
+Banners are the oldest and most common form of display advertising. They come in standard IAB sizes so the same creative can run across thousands of sites.
+
+The most used sizes are the 300x250 medium rectangle, 728x90 leaderboard, 160x600 and 300x600 skyscrapers, and the 320x50 mobile banner. Responsive banners resize to fit the space available.
+
+Banners can be static images, animated HTML5 or rich media that expands or plays video. They are bought mainly on CPM through ad networks, the Google Display Network and programmatic DSPs.
+
+Average CTR for banners is low, often well under 1%, so they work best for reach, reminders and retargeting, with strong placement and creative making the difference.
+
+How Banner Ads Work
+
+Banner ads run in four steps.
+
+Creative is built
+
+Designers make the banner in each size the campaign needs.
+
+Ad slot is filled
+
+A page or app requests an ad for a slot of a given size.
+
+Buyer wins the slot
+
+A network or DSP wins the impression and returns the banner.
+
+Results are tracked
+
+Impressions, viewability and clicks are recorded.
+
+Most Common Banner Sizes
+
+Medium rectangle
+
+Fits in content and sidebars on desktop and mobile.
+
+Leaderboard
+
+Runs across the top of desktop pages.
+
+Mobile banner
+
+The standard small banner on phones.
+
+Half page
+
+Large, highly viewable sidebar unit.
+
+A Worked Example
+
+The Scenario
+
+Say an online course provider runs a single 728x90 banner across a network. Reach is limited because most of its audience browses on phones.
+
+Its agency adds 300x250, 320x50 and 300x600 versions with a clearer headline and button, moves budget to placements with high viewability, and refreshes creative every three weeks. Impressions double and CTR rises.
+
+How to Measure Banner Ads
+
+CPM: Cost of 1,000 impressions.
+
+Viewability: Share of banners actually seen.
+
+CTR: Clicks divided by impressions.
+
+CPA: Cost per conversion.
+
+Common Banner Ads Mistakes
+
+Too few sizes
+
+A single 728x90 cannot run on phones. Ship at least 300x250, 320x50, 728x90 and 300x600, or use responsive banners.
+
+Cluttered design
+
+Banners get under a second of attention. Use one message, one visual and one button.
+
+Heavy files
+
+Large files slow pages and get rejected by networks. Stay within IAB file-size guidance, around 150 KB for the initial load.
+
+Placements no one sees
+
+Low-viewability slots waste budget. Set a viewability target and drop placements below it.
+
+How Adster Helps
+
+Adster DSP lets agencies run banners alongside native, video and CTV in one login, with viewability and fraud filters so budget goes to banners people actually see.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Banner Ads FAQs
+
+What are banner ads?
+
+Rectangular image or animated ads shown in set spaces on websites and apps.
+
+What is the most common banner size?
+
+The 300x250 medium rectangle, followed by 728x90 and 320x50.
+
+How much do banner ads cost?
+
+Most are bought on CPM, which varies with audience, site and country.
+
+Do banner ads still work?
+
+Yes, for reach and retargeting, especially with good placement and creative.
+
+Related Terms
+
+
+
+=== connected-tv ===
+What Is Connected TV (CTV)?
+
+Connected TV Explained
+
+A connected TV is a TV that streams over the internet. That includes smart TVs, devices like Fire TV Stick, Roku and Chromecast, and game consoles. CTV advertising shows video ads during streamed shows, movies, sports and live channels on those screens.
+
+CTV combines the big screen of TV with the targeting of digital. Advertisers can buy households by interest, location or first-party data, cap frequency, and measure results, which classic linear TV can't do as precisely.
+
+Most CTV ads run on ad-supported streaming services and FAST channels. Ads are usually full screen and can't be skipped, so completion rates are high, and they are bought programmatically through a DSP or directly from streaming publishers.
+
+How Connected TV Works
+
+A CTV ad reaches the screen in four steps.
+
+An ad break starts
+
+The streaming app reaches an ad break and requests ads for the pod, often through server-side ad insertion.
+
+Buyers bid
+
+An SSP sends the request to DSPs with device, app, content genre and household signals.
+
+The pod is filled
+
+The winning ads are stitched into the stream so they play smoothly, like a TV commercial break.
+
+Results are tracked
+
+Completions, reach and household frequency are reported, and some buyers measure site visits or sales after exposure.
+
+The Main Ways to Buy CTV
+
+Open exchange CTV
+
+Programmatic CTV inventory from many apps. Wide reach, needs strong supply checks.
+
+Private marketplaces
+
+Deals with chosen streaming apps or channels at agreed floors.
+
+Programmatic guaranteed
+
+Reserved impressions on premium shows or live sports at a set price.
+
+Publisher direct
+
+Buying straight from a streaming service, often with sponsorships.
+
+A Worked Example
+
+The Scenario
+
+Say an agency runs a launch for a direct-to-consumer mattress brand. TV is too expensive, and YouTube alone misses viewers who stream on big screens at night.
+
+Using Adster DSP, the agency buys 15-second CTV spots on streaming apps in six metro cities, caps frequency at three per household per week, and runs mobile retargeting to the same audience. It reports reach and completions to the client from one console.
+
+How to Measure Connected TV
+
+Completion rate: The share of ads watched to the end.
+
+Reach and frequency: How many households saw the ad and how often.
+
+CPM: What each 1,000 impressions cost, usually higher than web video.
+
+Site visits or sales lift: Visits or sales from exposed households compared with unexposed ones.
+
+Common Connected TV Mistakes
+
+Skipping supply checks
+
+CTV has spoofed apps and devices. Buy from verified apps with app-ads.txt and known sellers.
+
+No frequency caps
+
+Without household caps, the same viewers see the same ad too often.
+
+Measuring clicks
+
+People don't click on TVs. Judge CTV by reach, completions and lift, not CTR.
+
+Reusing web creatives
+
+Small text and fast cuts don't work on a 55-inch screen. Make TV-ready video.
+
+How Adster Helps
+
+CTV works best when it runs alongside the rest of the plan, not in a separate tool. Adster DSP gives agencies CTV, video, display and native in one white-label platform, with Google, Meta and programmatic in one login and log-level reporting on every tier.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Connected TV FAQs
+
+What is the difference between CTV and OTT?
+
+CTV is the device: a TV connected to the internet. OTT is the way content is delivered over the internet, on any screen, including phones and laptops.
+
+Can you skip CTV ads?
+
+Most CTV ads can't be skipped, which is why their completion rates are usually very high.
+
+How is CTV advertising bought?
+
+Mostly programmatically through a DSP, using open exchange, private marketplace or programmatic guaranteed deals, or directly from streaming services.
+
+Is CTV advertising expensive?
+
+CTV CPMs are usually higher than web video, but advertisers pay for full-screen, mostly completed views on the biggest screen in the house.
+
+Related Terms
+
+
+
+=== content-monetization ===
+What Is Content Monetization?
+
+Content Monetization Explained
+
+Every publisher, from a news site to a mobile game, has to turn its audience into revenue. Content monetization is the set of ways it does that. The main models are advertising, subscriptions and paywalls, sponsored content, affiliate commissions and selling products or data.
+
+Advertising is the most common model because readers don't pay directly. The publisher sells space on its pages, apps or videos, and its revenue depends on traffic, how many ads it shows and how much buyers pay for each impression.
+
+Most growing publishers use hybrid monetization: ads for most visitors, a subscription for loyal readers and sponsorships for premium sections. The right mix depends on the audience and how often they return.
+
+How Content Monetization Works
+
+Ad-based content monetization works in four steps.
+
+Build an audience
+
+Publish content that brings people back, from search, social and direct visits.
+
+Create ad space
+
+Set up ad units in the right places, balancing revenue with reader experience.
+
+Connect demand
+
+Sell the space through direct deals, Google AdX, header bidding and other buyers.
+
+Tune yield
+
+Adjust floors, partners, layouts and refresh to earn more per visit.
+
+The Main Content Monetization Models
+
+Display and video ads
+
+Earn from impressions sold to advertisers, mostly through programmatic.
+
+Subscriptions
+
+Charge loyal readers for full access, ad-free reading or extras.
+
+Sponsorships
+
+Sell sponsored articles, series, newsletters or podcast episodes.
+
+Affiliate links
+
+Earn a commission when readers buy products you recommend.
+
+A Worked Example
+
+The Scenario
+
+Say a recipe site gets 2 million monthly visits, mostly from Google on mobile. It runs AdSense, earns a low page RPM and has tried a paywall that readers ignored.
+
+It keeps content free, moves ads below the first recipe step, adds lazy loading and video, and joins Adster's Publisher Platform so more buyers compete for each impression. It adds affiliate links to kitchen tools and a sponsored holiday recipe series for food brands.
+
+How to Measure Content Monetization
+
+Page RPM: Total revenue per 1,000 page views, across all models.
+
+eCPM: What each 1,000 ad impressions earn.
+
+Revenue per visitor: Total earnings divided by unique visitors in a month.
+
+Returning visitors: The share of readers who come back, which drives every model.
+
+Common Content Monetization Mistakes
+
+Ads over experience
+
+Too many ads slow pages and drive readers away. Revenue per visit falls over time.
+
+One model only
+
+Relying only on one ad network or one model leaves money and safety on the table.
+
+Paywall too early
+
+A hard paywall before readers trust the brand cuts traffic and ad revenue.
+
+Never testing
+
+Layouts, floors and partners need regular tests. Small changes can move revenue a lot.
+
+How Adster Helps
+
+For most publishers, ads stay the biggest line of revenue, and how they are sold decides how much they pay. Adster's Publisher Platform monetizes web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-tuned floors and refresh rates.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Content Monetization FAQs
+
+What is content monetization?
+
+Earning money from content through ads, subscriptions, sponsorships, affiliate links or other models.
+
+What is the best way to monetize content?
+
+It depends on the audience. Most publishers combine ads for all visitors with subscriptions or sponsorships for loyal readers.
+
+How do websites make money from ads?
+
+They sell ad space to advertisers through ad networks, exchanges and direct deals, and earn for every impression or click.
+
+What is page RPM?
+
+Page RPM is the revenue a site earns for every 1,000 page views, counting all ads on those pages.
+
+Related Terms
+
+
+
+=== contextual-targeting ===
+What Is Contextual Targeting?
+
+Contextual Targeting Explained
+
+There are two broad ways to decide who sees an ad. Behavioral targeting follows a person's past activity across sites and apps.
+
+Contextual targeting looks only at the page, app or video in front of them right now. If the content is about home loans, a bank ad fits. If it is a sports score page, a sports brand fits.
+
+Modern contextual tools go far beyond keywords. They use AI to read the meaning of a page, its tone and its images, then sort it into categories such as the IAB content taxonomy. They can tell a positive travel guide from a news story about a plane crash, which also helps with brand safety.
+
+Contextual targeting has grown as third-party cookies fade and privacy laws tighten. It needs no personal data, works on users who opt out of tracking, and reaches people when they are already interested in a topic. Many buyers now combine it with first-party data to get both relevance and scale.
+
+Contextual targeting suits many goals. For awareness, it puts a brand in front of people reading about its category. For performance, it reaches readers at a moment of high interest, such as someone reading a phone comparison before buying.
+
+It also travels well across formats, including display, native, video and CTV, where show genre and content ratings act as context.
+
+The main limit is that it does not know who the person is, so it cannot retarget past visitors or cap frequency across devices on its own. That is why many agencies run contextual campaigns alongside first-party audiences, using each where it works best.
+
+How Contextual Targeting Works
+
+Contextual targeting works in four steps.
+
+Content is scanned
+
+A contextual engine reads the text, images and metadata of a page, app or video.
+
+Categories are set
+
+The content is tagged with topics, keywords, sentiment and brand safety signals.
+
+Buyer picks contexts
+
+The advertiser chooses the categories or keywords that fit the campaign.
+
+Ads are matched
+
+The DSP bids on impressions whose content matches those choices.
+
+Ways to Target by Context
+
+Keyword targeting
+
+Ads run on pages that mention chosen words or phrases.
+
+Category targeting
+
+Ads run on content in chosen topics, such as finance or travel.
+
+Sentiment targeting
+
+Ads avoid or favor content based on its tone.
+
+Video and CTV context
+
+Ads match the genre or scene of a show or video.
+
+A Worked Example
+
+The Scenario
+
+Say an agency runs a campaign for a home loan brand. Its retargeting audiences are shrinking as cookie-based data fades, and costs per lead keep rising.
+
+The agency adds contextual targeting through Adster DSP, bidding on content about property buying, home décor and personal finance across display, native and video. It layers in the client's first-party data for existing customers. The brand reaches people already reading about buying a home, without relying on third-party cookies.
+
+How to Measure Contextual Targeting
+
+CTR: Clicks per impression on contextual placements.
+
+CPA: Cost per lead or conversion from contextual buys.
+
+Brand lift: Change in awareness or intent measured by a study.
+
+Viewability: The share of contextual impressions that were seen.
+
+Common Contextual Targeting Mistakes
+
+Keyword lists only
+
+Simple keyword matching misreads meaning. Use semantic categories too.
+
+Overly narrow contexts
+
+Too few categories limit reach and raise CPMs.
+
+Blocking too much
+
+Wide keyword blocking cuts off safe news and good inventory.
+
+No testing
+
+Test contexts against each other to see which drive results.
+
+How Adster Helps
+
+Context works best with broad, quality supply. Adster DSP gives agencies display, video, native and CTV from Google Authorized Buyers, OpenRTB partners and private marketplaces, plus first-party data activation, all in one console with Google and Meta.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Contextual Targeting FAQs
+
+What is contextual targeting?
+
+Placing ads based on the content a person is viewing, such as a page topic or video genre, without personal tracking.
+
+What is the difference between contextual and behavioral targeting?
+
+Contextual looks at the current content. Behavioral uses a person's past activity across sites and apps.
+
+Does contextual targeting use cookies?
+
+No. It relies on the content of the page or app, which is why it works in a cookieless world.
+
+Is contextual advertising effective?
+
+It often performs well because ads appear when people are already interested in a topic. Results depend on good categories and testing.
+
+Related Terms
+
+
+
+=== cpa ===
+What Is CPA in Advertising?
+
+CPA Explained
+
+CPA is the core metric for performance campaigns. Where CPM tells you the price of reach and CPC the price of a click, CPA tells you the price of the result you actually want.
+
+CPA is used two ways. As a metric, it is total spend divided by conversions. As a pricing model, the advertiser pays only when a conversion happens, which is common in affiliate deals and some app install campaigns.
+
+The word acquisition depends on the goal. For an e-commerce brand it is an order, for a fintech app a verified account, for a B2B company a qualified lead. Defining it clearly matters more than the number itself.
+
+CPA works best next to ROAS. Two campaigns with the same CPA can earn very different revenue if order values differ.
+
+How CPA Works
+
+CPA is worked out in four steps.
+
+Define the action
+
+The team agrees which action counts as an acquisition, such as a paid order.
+
+Track conversions
+
+A pixel, SDK or server feed records each action and links it to an ad.
+
+Divide spend
+
+CPA equals ad spend divided by attributed conversions.
+
+Set a target
+
+The team compares CPA with what a customer is worth and scales or cuts.
+
+What Drives CPA
+
+Intent
+
+People already researching a product convert more cheaply.
+
+Landing page
+
+A slow or confusing page raises CPA even with good clicks.
+
+Strategy
+
+Target CPA bidding helps, but needs enough conversion data.
+
+Market
+
+More advertisers chasing the same users push CPA up.
+
+A Worked Example
+
+The Scenario
+
+Say an edtech app spends $30,000 in a month on video and display ads and records 1,500 paid course sign-ups. Its CPA is $20.
+
+Each paid learner is worth about $90 in the first year, so the agency raises budget on audiences under a $25 CPA and pauses placements above $40, while watching CTR and conversion rate to see where the funnel leaks.
+
+How to Measure CPA
+
+CPA: Spend divided by conversions.
+
+Conversion rate: Conversions as a share of clicks.
+
+ROAS: Revenue returned per unit of spend.
+
+LTV: What a customer is worth over time.
+
+Common CPA Mistakes
+
+Vague conversion goals
+
+Counting soft actions as acquisitions makes CPA look better than it is.
+
+Ignoring customer value
+
+A low CPA on low-value customers can cost more than a higher one.
+
+Judging too early
+
+CPA swings in small samples, so wait for enough conversions.
+
+Double counting
+
+Several platforms claiming the same sale understates true CPA.
+
+How Adster Helps
+
+Adster DSP lets agencies run display, video, native and CTV from one login, with log-level data to see which placements and audiences convert, so budget moves to the lines with the lowest true CPA.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+CPA FAQs
+
+What does CPA stand for?
+
+Cost per acquisition, sometimes called cost per action. It is what you pay for each conversion.
+
+How do you calculate CPA?
+
+Divide ad spend by conversions. $5,000 of spend and 250 sign-ups is a $20 CPA.
+
+What is the difference between CPA and CPC?
+
+CPC is the cost of a click. CPA is the cost of the action that follows, such as a purchase.
+
+What is a good CPA?
+
+One that is well below what a customer is worth to you, usually measured as lifetime value.
+
+Related Terms
+
+
+
+=== cpc ===
+What Is CPC in Advertising?
+
+CPC Explained
+
+CPC is both a pricing model and a metric. In search ads and many social platforms, advertisers bid per click and pay only when someone clicks. In display and programmatic, ads are usually bought on CPM, and CPC is calculated afterwards to compare channels.
+
+The two are linked by CTR. CPC equals CPM divided by 1,000 times CTR, so a cheap CPM with almost no clicks can still give an expensive CPC.
+
+CPC suits campaigns where the goal is traffic, such as driving visitors to a product page. For sales or sign-ups, most teams look past CPC to CPA and ROAS, because a click only matters if it leads somewhere.
+
+On the publisher side, CPC is what advertisers paid for clicks on your pages, which shows up in tools like Google AdSense.
+
+How CPC Works
+
+CPC works in four steps.
+
+Set a bid
+
+The advertiser sets a maximum CPC or a budget with an automated bid strategy.
+
+Ad is shown
+
+The ad competes in an auction and is shown to eligible users.
+
+User clicks
+
+The advertiser pays only when the ad is clicked, at or below the bid.
+
+Cost is judged
+
+CPC is compared with conversions and revenue to see if clicks pay off.
+
+What Moves CPC
+
+Keyword or audience
+
+More advertisers bidding on the same users raises CPC.
+
+Quality and CTR
+
+Relevant ads with strong CTR often pay less per click.
+
+Placement
+
+Search clicks cost more than most display clicks.
+
+Season
+
+Sale periods and year end push CPC up.
+
+A Worked Example
+
+The Scenario
+
+Say a travel agency runs a display campaign at a $6 CPM and gets a 0.5% CTR. Its effective CPC is $6 divided by 5, or $1.20.
+
+A search campaign for the same holidays costs $3.50 per click but converts three times better. The agency keeps both, using display for cheap reach and retargeting, and search for high-intent clicks, judging each on CPA.
+
+How to Measure CPC
+
+CPC: Spend divided by clicks.
+
+CTR: Clicks divided by impressions.
+
+CPA: Spend divided by conversions.
+
+Bounce rate: Share of clicks that leave at once.
+
+Common CPC Mistakes
+
+Optimizing for cheap clicks
+
+Low CPC from accidental clicks rarely converts.
+
+Ignoring click fraud
+
+Bots inflate clicks and waste budget.
+
+One bid everywhere
+
+Device, place and time all deserve different bids.
+
+No conversion tracking
+
+Without it, CPC cannot show which clicks were worth buying.
+
+How Adster Helps
+
+Adster DSP brings display, native, video and CTV into one login, with brand-safety and fraud filters so agencies pay for real clicks, and log-level data to see which placements turn clicks into customers.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+CPC FAQs
+
+What does CPC stand for?
+
+Cost per click. It is what you pay each time someone clicks your ad.
+
+How do you calculate CPC?
+
+Divide ad spend by clicks. $1,000 for 800 clicks is a $1.25 CPC.
+
+What is the difference between CPC and CPM?
+
+CPM is the price of 1,000 impressions. CPC is the price of a single click.
+
+What is a good CPC?
+
+It depends on what a click is worth. If 1 in 20 clicks buys a $100 product, any CPC under $5 breaks even.
+
+Related Terms
+
+
+
+=== cpm ===
+What Is CPM in Advertising?
+
+CPM Explained
+
+Ads are bought in many ways, but CPM is the most common in programmatic and brand advertising. The buyer pays a set amount for every 1,000 times the ad is shown, whether or not anyone clicks. If a campaign pays a $4 CPM and serves 500,000 impressions, it costs $2,000.
+
+The formula works both ways. CPM equals total cost divided by impressions, times 1,000. Cost equals CPM times impressions, divided by 1,000. Advertisers use CPM to compare the price of reach across channels, and publishers use its earnings version, eCPM or RPM, to see what their inventory is worth.
+
+CPM is different from CPC, where you pay per click, and CPA, where you pay per action. CPM suits awareness goals, because the aim is to be seen.
+
+For performance goals, buyers still often bid on a CPM basis in programmatic auctions, then judge results by CPC, CPA or ROAS. Some campaigns pay only for viewable impressions through vCPM.
+
+CPM also varies a lot by country, which matters for agencies running regional plans. Impressions in the US, UK and other large ad markets usually cost much more than in India or Southeast Asia, because more advertisers compete for those users.
+
+Season matters too, with prices often rising around big shopping events and the end of the year, then dropping in quieter months. When comparing CPMs, it helps to line up the same format, country and period.
+
+A sudden jump in CPM can also be a good sign, since it may mean a campaign is reaching a narrower, higher-value audience that converts better.
+
+How CPM Works
+
+CPM pricing works in four steps.
+
+Buyer sets a price
+
+The advertiser or its DSP sets a CPM bid or agrees a fixed CPM in a deal.
+
+Impressions are served
+
+The ad runs across sites, apps or streaming services that sell at that price.
+
+Cost is calculated
+
+Spend equals the CPM times the number of impressions, divided by 1,000.
+
+Results are judged
+
+The buyer compares CPM with clicks, conversions and reach to see if it was good value.
+
+What Drives CPM Prices
+
+Who sees the ad
+
+Narrow or high-value audiences cost more to reach than broad ones.
+
+Ad format
+
+Video and CTV usually cost more per 1,000 than standard display.
+
+Time of year
+
+Prices rise in busy periods such as holiday sales and year end.
+
+Placement quality
+
+Premium, brand-safe and highly viewable inventory commands higher CPMs.
+
+A Worked Example
+
+The Scenario
+
+Say a digital agency runs a launch campaign for a skincare brand. On one network it pays a low CPM, but click-through rate is poor and viewability is weak. A premium video placement costs several times more per 1,000 impressions.
+
+The agency looks past CPM and compares cost per viewable impression and cost per engaged user. The cheaper network turns out to be more expensive per real outcome. Using Adster DSP, the agency shifts budget toward brand-safe display and video with strong viewability, and tracks CPM next to CPC and ROAS in one console.
+
+How to Measure CPM
+
+CPM: Cost per 1,000 impressions served.
+
+vCPM: Cost per 1,000 viewable impressions.
+
+CTR: Clicks per impression, a sign of engagement.
+
+Reach: The number of unique people who saw the ad.
+
+Common CPM Mistakes
+
+Buying the cheapest CPM
+
+Low CPMs often mean poor placements, low viewability or fraud.
+
+Ignoring viewability
+
+Paying CPM for ads nobody sees inflates the true cost.
+
+One CPM for all goals
+
+Awareness and performance campaigns need different CPM targets.
+
+No frequency cap
+
+Without a frequency cap, the same people see the ad too often.
+
+How Adster Helps
+
+Good CPM buying is about value per outcome. Adster DSP lets agencies buy display, video, native and CTV across Google Authorized Buyers, OpenRTB partners and private marketplaces, with log-level reporting to judge what each CPM really delivers.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+CPM FAQs
+
+What does CPM stand for?
+
+Cost per mille, meaning cost per 1,000 impressions. Mille is Latin for thousand.
+
+How do I calculate CPM?
+
+Divide total cost by impressions and multiply by 1,000. For example, $2,000 for 500,000 impressions is a $4 CPM.
+
+What is the difference between CPM and CPC?
+
+CPM charges per 1,000 impressions. CPC charges each time someone clicks.
+
+What is a good CPM?
+
+It depends on format, audience, country and season. Compare CPM against results such as viewability, CTR and conversions.
+
+Related Terms
+
+
+
+=== cpv ===
+What Is CPV in Advertising?
+
+CPV Explained
+
+CPV is a video pricing model and metric. The advertiser pays when a viewer watches the ad, not each time it is loaded. It is common on YouTube and in many video advertising buys.
+
+What counts as a view depends on the platform. On YouTube, a view is usually counted after 30 seconds, the full ad if it is shorter, or an interaction such as a click. Other platforms use shorter thresholds, so always check the definition.
+
+CPV is close to CPCV, where you pay only when the ad plays to the end. CPV usually counts partial views, so it is cheaper per view but each view is worth less.
+
+Teams compare CPV with CPM by working out the effective cost of reaching 1,000 viewers who actually watched, and with completion rate to see if people stayed.
+
+How CPV Works
+
+CPV works in four steps.
+
+Set a bid
+
+The advertiser sets a maximum CPV or a budget.
+
+Ad plays
+
+The video ad runs before, during or around content.
+
+View is counted
+
+A view is logged when the platform's threshold is met.
+
+Cost is judged
+
+CPV is read with completion rate, reach and brand lift.
+
+What Moves CPV
+
+Skippable or not
+
+On skippable ads you pay only when someone watches past the threshold, so a strong opening lowers CPV. Non-skippable ads are bought on CPM, not CPV.
+
+First seconds
+
+A strong opening keeps viewers past the skip point.
+
+Targeting
+
+Narrow audiences cost more to reach.
+
+Ad duration
+
+On YouTube, ads under 30 seconds must play in full to count, while longer ads count at 30 seconds.
+
+A Worked Example
+
+The Scenario
+
+Say a smartphone brand spends $40,000 on YouTube skippable ads and gets 800,000 counted views. Its CPV is $0.05.
+
+The agency notices that a 15-second cut gets twice the view rate of the 45-second version, so it shifts spend to the short ad and runs the long version only as retargeting to people who watched the first.
+
+How to Measure CPV
+
+CPV: Spend divided by views.
+
+View rate: Views divided by impressions.
+
+Completion rate: Share that watched to the end.
+
+CPM: Cost of 1,000 impressions, for comparison.
+
+Common CPV Mistakes
+
+Assuming views mean the same everywhere
+
+Each platform counts a view differently.
+
+Long ads with weak openings
+
+Most viewers skip before the message lands.
+
+Ignoring completion
+
+Cheap views with low completion do little for the brand.
+
+No brand lift check
+
+CPV alone cannot show whether recall improved.
+
+How Adster Helps
+
+Adster DSP lets agencies buy in-stream, outstream and CTV video in one place, with completion and viewability reporting so they can judge cost per real view, not just cost per play.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+CPV FAQs
+
+What does CPV stand for?
+
+Cost per view. It is what you pay each time a video ad is viewed.
+
+How is a view counted on YouTube?
+
+Usually after 30 seconds, the full ad if shorter, or an interaction such as a click.
+
+What is the difference between CPV and CPCV?
+
+CPV counts partial views. CPCV charges only when the video is watched to the end.
+
+Is CPV better than CPM for video?
+
+CPV makes sense when you only want to pay for engaged viewers. CPM suits broad reach.
+
+Related Terms
+
+
+
+=== ctr ===
+What Is CTR in Advertising?
+
+CTR Explained
+
+CTR is the quickest signal of whether an ad is getting attention. If an ad is shown 10,000 times and clicked 50 times, its CTR is 0.5%.
+
+Benchmarks vary a lot by format. Search ads often see CTRs of several percent because people are already looking. Standard display banners usually sit well under 1%. Native and rich media tend to land in between.
+
+CTR links price models together. Effective CPC equals CPM divided by 1,000 times CTR, so a higher CTR lowers the cost of each click on a CPM buy.
+
+CTR is not the goal on its own. Brand video and CTV campaigns may have low CTR and still lift awareness, and accidental clicks can raise CTR without adding customers. Most teams read CTR next to viewability and CPA.
+
+How CTR Works
+
+CTR is measured in four steps.
+
+Count impressions
+
+The ad server records each time the ad is served.
+
+Count clicks
+
+Clicks are tracked through a redirect or click tag.
+
+Divide
+
+CTR equals clicks divided by impressions, times 100.
+
+Compare
+
+Teams compare CTR across creatives, placements and audiences to find winners.
+
+What Moves CTR
+
+Message and design
+
+A clear offer and strong visual earn more clicks.
+
+Relevance
+
+Ads that match intent or context get clicked more.
+
+Position
+
+Ads above the fold and in-content are seen and clicked more.
+
+Ad fatigue
+
+The same ad shown too often loses clicks over time.
+
+A Worked Example
+
+The Scenario
+
+Say a fintech brand runs four banner creatives for a credit card. After two weeks, one gets a 0.9% CTR while the others sit near 0.3%.
+
+The agency shifts budget to the winning creative and its placements, adds a frequency cap so it does not wear out, and checks CPA to confirm the extra clicks turn into applications rather than accidental taps.
+
+How to Measure CTR
+
+CTR: Clicks divided by impressions.
+
+CPC: Cost of each click.
+
+Viewability: Share of impressions actually seen.
+
+Conversion rate: Clicks that turn into actions.
+
+Common CTR Mistakes
+
+Treating CTR as success
+
+High CTR with no conversions is wasted spend.
+
+Ignoring accidental clicks
+
+Small mobile units and bad layouts inflate CTR.
+
+Comparing formats directly
+
+Search, display and video CTRs are not like for like.
+
+Never refreshing creative
+
+CTR drops as audiences tire of the same ad.
+
+How Adster Helps
+
+Adster DSP lets agencies test display, native and video creatives across quality supply, with viewability and fraud filters so the clicks you see are real, and reporting that ties CTR to conversions.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+CTR FAQs
+
+What is a good CTR for display ads?
+
+Most standard display banners see under 1%. Native and rich media often do better, and search is usually higher still.
+
+How do you calculate CTR?
+
+Divide clicks by impressions and multiply by 100. 40 clicks from 8,000 impressions is a 0.5% CTR.
+
+Does a high CTR mean a good campaign?
+
+Not always. Check that clicks lead to conversions and are not accidental or fraudulent.
+
+How can I improve CTR?
+
+Test clearer creatives, target closer to intent, place ads where they are seen, and cap frequency.
+
+Related Terms

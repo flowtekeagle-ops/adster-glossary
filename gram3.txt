@@ -1,0 +1,2016 @@
+=== price-floor ===
+What Is a Price Floor in Advertising?
+
+Price Floor Explained
+
+Every programmatic auction needs a starting point. Without one, an impression can sell for almost nothing when few buyers are active. A price floor, also called a reserve price, sets that minimum. It is usually set as a CPM in the SSP, ad server or mediation platform.
+
+Floors come in a few forms. A hard floor rejects every bid below it. A soft floor lets some lower bids through under certain rules. A dynamic floor changes by impression, based on data such as country, device, time of day and past bids. In Google Ad Manager, floors are set through unified pricing rules.
+
+Setting floors is a balancing act. Too low, and weak bids win, which drags down eCPM. Too high, and good bids are turned away, which hurts fill rate and total revenue. Most publishers now use data-driven floors that adjust often, which is why floor optimization is a key part of yield management.
+
+Floors also differ by deal type. Open auction floors protect the whole inventory, while private marketplace and preferred deal floors are agreed with specific buyers. A good setup keeps these separate, so a change to open market floors does not break a deal that a buyer is counting on.
+
+How Price Floor Works
+
+A price floor works in four steps during each auction.
+
+Floor is set
+
+The publisher or its platform sets a floor for the ad unit, country, device or deal.
+
+Bids arrive
+
+Buyers submit bids for the impression through the SSP or exchange.
+
+Bids are filtered
+
+Any bid below the floor is rejected before the winner is chosen.
+
+Winner or no sale
+
+The top bid above the floor wins. If none qualify, the slot is unfilled or goes to backup demand.
+
+Types of Price Floors
+
+Hard floor
+
+One firm minimum price. Simple to manage, but it ignores changes in demand.
+
+Soft floor
+
+Allows some bids below the line, often to keep fill up in quieter periods.
+
+Dynamic floor
+
+Changes for each impression based on demand signals and past bid data.
+
+Rule-based floor
+
+Different floors by country, format, device or advertiser category.
+
+A Worked Example
+
+The Scenario
+
+Say an education site uses one hard floor of the same CPM across all countries and devices. US desktop traffic often sells below its real value, while traffic from smaller markets rarely clears the floor at all.
+
+The site moves to rule-based floors by country and device, then to dynamic floors through Adster, which tunes floors with AI and brings 10+ DSPs into the auction. Valuable traffic now sells closer to what buyers will pay, and lower-value traffic still fills. eCPM rises in top markets, and fill rate recovers everywhere else.
+
+How to Measure Price Floor
+
+eCPM: Whether floors are raising earnings per 1,000 impressions.
+
+Fill rate: Whether floors are blocking too many bids.
+
+Bid spread: The spread of bids buyers submit, to guide where floors sit.
+
+Total revenue: The final measure of whether a floor change worked.
+
+Common Price Floor Mistakes
+
+One floor everywhere
+
+A single floor across countries and devices undervalues some traffic and blocks the rest.
+
+Never updating
+
+Demand changes by season and month. Static floors drift out of date.
+
+Floors on deals
+
+Deal floors set above what buyers agreed to cause deals to stop delivering.
+
+Watching eCPM only
+
+Higher eCPM from tighter floors can hide falling fill and lower total revenue.
+
+How Adster Helps
+
+Good floors depend on good demand data. Adster's Publisher Platform uses AI-driven bid optimization and dynamic floors, and brings 10+ DSP integrations and private deals so floors are set against real competition.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Price Floor FAQs
+
+What is a price floor in programmatic advertising?
+
+The minimum CPM a publisher will accept for an impression. Bids below it are rejected.
+
+What is the difference between a hard floor and a soft floor?
+
+A hard floor rejects every bid below it. A soft floor allows some lower bids through, usually to protect fill.
+
+What is a dynamic price floor?
+
+A floor that changes for each impression based on data such as country, device and past bids.
+
+How do I set the right price floor?
+
+Start from your bid data, set floors by country and format, then test and adjust often while watching both eCPM and fill rate.
+
+Related Terms
+
+
+
+=== private-marketplace ===
+What Is a Private Marketplace (PMP)?
+
+PMP Explained
+
+The open auction is open to almost any buyer. That gives scale, but publishers have little control over who wins, and premium inventory can sell at average prices. A private marketplace adds a gate. The publisher picks the buyers, the inventory and a minimum price, then packages it as a deal.
+
+Each deal has a deal ID. When a matching impression comes up, the SSP adds the deal ID to the bid request, and only the invited DSPs can bid on it. The auction still runs through RTB, so prices reflect live demand, but the floor is usually higher than in the open market.
+
+PMPs sit between the open auction and fully direct deals. A preferred deal gives one buyer a fixed price with first look, and programmatic guaranteed reserves a set number of impressions. PMPs keep some competition while giving both sides more control and transparency.
+
+For buyers, a PMP offers clearer inventory, better brand safety and access to placements that rarely reach the open auction. For publishers, it means higher prices for their best audiences and a direct line to the buyers who value them.
+
+Many publishers run a few well-defined PMPs, such as a premium section or a high-viewability placement, and keep the rest of their inventory in the open auction.
+
+How PMP Works
+
+A PMP deal runs in four steps.
+
+Publisher packages
+
+The publisher selects inventory, such as top placements or a content section, and sets a floor.
+
+Buyers are invited
+
+The deal ID is shared with chosen buyers, who add it to their DSP campaigns.
+
+Impression is offered
+
+When matching inventory loads, the SSP sends the bid request with the deal ID to invited buyers.
+
+Best bid wins
+
+Invited buyers bid in real time, and the top bid above the floor wins.
+
+PMP vs Other Deal Types
+
+Open auction
+
+Any buyer can bid. Most reach, least control and usually the lowest prices.
+
+Private marketplace
+
+Invited buyers bid in an auction with a higher floor and clear inventory.
+
+Preferred deal
+
+One buyer gets a first look at a fixed price, with no guarantee of volume.
+
+Programmatic guaranteed
+
+A fixed price and fixed volume, booked like a direct deal and served programmatically.
+
+A Worked Example
+
+The Scenario
+
+Say an auto news site sells its car review pages in the open auction. Car brands want those readers, but the site's inventory gets mixed in with millions of other impressions, and prices stay average.
+
+The site creates a PMP for its review and comparison pages, with a higher floor and a short list of auto and finance buyers. It shares the deal through Adster, which brings DSP buyers and private marketplace tools.
+
+Invited buyers now compete for a clear, premium audience, and the site earns more from its best content while keeping the rest in the open auction.
+
+How to Measure PMP
+
+Deal eCPM: What PMP impressions earn compared with the open auction.
+
+Bid rate: How often invited buyers bid on the deal.
+
+Win rate: How often bids clear the deal floor.
+
+Deal volume: How many impressions the deal actually delivers.
+
+Common PMP Mistakes
+
+Floors too high
+
+If buyers never clear the floor, the deal delivers nothing.
+
+Vague packages
+
+Deals with unclear inventory attract few buyers. Describe the audience and placements.
+
+Too many deals
+
+Dozens of small deals are hard to manage and split demand.
+
+No follow-up
+
+Inactive deal IDs need a check-in with buyers to fix setup issues.
+
+How Adster Helps
+
+PMPs work when the right buyers know about the deal. Adster's Publisher Platform supports private marketplaces and direct deals alongside 10+ DSP integrations, and Adster DSP gives agencies access to PMP supply from the buy side.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+PMP FAQs
+
+What is a private marketplace in programmatic advertising?
+
+An invite-only auction where a publisher sells selected inventory to chosen buyers through a deal ID.
+
+What is the difference between a PMP and the open auction?
+
+The open auction lets almost any buyer bid. A PMP limits bidding to invited buyers, usually with a higher floor.
+
+What is the difference between a PMP and programmatic guaranteed?
+
+A PMP is an auction with no volume promise. Programmatic guaranteed fixes both price and volume in advance.
+
+Who uses private marketplaces?
+
+Premium publishers selling high-value inventory, and agencies or brands that want quality placements with more transparency.
+
+Related Terms
+
+
+
+=== programmatic-advertising ===
+What Is Programmatic Advertising?
+
+Programmatic Advertising Explained
+
+Programmatic advertising uses software to buy and sell ads. An advertiser sets a budget, an audience and a price in a demand-side platform (DSP). A publisher offers its ad slots through a supply-side platform (SSP) or an ad exchange.
+
+When a person opens a page, app or streaming show, the two systems trade that single impression in about the time it takes the screen to load.
+
+Before programmatic, media was bought through phone calls, emails and signed insertion orders for fixed blocks of inventory. Programmatic replaces that with rules and data. Buyers pay for the impressions that match their audience, and publishers sell every slot to the highest bidder across many buyers at once.
+
+Today programmatic covers display, video, native, audio, connected TV (CTV) and in-app ads. It powers most digital ad spend on the open web, and the same logic now runs inside retail media networks too.
+
+How Programmatic Advertising Works
+
+Every programmatic ad goes through the same four steps in under a second.
+
+A slot loads
+
+A user opens a page or app. The publisher's ad code or SDK sends an ad request to its SSP or monetization platform.
+
+A bid request goes out
+
+The SSP sends a bid request to many DSPs with details such as device, location, ad size and context.
+
+Buyers bid
+
+Each DSP checks the impression against its campaigns and targeting, then returns a bid or passes.
+
+The winner serves
+
+The highest valid bid wins, the ad renders and both sides log the impression for billing and reporting.
+
+The Four Ways to Buy Programmatically
+
+Open auction
+
+Any approved buyer bids in real time. It gives the widest reach and the least control over where ads appear.
+
+Private marketplace
+
+A publisher invites selected buyers to bid on chosen inventory through a deal ID, often at higher floors.
+
+Preferred deal
+
+One buyer sees inventory at a fixed price before the auction, with no volume commitment.
+
+Programmatic guaranteed
+
+A buyer commits to a set number of impressions at a set price, delivered through programmatic pipes.
+
+A Worked Example
+
+The Scenario
+
+Say a sports news app runs the Adster SDK. When a football fan opens a match update, its interstitial slot goes to auction across 10+ DSP integrations, with a dynamic floor set for that country and device.
+
+A media agency buying through Adster DSP wants football fans on mobile for a sportswear client. Its bid clears the floor and wins, the ad shows, and both sides see the impression in their reports within seconds.
+
+How to Measure Programmatic Advertising
+
+CPM and eCPM: What buyers pay and what publishers earn per 1,000 impressions.
+
+Viewability: The share of impressions that had a real chance to be seen.
+
+CTR and conversions: How many people clicked and acted after seeing the ad.
+
+Fill rate: How often a publisher's slots get filled by a paying ad.
+
+Common Programmatic Advertising Mistakes
+
+Ignoring fees
+
+Platform, data and reseller fees can take a large share of spend. Ask for log-level data so you see what each impression really cost.
+
+Skipping supply checks
+
+Buying without checking ads.txt and sellers.json exposes budgets to spoofed and low-quality inventory.
+
+Chasing cheap CPMs
+
+The lowest CPM often means poor viewability or fraud. Judge supply by outcomes, such as viewable CPM and conversions.
+
+Setting and forgetting
+
+Programmatic needs weekly tuning of bids, floors, frequency caps and partners to keep results improving.
+
+How Adster Helps
+
+For a publisher, programmatic revenue depends on how many buyers compete for each impression and how well floors are set. Adster's Publisher Platform connects your web, app and CTV inventory to 10+ DSPs, private marketplaces and direct deals, and uses AI to tune bids, floors and refresh rates.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Programmatic Advertising FAQs
+
+What is programmatic advertising in simple words?
+
+It is software buying ad space for advertisers and software selling it for publishers. Each time a page or app loads, an auction runs and the best bid wins the slot, all in under a second.
+
+Is programmatic advertising the same as real-time bidding?
+
+No. Real-time bidding is one way to buy programmatically. Programmatic also covers private marketplaces, preferred deals and programmatic guaranteed, where prices or volumes are agreed in advance.
+
+How do publishers make money from programmatic?
+
+Publishers sell each impression to the highest bidder through SSPs, exchanges and monetization platforms. More competing buyers and well-set floors usually mean higher eCPMs.
+
+Who uses programmatic advertising?
+
+Brands and agencies use it to buy media through a DSP. Publishers, app developers and retailers use it to sell their ad space through SSPs, ad exchanges and monetization platforms.
+
+Related Terms
+
+
+
+=== programmatic-guaranteed ===
+What Is Programmatic Guaranteed (PG)?
+
+Programmatic Guaranteed Explained
+
+Traditional direct deals use an insertion order, manual trafficking and separate reports. That gives certainty but takes time and makes measurement hard. Open programmatic buying is fast and data-rich, but nothing is reserved. Programmatic guaranteed brings the two together.
+
+In a PG deal, the buyer and seller agree on price, volume, dates and inventory. The deal is set up with a deal ID in the publisher's ad server and the buyer's DSP.
+
+When matching impressions load, they are offered to the buyer first, and the buyer is expected to take them. There is no auction against other buyers.
+
+PG sits at the top of the programmatic direct range. A preferred deal fixes the price but not the volume, and a private marketplace fixes neither. Brands use PG for launches, sponsorships and premium video or CTV where they need guaranteed reach on specific publishers.
+
+For publishers, PG keeps the value of a direct sale while cutting the manual work. There is no need to traffic creatives by hand or reconcile separate reports, because delivery runs through the same programmatic systems as the rest of their inventory.
+
+For buyers, PG means their reserved campaigns sit in the same DSP as everything else, with the same targeting, frequency caps, brand safety and reporting.
+
+That makes it easier to plan reach across direct and open buys together. The main trade-off is flexibility, since the buyer commits to volume upfront and cannot simply pause when budgets shift.
+
+How Programmatic Guaranteed Works
+
+A PG deal runs in four steps.
+
+Terms are agreed
+
+Buyer and publisher agree on inventory, price, volume and flight dates.
+
+Deal is set up
+
+The publisher creates the deal in its ad server, and the buyer adds the deal ID to its DSP.
+
+Impressions are offered
+
+Matching impressions go to the buyer with priority over the open auction.
+
+Delivery is tracked
+
+Both sides track delivery against the agreed volume and fix any shortfall.
+
+PG vs Other Deal Types
+
+Programmatic guaranteed
+
+Fixed price and fixed volume, with reserved inventory.
+
+Preferred deal
+
+Fixed price with first look, but the buyer can pass.
+
+Private marketplace
+
+Invite-only auction, with no volume promise.
+
+Open auction
+
+Any buyer can bid, with no reserved inventory or price.
+
+A Worked Example
+
+The Scenario
+
+Say an agency is launching a new phone for a client and needs one million video impressions on two top sports apps during a big match week. Bidding in the open auction risks losing those impressions to other buyers.
+
+The agency books a PG deal with each publisher at a fixed CPM and volume, then runs it through Adster DSP next to its other programmatic campaigns.
+
+It gets guaranteed reach on the exact inventory it wanted, uses the same targeting and frequency controls as the rest of the plan, and reports everything in one place.
+
+How to Measure Programmatic Guaranteed
+
+Delivery pacing: How delivery is tracking against the agreed volume.
+
+CPM: The fixed price paid per 1,000 impressions.
+
+Viewability: The share of guaranteed impressions that were seen.
+
+Reach and frequency: How many people saw the ad and how often.
+
+Common Programmatic Guaranteed Mistakes
+
+Rejecting impressions
+
+Tight targeting on the buyer side can block guaranteed impressions and cause under-delivery.
+
+Loose terms
+
+Vague inventory or dates lead to disputes. Write the deal clearly.
+
+No frequency cap
+
+Guaranteed volume on a small audience can mean too many repeats.
+
+Ignoring makegoods
+
+Agree in advance what happens if the publisher under-delivers.
+
+How Adster Helps
+
+PG works best inside a full programmatic plan. Adster DSP lets agencies run deals and private marketplace buys alongside open supply from Google Authorized Buyers and OpenRTB partners, across display, video, native and CTV, in one console.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Programmatic Guaranteed FAQs
+
+What is programmatic guaranteed?
+
+A programmatic deal with a fixed price and a guaranteed number of impressions, agreed in advance between buyer and publisher.
+
+What is the difference between programmatic guaranteed and a PMP?
+
+PG fixes both price and volume with no auction. A PMP is an invite-only auction with no volume promise.
+
+What is the difference between programmatic guaranteed and a preferred deal?
+
+Both fix the price. PG also guarantees volume, while a preferred deal lets the buyer pass on impressions.
+
+When should advertisers use programmatic guaranteed?
+
+For launches, sponsorships and premium placements where guaranteed reach on specific publishers matters.
+
+Related Terms
+
+
+
+=== real-time-bidding ===
+What Is Real-Time Bidding (RTB)?
+
+RTB Explained
+
+Before RTB, ads were mostly sold in bulk. An advertiser bought a set number of impressions on a site at a fixed price, whoever happened to see them.
+
+RTB changed this by selling one impression at a time. Each time an ad slot loads, buyers can look at who is likely to see it and decide what that single view is worth to them.
+
+The auction is fast. The publisher's SSP sends a bid request to many DSPs, each DSP decides whether to bid and how much, and the highest valid bid wins. All of this happens in well under a second, using the OpenRTB standard so different platforms can talk to each other.
+
+RTB is the engine behind the open auction and most programmatic advertising. It also powers private marketplaces, where only invited buyers can bid. Most auctions today are first price, so the winner pays what it bid, which is why buyers use bid shading to avoid overpaying.
+
+For publishers, RTB means every impression is priced by live demand. For buyers, it means paying only for impressions that match their goals. The key requirement on both sides is good data: clear bid requests from sellers and sharp bidding logic from buyers.
+
+How RTB Works
+
+One RTB auction runs in four steps.
+
+Ad slot loads
+
+A user opens a page or app screen, and the ad slot sends a request to the SSP.
+
+Bid request goes out
+
+The SSP shares details such as format, device, location and content with many DSPs.
+
+DSPs bid
+
+Each DSP checks its campaigns and targeting, then replies with a bid or a pass.
+
+Winner is served
+
+The highest bid above the floor wins, and its ad is shown to the user.
+
+Where RTB Shows Up
+
+Open auction
+
+Any approved buyer can bid. It offers the most reach at market prices.
+
+Private marketplace
+
+Invited buyers bid on premium inventory through a deal ID.
+
+In-app bidding
+
+App networks bid on each impression inside a mediation setup.
+
+CTV and video
+
+Streaming apps sell ad breaks through RTB, often with pod bidding.
+
+A Worked Example
+
+The Scenario
+
+Say a travel blog sells ads at a fixed CPM to two networks. A reader planning a Hawaii trip is worth far more to a hotel brand than an average visitor, but the blog gets the same price for both.
+
+The blog moves its inventory into RTB through SSPs and Adster. Now each impression is sold on its own merits.
+
+Travel and hotel buyers bid more for readers on destination guides, while other pages still sell at fair market prices. With floors that adjust to demand, the blog earns more from its most valuable pages without adding ads.
+
+How to Measure RTB
+
+Bid requests: How many auctions your inventory enters.
+
+Bid rate: How often buyers respond with a bid.
+
+Clearing price: What winning bids actually pay.
+
+Win rate: For buyers, how often their bids win.
+
+Common RTB Mistakes
+
+Floors too low
+
+Very low floors let weak bids win in a first-price auction.
+
+Slow auctions
+
+Long timeouts delay ads and hurt user experience and viewability.
+
+Poor data signals
+
+Bid requests with missing details get fewer and lower bids.
+
+Ignoring quality
+
+RTB brings more buyers and more risk. Use brand safety and fraud checks.
+
+How Adster Helps
+
+Adster works on both sides of RTB. Its Publisher Platform brings 10+ DSP integrations and AI-tuned floors to sell inventory, and Adster DSP lets agencies buy across Google Authorized Buyers, OpenRTB partners and private marketplaces.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+RTB FAQs
+
+How does real-time bidding work?
+
+When an ad slot loads, the SSP sends a bid request to many DSPs. They bid in milliseconds, and the highest valid bid wins the impression.
+
+What is the difference between RTB and programmatic?
+
+Programmatic is any automated ad buying. RTB is the auction method within programmatic, and programmatic direct deals can skip the auction.
+
+How fast is real-time bidding?
+
+The full auction usually completes in a few hundred milliseconds, while the page or app loads.
+
+Is RTB first price or second price?
+
+Most RTB auctions now use first-price rules, where the winner pays its own bid.
+
+Related Terms
+
+
+
+=== retail-media-network ===
+What Is a Retail Media Network (RMN)?
+
+Retail Media Network Explained
+
+Retailers sit on two valuable things: shoppers who are ready to buy and data on what those shoppers purchase. A retail media network turns both into ad revenue. Brands pay to show sponsored products, banners and videos to people browsing and searching on the retailer's platform.
+
+For brands, the appeal is closeness to the sale. Ads appear right where people shop, and the retailer can tie ad views to actual purchases through closed-loop attribution. For retailers, ad revenue usually carries much higher margins than selling products, which is why large retailers and marketplaces around the world have built RMNs.
+
+An RMN usually runs ads in three places. Onsite ads appear on the retailer's own site and app. Offsite ads use the retailer's shopper data to reach people on other sites, social media and CTV. In-store ads run on screens in physical stores. Most retailers start onsite and expand from there.
+
+Building an RMN takes more than ad slots. Retailers need an ad server that ranks sponsored products by relevance, a way for brands to buy campaigns, clear rules on how many ads appear and reports that tie ads to sales.
+
+Building all of this in-house can take a large tech team and a long time, which is why many marketplaces and retailers choose a white-label platform and focus on selling to brands. A strong RMN also keeps shoppers in mind, because ads that feel useful protect the trust that makes the network valuable.
+
+How Retail Media Network Works
+
+A retail media network runs in four steps.
+
+Ad space is defined
+
+The retailer decides where ads can appear, such as search results, product pages and the homepage.
+
+Brands buy campaigns
+
+Brands and sellers buy through a self-serve portal or a managed team.
+
+Ads are served
+
+The platform matches ads to shoppers using search terms, categories and shopper data.
+
+Sales are measured
+
+The retailer links ad views and clicks to purchases and reports ROAS.
+
+Common Retail Media Ad Formats
+
+Sponsored products
+
+Promoted listings in search results and category pages.
+
+Banners and display
+
+Visual ads on the homepage, category pages and checkout.
+
+Brand stores
+
+Branded pages inside the marketplace that showcase a brand's range.
+
+Video ads
+
+Video placements on product pages, feeds and offsite channels.
+
+A Worked Example
+
+The Scenario
+
+Say a home décor marketplace has thousands of sellers and steady traffic, but thin margins on each sale. Sellers keep asking how they can get more visibility in search results.
+
+The marketplace launches its own retail media network on Adster's Retail Media Platform, under its own brand. It opens sponsored listings first, then adds banners and brand stores. Sellers buy ads through a self-serve portal, shoppers see relevant products, and the marketplace adds a new, high-margin revenue line from its existing traffic.
+
+How to Measure Retail Media Network
+
+Ad revenue: Total revenue the network earns from ads.
+
+ROAS: Sales generated per unit of ad spend for advertisers.
+
+Attributed sales: Purchases linked to ad views or clicks.
+
+New-to-brand: The share of buyers who had not bought the brand recently.
+
+Common Retail Media Network Mistakes
+
+Too many ads
+
+Crowding search results with ads hurts the shopping experience and long-term trust.
+
+Weak relevance
+
+Ads for products that do not match the search annoy shoppers and waste spend.
+
+Poor reporting
+
+Brands expect clear, closed-loop results. Weak reports limit repeat spend.
+
+Starting too big
+
+Launching every format at once is hard. Start with sponsored products and grow.
+
+How Adster Helps
+
+Adster's white-label Retail Media Platform lets marketplaces and retailers launch their own RMN. It supports sponsored listings, banners, video and brand stores on the retailer's own app and site, under the retailer's brand.
+
+Adster Retail Media Platform
+
+Sell sponsored listings, banners, video and brand stores to the brands and sellers on your marketplace, under your own brand.
+
+Retail Media Network FAQs
+
+What is a retail media network?
+
+An advertising business run by a retailer or marketplace that sells ad space to brands, using its own shopper data.
+
+Why are retailers building retail media networks?
+
+Ad revenue usually carries higher margins than product sales, and brands want to reach shoppers close to purchase.
+
+What is the difference between onsite and offsite retail media?
+
+Onsite ads run on the retailer's own site and app. Offsite ads use the retailer's data to reach shoppers elsewhere.
+
+Can smaller marketplaces run a retail media network?
+
+Yes. A white-label retail media platform lets them launch without building the technology themselves.
+
+Related Terms
+
+
+
+=== retargeting ===
+What Is Retargeting?
+
+Retargeting Explained
+
+Most visitors leave a site without buying. Retargeting follows up with ads on other sites, apps and platforms to remind them of what they looked at.
+
+There are two main kinds. Pixel-based retargeting tags visitors with a pixel or SDK and shows them ads as they browse. List-based retargeting uploads a customer list, such as emails, and matches it to users on a platform.
+
+Retargeting and remarketing are often used to mean the same thing. Some teams use remarketing only for email follow-ups, and retargeting for paid ads.
+
+Retargeting usually shows a strong ROAS, because the audience is already interested. That can overstate its value, since some of those people would have come back anyway. With third-party cookies reaching fewer browsers, first-party lists and logged-in audiences matter more.
+
+How Retargeting Works
+
+Retargeting works in four steps.
+
+Tag visitors
+
+A pixel or SDK records who visited which pages or used which features.
+
+Build audiences
+
+Visitors are grouped, such as cart abandoners or product viewers.
+
+Serve ads
+
+A DSP or platform shows those people relevant ads elsewhere.
+
+Cap and exclude
+
+Frequency caps limit repeats and buyers are removed from the list.
+
+Common Retargeting Audiences
+
+Abandoned carts
+
+People who added items but did not pay.
+
+Product viewers
+
+People who viewed a product or category.
+
+Past buyers
+
+Customers who have not bought in a while.
+
+Video viewers
+
+People who watched most of a video ad.
+
+A Worked Example
+
+The Scenario
+
+Say an online shoe store retargets everyone who visited in the last 30 days, with the same banner, and caps nothing. ROAS looks high, but customers complain about seeing the ad constantly.
+
+Its agency splits audiences into cart abandoners for 7 days and product viewers for 14, shows dynamic ads with the exact shoes viewed, adds a frequency cap and excludes recent buyers. Spend falls by a third while sales from retargeting hold steady.
+
+How to Measure Retargeting
+
+ROAS: Revenue returned per unit of spend.
+
+CPA: Cost per recovered sale.
+
+Frequency: Times each person sees the ad.
+
+Incremental lift: Sales that would not have happened without ads.
+
+Common Retargeting Mistakes
+
+No frequency cap
+
+Constant ads annoy people and waste spend. Cap ads per user per day.
+
+Not excluding buyers
+
+Chasing people who just bought wastes budget. Exclude recent purchasers for a set window.
+
+One message for all
+
+Cart abandoners and casual browsers are at different stages. Use separate audiences, windows and creative.
+
+Reading ROAS as lift
+
+Many retargeted buyers would have come back anyway. Run a holdout test to see true incremental sales.
+
+How Adster Helps
+
+Adster DSP lets agencies run retargeting across display, native, video and CTV in one login, with first-party audiences, frequency caps and log-level reporting to see what retargeting really adds.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Retargeting FAQs
+
+What is retargeting?
+
+Showing ads to people who already interacted with your site, app or brand.
+
+What is the difference between retargeting and remarketing?
+
+They often mean the same. Some teams use remarketing for email and retargeting for paid ads.
+
+How long should a retargeting window be?
+
+It depends on the buying cycle. Days for low-cost items, weeks or months for high-ticket ones.
+
+Does retargeting work without cookies?
+
+Yes, using first-party lists, logged-in users and platform audiences.
+
+Related Terms
+
+
+
+=== rewarded-ad ===
+What Is a Rewarded Ad?
+
+Rewarded Ad Explained
+
+Most ads interrupt. A rewarded ad is different because the user decides to watch it. A game might offer an extra life after a loss, or a news app might open a premium article, in return for watching a short video. The user gets something they want, and the app earns ad revenue.
+
+This opt-in design is why rewarded ads are among the best-paying formats in app monetization. Users watch until the end to get the reward, so completion rates are high and advertisers get full attention. Many apps see their highest eCPMs on rewarded video, often well above banners and close to or above interstitials.
+
+Rewarded ads also fit well with in-app purchases. Users who would never pay can still earn items by watching ads, which keeps them playing longer. This mix is often called hybrid monetization. There is also a rewarded interstitial format, which shows at natural breaks with an option to skip.
+
+Placement matters as much as the reward. The best offers appear at moments when users want something, such as after losing a level, before a hard stage or when they run low on coins.
+
+Testing the reward size, the offer wording and the number of daily views helps find the balance between revenue and a happy player base.
+
+How Rewarded Ad Works
+
+A rewarded ad moment runs in four steps.
+
+Offer is shown
+
+The app shows a clear prompt, such as "Watch a video for 50 coins", at a moment the user cares about.
+
+User opts in
+
+The user taps to watch. If they decline, nothing is shown and the experience continues.
+
+Ad plays
+
+A full-screen video or playable ad runs, usually 15 to 30 seconds, sold through mediation or bidding.
+
+Reward is given
+
+Once the ad completes, the app grants the reward through a server or client callback.
+
+Where Rewarded Ads Work Best
+
+Extra lives and coins
+
+Players watch to continue a level, double winnings or get in-game currency.
+
+Premium content
+
+News and media apps open a premium article or chapter for one view.
+
+Premium features
+
+Utility apps turn on a pro feature or remove ads for a set time.
+
+Discounts and points
+
+Shopping and loyalty apps give points or coupons for watching.
+
+A Worked Example
+
+The Scenario
+
+Say a word game app runs an interstitial after every level and a banner on the home screen. Players complain about the ads, session length is dropping, and ad revenue per user is flat.
+
+The team removes one interstitial slot and adds a rewarded video that lets players get hints or a second chance. Rewarded impressions are sold through mediation with extra DSP demand from Adster. Players use the offer willingly, rewarded eCPMs are high, and ARPDAU rises while complaints fall.
+
+How to Measure Rewarded Ad
+
+Rewarded eCPM: Earnings per 1,000 rewarded views.
+
+Completion rate: The share of rewarded ads watched to the end.
+
+Opt-in rate: The share of users who accept the offer when shown.
+
+ARPDAU: Average revenue per daily active user.
+
+Common Rewarded Ad Mistakes
+
+Weak rewards
+
+If the reward is not worth 30 seconds, users ignore it and impressions drop.
+
+Too many offers
+
+Offering rewards everywhere cheapens them and can hurt in-app purchase revenue.
+
+Broken callbacks
+
+If the reward fails to arrive after the ad, users lose trust fast.
+
+Hidden placement
+
+Offers buried in menus get few views. Show them at natural decision points.
+
+How Adster Helps
+
+Rewarded ads earn the most when many buyers compete for each view. Adster's Publisher Platform offers SDKs for Android, iOS, web and Unity and brings 10+ DSP integrations with AI-tuned floors to every rewarded impression.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Rewarded Ad FAQs
+
+What is a rewarded video ad?
+
+A full-screen video ad that users choose to watch in return for an in-app reward such as coins, lives or premium content.
+
+Why do rewarded ads pay more?
+
+Users opt in and usually watch to the end, so advertisers get full attention and bid more.
+
+What is the difference between a rewarded ad and an interstitial?
+
+An interstitial appears at a break without the user choosing it. A rewarded ad is opt-in and gives the user something in return.
+
+Do rewarded ads hurt in-app purchases?
+
+Usually not when rewards are balanced. Many apps find rewarded ads earn from users who would never buy.
+
+Related Terms
+
+
+
+=== roas ===
+What Is ROAS in Advertising?
+
+ROAS Explained
+
+ROAS is the simplest way to judge whether paid media pays for itself. You divide the revenue that ads brought in by what you spent on those ads. It is shown as a ratio such as 4:1, a multiple such as 4x, or a percentage such as 400%.
+
+ROAS is not the same as ROI. ROAS looks only at revenue and ad spend. ROI also takes out product costs, agency fees and other overheads, so a campaign can show a healthy ROAS and still lose money once margins are counted.
+
+The number depends heavily on attribution. A last-click model, a 7-day window and a 30-day window can give very different ROAS for the same campaign. Performance teams usually agree the model first and then set a target ROAS, often called a break-even ROAS, from product margin.
+
+In programmatic buying, ROAS sits next to CPA and CPM. CPM tells you what reach cost, CPA what each customer cost, and ROAS what that spend earned back.
+
+How ROAS Works
+
+ROAS is worked out in four steps.
+
+Track revenue
+
+A pixel, SDK or server-side feed records orders or in-app revenue and ties them back to ads.
+
+Attribute it
+
+An attribution model decides which ad, channel or campaign gets credit for each sale.
+
+Divide by spend
+
+ROAS equals attributed revenue divided by ad spend for the same period and campaigns.
+
+Compare to target
+
+Teams compare actual ROAS with break-even ROAS to decide where to scale or cut.
+
+What Moves ROAS
+
+Who you reach
+
+Buyers close to purchase return more revenue than cold, broad audiences.
+
+Price and margin
+
+Higher order values lift ROAS even when conversion rates stay the same.
+
+How credit is given
+
+Longer windows and view-through credit usually raise reported ROAS.
+
+Ad and landing page
+
+Clear creative and a fast landing page turn more clicks into orders.
+
+A Worked Example
+
+The Scenario
+
+Say a direct-to-consumer apparel brand spends $50,000 in a month on display, video and retargeting and tracks $200,000 in attributed sales. Its ROAS is $200,000 divided by $50,000, or 4x.
+
+The brand has a 40% gross margin, so its break-even ROAS is 2.5x. Every campaign above that line earns money, so its agency moves budget from a 1.8x prospecting line into lookalike audiences that return over 4x, keeps retargeting capped, checks lift with a holdout test, and uses CPM and CTR to spot weak placements early.
+
+How to Measure ROAS
+
+ROAS: Attributed revenue divided by ad spend.
+
+CPA: Ad spend divided by conversions.
+
+Conversion rate: Orders as a share of clicks or visits.
+
+Average order value: Revenue per order, which lifts ROAS directly.
+
+Common ROAS Mistakes
+
+Treating ROAS as profit
+
+A 3x ROAS can still lose money once product and fees are counted.
+
+Comparing different models
+
+ROAS from last-click and data-driven attribution are not comparable.
+
+Chasing only retargeting
+
+High ROAS on people who would buy anyway hides weak growth.
+
+Short windows for long sales
+
+B2B and high-ticket buys need longer windows to show true ROAS.
+
+How Adster Helps
+
+Adster DSP gives agencies one place to buy display, video, native and CTV, with log-level reporting so you can tie spend to revenue line by line and move budget toward the placements that earn it back.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+ROAS FAQs
+
+What is a good ROAS?
+
+It depends on margin. A common rule of thumb is 4x, but your break-even ROAS is 1 divided by gross margin, so a 25% margin needs at least 4x to break even.
+
+How do you calculate ROAS?
+
+Divide revenue from ads by ad spend. $100,000 of revenue from $20,000 of spend is a 5x ROAS.
+
+What is the difference between ROAS and ROI?
+
+ROAS compares revenue with ad spend only. ROI compares profit with all costs.
+
+Is ROAS a percentage or a ratio?
+
+Both are used. 4:1, 4x and 400% all describe the same result.
+
+Related Terms
+
+
+
+=== sponsored-products ===
+What Are Sponsored Products?
+
+Sponsored Products Explained
+
+When a shopper searches a marketplace for running shoes, some of the first results are paid. Those are sponsored products. A brand or seller bids for its listing to appear higher in search, on category pages or on a competitor's product page.
+
+They are the core format of retail media because they reach shoppers at the moment of purchase. Retailers price them by cost per click through keyword or product auctions, and rank ads by both bid and relevance so results stay useful.
+
+Because the retailer sees the sale, sponsored products offer closed-loop measurement: the brand knows which ad led to which purchase. That is why retail media has become one of the fastest-growing parts of digital advertising.
+
+How Sponsored Products Work
+
+A sponsored product ad runs in four steps.
+
+Brands set bids
+
+A seller picks products, keywords or targets and sets a cost-per-click bid and budget.
+
+A shopper searches
+
+The retailer's ad server finds eligible sponsored listings for the search or page.
+
+The auction ranks ads
+
+Listings are ranked by bid and relevance, and the top ones appear among organic results.
+
+Sales are tracked
+
+Clicks and purchases are matched to the ad, and the brand sees ROAS in its dashboard.
+
+Where Sponsored Products Appear
+
+Top of search
+
+Paid listings at the top of search results, the most valuable spot.
+
+Product detail pages
+
+Listings on similar or competing products' pages.
+
+Category pages
+
+Promoted products inside category and deal pages.
+
+Cart and checkout
+
+Add-on products suggested just before purchase.
+
+A Worked Example
+
+The Scenario
+
+Say a grocery marketplace has 3,000 sellers, and brands keep asking how to get their products seen. The marketplace has no ad business and is leaving revenue on the table.
+
+It launches sponsored products on Adster's Retail Media Platform under its own brand. Sellers bid on search terms like olive oil and coffee, ads appear in search with a sponsored label, and the marketplace earns ad revenue while sellers see which ads led to orders.
+
+How to Measure Sponsored Products
+
+ROAS: Sales from ads divided by ad spend, the main metric for brands.
+
+CPC: What each click costs in the auction.
+
+CTR: Clicks per sponsored impression, a sign of relevance.
+
+Ad revenue per search: What the retailer earns from ads for each search, without hurting conversion.
+
+Common Sponsored Products Mistakes
+
+Too many ads
+
+Filling results with ads hurts shopper experience and total sales. Cap ad slots per page.
+
+Bid only ranking
+
+Ranking only by bid shows poor matches. Weigh relevance so ads stay useful.
+
+No seller tools
+
+Sellers need simple self-serve bidding and clear reports, or they won't spend.
+
+Hiding the label
+
+Sponsored listings must be clearly marked to keep shopper trust.
+
+How Adster Helps
+
+For marketplaces and retailers, sponsored products are the fastest way to start a retail media business. Adster's white-label Retail Media Platform lets you sell sponsored listings, banners, video and brand stores on your own app and site, under your brand.
+
+Adster Retail Media Platform
+
+Sell sponsored listings, banners, video and brand stores to the brands and sellers on your marketplace, under your own brand.
+
+Sponsored Products FAQs
+
+What are sponsored products?
+
+Ads that promote individual product listings in a retailer's search results and product pages, marked as sponsored.
+
+How are sponsored products priced?
+
+Usually by cost per click, through an auction where sellers bid on keywords or products.
+
+What is the difference between sponsored products and sponsored brands?
+
+Sponsored products promote single listings. Sponsored brands show a brand's logo, headline and several products together.
+
+Why are sponsored products part of retail media?
+
+They are sold by the retailer using its own shopper data and placed on its own site, which is what defines retail media.
+
+Related Terms
+
+
+
+=== ssai ===
+What Is SSAI in Video Advertising?
+
+SSAI Explained
+
+In a normal web video, the player fetches ads separately from the content, which is called client-side ad insertion, or CSAI. With SSAI, a server fetches the ads and splices them into the stream before it reaches the device.
+
+Because ads and content arrive together, SSAI makes playback smoother, works on devices that cannot run ad scripts, and is much harder for ad blockers to remove. It is standard for live sport, CTV and FAST channels.
+
+The trade-off is measurement. Since the server, not the device, requests the ad, the server has to pass device and viewer details to buyers and send tracking events on the player's behalf. IAB guidelines and VAST 4 cover how to do this correctly.
+
+For publishers, SSAI often lifts fill rate and completion rates, which makes video inventory more valuable to buyers.
+
+How SSAI Works
+
+SSAI works in four steps.
+
+Ad break is marked
+
+Cue points in the stream show where an ad break starts and how long it is.
+
+Server requests ads
+
+The SSAI server calls the ad server with details of the viewer and device.
+
+Ads are stitched
+
+The server transcodes the ads to match the stream and splices them in.
+
+Events are reported
+
+The server or player sends impression and quartile beacons to buyers.
+
+SSAI vs Client-Side Insertion
+
+Smoother
+
+No buffering gap between content and ads.
+
+Harder to block
+
+Ads come from the same stream as content.
+
+Wider reach
+
+Works on TVs and boxes with limited players.
+
+More complex
+
+Needs careful passing of device data and beacons.
+
+A Worked Example
+
+The Scenario
+
+Say a streaming app shows live sports and runs client-side ads. On smart TVs, ads buffer, some fail to load, and its fill rate during matches is about 55%.
+
+It moves live streams to SSAI with VAST 4 tracking. Breaks now play without gaps, ad-blocked web viewers see ads again, and fill rate during matches rises above 80%, which lets it raise price floors on premium breaks.
+
+How to Measure SSAI
+
+Fill rate: Share of ad slots filled.
+
+Completion rate: Share of ads watched to the end.
+
+Ad error rate: Failed ad plays per request.
+
+eCPM: Revenue per 1,000 ad impressions.
+
+Common SSAI Mistakes
+
+Not passing device data
+
+The server, not the device, calls the ad server. Without device IP, user agent and IDs, buyers cannot target or verify, so bids drop. Forward them per IAB guidelines.
+
+Repeating ads in one break
+
+Without competitive separation and deduplication, the same or rival ads play back to back. Set pod rules in the ad server.
+
+Loose tracking
+
+Missing impression and quartile beacons undercount delivery and buyers stop trusting the numbers. Fire beacons consistently from the server or player.
+
+No creative transcoding
+
+Ads in the wrong bitrate or format fail or look poor. Pre-transcode creatives to match the stream.
+
+How Adster Helps
+
+Adster helps publishers and streaming apps earn more from video and CTV inventory, with programmatic demand, deal management and reporting across every partner in one place.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+SSAI FAQs
+
+What does SSAI stand for?
+
+Server-side ad insertion, also called ad stitching or dynamic ad insertion.
+
+What is the difference between SSAI and CSAI?
+
+SSAI splices ads into the stream on a server. CSAI has the player fetch and play ads separately.
+
+Why is SSAI used for CTV?
+
+It plays smoothly on TVs and boxes with limited players and is hard to block.
+
+Does SSAI stop ad blockers?
+
+It makes ads much harder to block because they arrive in the same stream as the content.
+
+Related Terms
+
+
+
+=== supply-side-platform ===
+What Is a Supply-Side Platform (SSP)?
+
+SSP Explained
+
+Publishers have ad space to sell, and advertisers want to buy it. The SSP is the publisher's side of that trade. It packages each impression with details such as size, device, location and page content, then offers it to many buyers at once through real-time bidding.
+
+On the other side sit demand-side platforms, which advertisers and agencies use to buy. The SSP sends bid requests to DSPs, collects their bids, applies the publisher's floors and rules, and passes the winner to the ad server. Many SSPs also run their own ad exchange, so the line between the two has blurred.
+
+An SSP gives publishers control. They can block unwanted advertisers or categories, set floors by country or format, create private marketplace deals and see detailed reports on who bought what. In return, the SSP takes a fee, usually a share of the revenue. Most publishers work with several SSPs, often connected through header bidding.
+
+Choosing SSPs is about unique demand. Each SSP connects to a slightly different set of buyers, so the right mix depends on a publisher's audience, formats and countries. Publishers should compare net revenue, fill and latency for each SSP, and drop those that mostly resell demand already present.
+
+How SSP Works
+
+An SSP sells each impression in four steps.
+
+Impression is offered
+
+A page or app loads an ad slot, and the SSP receives the request with its details.
+
+Bids are requested
+
+The SSP sends a bid request to connected DSPs and exchanges using OpenRTB.
+
+Auction runs
+
+The SSP compares bids, checks floors and rules, and picks the highest valid bid.
+
+Ad is delivered
+
+The winning ad goes back to the ad server or page, and the SSP records the sale.
+
+What an SSP Gives Publishers
+
+Access to buyers
+
+One connection reaches many DSPs and advertisers worldwide.
+
+Floors and blocks
+
+Rules to set minimum prices and block brands or categories.
+
+Private marketplaces
+
+Tools to sell premium inventory to chosen buyers through deals.
+
+Detailed reporting
+
+Data on bids, wins, buyers and revenue for each placement.
+
+A Worked Example
+
+The Scenario
+
+Say an entertainment site sells all its inventory through one ad network. It has no control over who buys, no floors by country and no way to offer its best placements to premium buyers.
+
+The team connects two SSPs through header bidding and adds Adster, which brings 10+ DSP integrations and private marketplaces.
+
+They set floors by country, block a few unwanted categories and offer their top in-article slot as a PMP deal to selected buyers. More buyers now compete for each impression, and the team can see exactly where revenue comes from.
+
+How to Measure SSP
+
+eCPM: Earnings per 1,000 impressions, by SSP.
+
+Fill rate: The share of requests each SSP fills.
+
+Win rate: How often each SSP wins the ad server auction.
+
+Take rate: The fee each SSP keeps from your revenue.
+
+Common SSP Mistakes
+
+Too many SSPs
+
+Overlapping SSPs that resell the same demand add latency without adding buyers.
+
+Hidden fees
+
+Not checking take rates and ad tech tax makes it hard to know what each SSP really pays.
+
+Missing ads.txt lines
+
+SSPs not listed in ads.txt lose bids from most DSPs.
+
+No deal strategy
+
+Selling everything in the open auction leaves premium inventory underpriced.
+
+How Adster Helps
+
+More buyers in the auction means better prices for your inventory. Adster's Publisher Platform works alongside your existing setup and brings 10+ DSP integrations, private marketplaces, direct deals and AI-tuned floors for web, app and CTV.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+SSP FAQs
+
+What is the difference between an SSP and a DSP?
+
+An SSP helps publishers sell ad space. A DSP helps advertisers buy it. They meet in real-time auctions.
+
+What is the difference between an SSP and an ad exchange?
+
+An ad exchange is the marketplace where buying and selling happen. An SSP is the publisher's tool to manage that selling, and many SSPs run their own exchange.
+
+How do SSPs make money?
+
+Most take a share of the revenue from each impression they sell, often called a take rate.
+
+Do I need more than one SSP?
+
+Most publishers use several, because each brings some unique buyers. Too many can add latency, so keep the ones that earn.
+
+Related Terms
+
+
+
+=== the-trade-desk ===
+What Is The Trade Desk?
+
+The Trade Desk Explained
+
+The Trade Desk is one of the largest demand-side platforms. Unlike DV360 and Amazon DSP, it does not own media of its own, which it presents as a reason buyers can trust it to stay neutral across supply.
+
+It is self-serve and aimed at agencies and larger advertisers. Buyers log in, build campaigns, choose audiences and supply, and the platform bids in real-time bidding auctions across exchanges and private marketplaces.
+
+The Trade Desk is known for CTV, data marketplace access and its work on identity. It led the open-source Unified ID 2.0, an email-based identifier meant to replace third-party cookies, and its AI tools are branded Kokai.
+
+The platform charges a fee as a share of media spend, and agencies usually add their own fee on top. Large spend commitments are typical, which is one reason smaller agencies look at white-label DSPs.
+
+How The Trade Desk Works
+
+Buying on The Trade Desk works in four steps.
+
+Plan the campaign
+
+Buyers set goals, budgets and flights in the platform.
+
+Pick audiences and supply
+
+They layer first-party, third-party and contextual data with chosen exchanges and deals.
+
+Bid automatically
+
+The platform bids on each impression using the campaign's goals.
+
+Optimize
+
+Buyers adjust bids, supply and creative based on reports.
+
+What Buyers Weigh
+
+Open internet supply
+
+Broad access to web, app, audio and CTV inventory.
+
+Platform fee
+
+A share of spend goes to the platform before media.
+
+Identity tools
+
+UID2 and data partners help targeting without cookies.
+
+Minimums
+
+Contracts often suit agencies with steady, large spend.
+
+A Worked Example
+
+The Scenario
+
+Say a mid-size agency runs CTV and display for five brands and wants one DSP for the open web.
+
+It compares The Trade Desk with DV360 and a white-label DSP. The Trade Desk offers strong CTV reach, DV360 fits clients deep in Google tools, and the white-label option lets the agency sell programmatic under its own brand without a large spend commitment.
+
+How to Measure The Trade Desk
+
+CPM: Cost of 1,000 impressions.
+
+Working media: Share of spend that reaches publishers.
+
+Viewability: Share of ads actually seen.
+
+CPA: Cost of each conversion.
+
+Common The Trade Desk Mistakes
+
+Ignoring the fee stack
+
+The platform fee plus agency fees can take a large share of spend. Show clients working media alongside total spend.
+
+Buying open exchange only
+
+Open auction gives scale but uneven quality. Add PMPs and curated deals for the inventory that matters to the client.
+
+No supply path review
+
+The same impression reaches the platform through several resellers. Use SPO and prefer direct paths to cut duplicate fees.
+
+Skipping UID2 and first-party data
+
+Cookie-only targeting misses Safari and Firefox users. Onboard client CRM data through UID2 or data partners.
+
+How Adster Helps
+
+Adster DSP is a white-label DSP for agencies, with Google, Meta and open programmatic in one login, fees of 10%, 8% or 6% of spend by tier, no setup fee and no monthly minimum.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+The Trade Desk FAQs
+
+Is The Trade Desk a DSP?
+
+Yes. It is an independent demand-side platform for buying programmatic ads.
+
+Who uses The Trade Desk?
+
+Mostly agencies and large brands with in-house teams.
+
+What is UID2?
+
+Unified ID 2.0, an open-source identifier based on hashed email, led by The Trade Desk as a cookie alternative.
+
+How is The Trade Desk different from DV360?
+
+Both are DSPs. The Trade Desk is independent, while DV360 is part of Google Marketing Platform with deep links to YouTube and Google tools.
+
+Related Terms
+
+
+
+=== third-party-cookies ===
+What Are Third-Party Cookies?
+
+Third-Party Cookies Explained
+
+A first-party cookie is set by the site you are on, to keep you logged in or remember a cart. A third-party cookie is set by another domain whose code runs on that page, such as an ad server or analytics tag.
+
+For years, ad tech used third-party cookies for retargeting, frequency capping, audience building, attribution and cookie syncing between platforms.
+
+Safari and Firefox block third-party cookies by default. Google planned to remove them from Chrome for years, then in 2025 dropped that plan and kept its existing cookie settings, though privacy rules and browser limits mean they now reach a smaller share of people than before.
+
+That has pushed the industry toward cookieless methods: first-party data, contextual targeting, email-based IDs such as UID2, and data clean rooms.
+
+How Third-Party Cookies Work
+
+Third-party cookies work in four steps.
+
+Page loads a tag
+
+A site loads code from an ad tech domain.
+
+Cookie is set
+
+That domain stores a cookie with a random ID in the browser.
+
+ID is seen again
+
+When the same browser visits another site with the same tag, the ID is read.
+
+Profile is built
+
+The ad tech company links visits into an audience profile.
+
+What Replaces Them
+
+Your own data
+
+Logins, purchases and CRM data you collect with consent.
+
+Page content
+
+Targeting by what a page is about, not who reads it.
+
+Email-based IDs
+
+Hashed email IDs such as UID2 shared with consent.
+
+Data matching
+
+Brands and publishers match data without sharing raw records.
+
+A Worked Example
+
+The Scenario
+
+Say an online furniture store depends on cookie-based retargeting. On Safari and iPhone users, its retargeting audience shrinks sharply and reported ROAS drops.
+
+Its agency adds server-side conversion tracking, builds audiences from logged-in customers through a CDP, and runs contextual campaigns on home and design content, which recovers reach without relying on third-party cookies.
+
+How to Measure Third-Party Cookies
+
+Addressable reach: Share of users you can target.
+
+Match rate: Share of your IDs matched by partners.
+
+CPA: Cost per conversion by method.
+
+Conversion coverage: Share of sales you can measure.
+
+Common Third-Party Cookies Mistakes
+
+Assuming cookies work everywhere
+
+Safari and Firefox block them by default, so cookie-only audiences miss a large share of users. Build first-party and contextual options now.
+
+No first-party data plan
+
+Without consented data, targeting options shrink.
+
+Ignoring consent
+
+Privacy laws require clear consent for tracking.
+
+Trusting old attribution
+
+Cookie loss undercounts conversions in reports.
+
+How Adster Helps
+
+Adster DSP supports first-party audiences, contextual targeting and deal-based buying, so agencies can reach the right people as cookie coverage keeps shrinking.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Third-Party Cookies FAQs
+
+What is a third-party cookie?
+
+A cookie set by a domain other than the site you are visiting, usually for ads or tracking.
+
+Is Chrome removing third-party cookies?
+
+No. In 2025 Google dropped its plan and kept third-party cookies in Chrome under its existing settings. Safari and Firefox already block them.
+
+What is the difference between first-party and third-party cookies?
+
+First-party cookies are set by the site you visit. Third-party cookies are set by another domain on that site.
+
+What are the alternatives?
+
+First-party data, contextual targeting, email-based IDs and data clean rooms.
+
+Related Terms
+
+
+
+=== video-advertising ===
+What Is Video Advertising?
+
+Video Advertising Explained
+
+Video is one of the largest and fastest-growing parts of digital advertising because they combine sight, sound and motion. They run on platforms like YouTube, on publisher sites and apps, in social feeds and on connected TV.
+
+The main formats are in-stream ads that play before, during or after other video (pre-roll, mid-roll and post-roll), outstream ads that play inside articles or feeds without other video, and CTV ads shown on smart TVs and streaming devices.
+
+Video is bought on CPM, CPV or CPCV. Programmatic buying uses the VAST standard to deliver ads, and publishers often use server-side ad insertion to stitch ads into streams.
+
+Because video costs more than display, buyers judge it on completion rate, viewability and brand lift, not only clicks.
+
+How Video Advertising Works
+
+Programmatic video advertising works in four steps.
+
+Creative is prepared
+
+The advertiser supplies video files in the sizes and lengths each format needs.
+
+Ad is requested
+
+A player or page calls for an ad through a VAST tag or SDK.
+
+Auction runs
+
+DSPs bid, and the winning video ad is returned to the player.
+
+Ad plays and is measured
+
+The player reports starts, quartiles, completions and clicks.
+
+Main Video Formats
+
+Pre, mid and post-roll
+
+Plays inside other video content. Non-skippable in-stream has high completion; skippable completes far less often.
+
+In-article and in-feed
+
+Plays in text content, giving reach where there is no video.
+
+Big screen
+
+Runs on smart TVs, often non-skippable and fully watched.
+
+Feed video
+
+Short vertical video in social and short-form apps.
+
+A Worked Example
+
+The Scenario
+
+Say a food delivery brand launches in three new cities. Its agency runs 15-second pre-roll on YouTube, outstream on news sites and 30-second CTV spots on streaming apps.
+
+After two weeks, CTV has the highest completion rate and pre-roll the lowest CPV. The agency keeps both, caps frequency across all three, and uses a brand lift survey to see which format moved recall most.
+
+How to Measure Video Advertising
+
+Completion rate: Share of starts watched to the end.
+
+CPV or CPCV: Cost per view or completed view.
+
+Viewability: Share of ads actually on screen.
+
+Brand lift: Change in recall or intent from a survey.
+
+Common Video Advertising Mistakes
+
+Reusing TV ads unchanged
+
+Online viewers can skip after five seconds. Put the brand and the hook in the first five seconds.
+
+Ignoring sound-off viewing
+
+Most outstream and feed video plays muted. Add captions and on-screen text.
+
+Paying in-stream prices for outstream
+
+Outstream gets less attention and lower completion. Price and judge it separately.
+
+No frequency cap
+
+The same video shown too often annoys viewers. Cap across YouTube, outstream and CTV together.
+
+How Adster Helps
+
+Adster DSP gives agencies in-stream, outstream and CTV video in one login, with completion, viewability and fraud reporting on every line.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Video Advertising FAQs
+
+What are the main types of video ads?
+
+In-stream (pre, mid and post-roll), outstream, CTV and social feed video.
+
+How are video ads priced?
+
+Usually on CPM, CPV or cost per completed view.
+
+What is a good video completion rate?
+
+It varies by format. Non-skippable and CTV ads complete far more often than skippable or outstream ads.
+
+What is VAST?
+
+The IAB standard that tells a video player which ad to play and how to track it.
+
+Related Terms
+
+
+
+=== viewability ===
+What Is Ad Viewability?
+
+Viewability Explained
+
+An ad can be served without anyone seeing it. It might load at the bottom of a long page the reader never reaches, or in a background tab. For years, advertisers paid for these impressions anyway. Viewability gives them a way to count only the ads that actually appeared on screen.
+
+The Media Rating Council set the industry standard. A display ad is a viewable impression when 50 percent of its pixels are in view for at least one continuous second.
+
+For video, the bar is 50 percent of pixels for two continuous seconds. Large display ads of 242,500 pixels or more need only 30 percent in view.
+
+Viewability rate is the share of measured impressions that meet the standard. Buyers use it to judge inventory quality, and many campaigns only pay for viewable impressions through vCPM pricing. For publishers, higher viewability usually means higher bids, so placement, page layout and lazy loading directly affect revenue.
+
+Viewability is a starting point for measuring attention. Newer attention metrics look at how long an ad stays in view, how much of the screen it covers and whether the user interacts. For publishers, the practical goal is simple: place fewer ads where people actually look, and buyers will pay more for each one.
+
+How Viewability Works
+
+Viewability is measured in four steps.
+
+Ad loads
+
+The ad is served into a slot on a page, in an app or in a video player.
+
+Tag watches
+
+A measurement script, often through OM SDK in apps, tracks where the ad sits on screen.
+
+Standard is checked
+
+The script checks whether enough pixels stay in view for the required time.
+
+Result is reported
+
+The impression is marked viewable or not, and the result goes to buyers and the publisher.
+
+What Drives Viewability
+
+Placement on page
+
+Ads near content and above the fold are seen more often than footer ads.
+
+Load time
+
+Slow ads may load after the reader has scrolled past.
+
+Ad size and format
+
+Sticky, in-content and vertical units tend to stay in view longer.
+
+Lazy loading
+
+Loading ads just before they enter view stops them from loading unseen.
+
+A Worked Example
+
+The Scenario
+
+Say a film review site has a low viewability rate. Buyers bid less on its inventory, and some campaigns with viewability targets skip it entirely. Most of its ads sit in a sidebar that drops below the article on mobile.
+
+The team moves one unit inside the article, adds a sticky anchor on mobile, removes the footer ad and turns on lazy loading. Viewability climbs, more campaigns with viewability goals start bidding, and with Adster tuning floors for each placement, the site earns more from fewer ads.
+
+How to Measure Viewability
+
+Viewability rate: The share of measured impressions that were viewable.
+
+Time in view: How long ads stay on screen on average.
+
+Measurable rate: The share of impressions the vendor could measure.
+
+vCPM: Price per 1,000 viewable impressions.
+
+Common Viewability Mistakes
+
+Footer-heavy layouts
+
+Ads at the bottom of long pages are rarely seen and drag down the average.
+
+Refreshing unseen ads
+
+Ad refresh on slots out of view hurts viewability. Use viewable refresh.
+
+Ignoring mobile
+
+A layout that works on desktop often pushes ads out of view on phones.
+
+Low measurability
+
+Without measurement tags, impressions count as unmeasured and buyers discount them.
+
+How Adster Helps
+
+Viewable inventory earns more because buyers value attention. Adster's Publisher Platform tunes floors and refresh rates for each placement across web, app and CTV, and brings 10+ DSP integrations to compete for every viewable impression.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Viewability FAQs
+
+What is the MRC viewability standard?
+
+A display ad is viewable when 50 percent of its pixels are on screen for one second. For video, it is 50 percent for two seconds.
+
+What is a good viewability rate?
+
+Many buyers look for 70 percent or higher, but it varies by format and channel.
+
+How can publishers improve viewability?
+
+Place ads near content, use lazy loading, speed up pages and use sticky or in-content formats.
+
+What is the difference between an impression and a viewable impression?
+
+An impression counts every ad served. A viewable impression counts only ads that met the viewability standard.
+
+Related Terms
+
+
+
+=== white-label-dsp ===
+What Is a White-Label DSP?
+
+White-Label DSP Explained
+
+Agencies that want to offer programmatic buying have three choices. They can rent a seat on a big DSP, build their own, or use a white-label DSP. Renting is quick but often comes with minimums and someone else's brand. Building gives full control but takes years and a large tech team.
+
+A white-label DSP sits in between. The provider runs the bidder, the supply connections and the infrastructure. The agency gets its own branded platform, sets its own margins and decides how to package it for clients. To the client, it is the agency's product.
+
+This matters for growth. Agencies can turn programmatic into a product line, keep margins in-house and own the data and reporting. With log-level data, they can show clients exactly what was bought.
+
+The key things to check are supply quality, channel coverage such as CTV, fee structure and how much control the agency gets over the platform.
+
+A white-label DSP also changes how an agency grows. Programmatic becomes a service it can package, price and sell like any other product, with branded logins and reports that build client trust.
+
+Agencies can start small, with a few clients and a managed service from the provider, then bring more work in-house as their team gains skills.
+
+The best fit depends on supply quality, channel reach such as CTV and in-app, clear fees and access to log-level data, so agencies should test these during a trial before moving client budgets across.
+
+How White-Label DSP Works
+
+A white-label DSP setup works in four steps.
+
+Platform is branded
+
+The provider sets up the DSP with the agency's name, logo and domain.
+
+Supply is connected
+
+The platform links to exchanges, SSPs and private marketplaces.
+
+Clients are onboarded
+
+The agency creates client accounts, sets margins and runs campaigns.
+
+Results are reported
+
+Branded reports and log-level data go to clients under the agency's name.
+
+White-Label vs Other Options
+
+Renting a DSP seat
+
+Fast to start, but often has spend minimums and limited control over terms.
+
+Building a DSP
+
+Full control, but costly, slow and hard to maintain.
+
+White-label DSP
+
+Your brand and margins on proven technology, live in weeks.
+
+Managed service
+
+The provider runs campaigns for you, with less hands-on control.
+
+A Worked Example
+
+The Scenario
+
+Say a media agency spends on a rented DSP seat for its retail and finance clients. Each quarter, it has to meet a minimum spend, and its clients see another company's brand on every report.
+
+The agency moves to Adster DSP, which it runs under its own brand with no setup fee and no monthly minimum. It sets its own client pricing, runs display, video, native and CTV in one console with Google and Meta, and shares log-level reports. Programmatic becomes a product the agency owns.
+
+How to Measure White-Label DSP
+
+Agency margin: What the agency keeps after platform and media costs.
+
+Media spend: Total spend running through the platform each month.
+
+Client ROAS: Revenue per unit of spend for each client.
+
+Client retention: How many clients stay on programmatic over time.
+
+Common White-Label DSP Mistakes
+
+Ignoring supply quality
+
+A cheap platform with weak supply hurts client results.
+
+Unclear fees
+
+Check the provider's fee model, including any setup fees or minimums.
+
+No data access
+
+Without log-level data, the agency cannot prove value or fix waste.
+
+Weak support
+
+Agencies new to programmatic need training and managed help at the start.
+
+How Adster Helps
+
+Adster DSP is a white-label DSP for agencies, with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Fees are 10, 8 or 6 percent of spend by tier, with no setup fee, no monthly minimum and log-level reporting on every tier.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+White-Label DSP FAQs
+
+What is a white-label DSP?
+
+A demand-side platform an agency runs under its own brand, using technology supplied by a DSP provider.
+
+Why do agencies use white-label DSPs?
+
+To offer programmatic under their own brand, set their own margins and own client relationships and data.
+
+What is the difference between a white-label DSP and renting a seat?
+
+A rented seat is access to someone else's platform and brand. A white-label DSP is your branded platform with your own terms.
+
+How long does it take to launch a white-label DSP?
+
+Usually weeks, since the provider already runs the technology and supply connections.
+
+Related Terms

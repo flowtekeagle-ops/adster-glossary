@@ -1,0 +1,2004 @@
+=== customer-data-platform ===
+What Is a Customer Data Platform (CDP)?
+
+Customer Data Platform Explained
+
+Customer data is usually scattered across a website, an app, a store system, a CRM and email tools. A CDP pulls it together and matches records that belong to the same person, using identifiers such as email, phone or a login ID.
+
+A CDP is different from a DMP, which mostly worked with anonymous cookie data for ad targeting, and from a CRM, which stores sales and service records. A CDP focuses on consented, first-party data and keeps it over time.
+
+For advertising, CDPs build audiences such as recent buyers, lapsed customers or high-value shoppers and send them to DSPs, social platforms and email. With third-party cookies reaching fewer people, that first-party data is now central to targeting.
+
+Retailers use CDPs to power retail media networks, letting brands target shoppers on and off the retailer's site without the raw data leaving the retailer.
+
+How Customer Data Platform Works
+
+A CDP works in four steps.
+
+Collect
+
+Events and records flow in from the site, app, stores, CRM and support tools.
+
+Unify
+
+Matching rules join records into one profile per customer.
+
+Segment
+
+Teams build audiences from behaviour, purchases and attributes.
+
+Activate
+
+Audiences are sent to ad platforms, email, apps and on-site personalization.
+
+What a CDP Is Used For
+
+Ad targeting
+
+Send buyer and lookalike audiences to DSPs and platforms.
+
+Shopper data
+
+Let brands target a retailer's shoppers with privacy controls.
+
+On-site
+
+Show different offers to new and returning customers.
+
+Closed loop
+
+Tie ad exposure to purchases in one place.
+
+A Worked Example
+
+The Scenario
+
+Say a grocery marketplace has app, web and store data in separate systems. It adds a CDP and builds one profile per shopper from logins, loyalty IDs and orders.
+
+It then launches a retail media offer: a snack brand can target shoppers who bought chips in the last 60 days on the marketplace's onsite and offsite ads, and see sales lift reported back from the same profiles.
+
+How to Measure Customer Data Platform
+
+Match rate: Share of records joined into profiles.
+
+Addressable audience: Profiles you can reach in each channel.
+
+ROAS: Sales returned by audience campaigns.
+
+Data freshness: How quickly new events reach profiles.
+
+Common Customer Data Platform Mistakes
+
+Buying a CDP with no use case
+
+Tools bought first end up unused. Start from the campaigns and reports you need, then pick the CDP.
+
+Poor consent capture
+
+Data without clear consent cannot be used for ads. Fix consent capture before activation.
+
+Messy identifiers
+
+Bad matching creates duplicate or wrongly merged profiles. Agree on primary IDs such as email, phone and login, and clean them.
+
+Not connecting to ad tools
+
+A CDP that never sends audiences adds cost, not value. Connect it to DSPs and ad platforms in phase one.
+
+How Adster Helps
+
+Adster's Retail Media Platform helps retailers and marketplaces use their first-party shopper data to sell sponsored listings and onsite and offsite ads to brands, with self-serve buying and closed-loop reporting.
+
+Adster Retail Media Platform
+
+Sell sponsored listings, banners, video and brand stores to the brands and sellers on your marketplace, under your own brand.
+
+Customer Data Platform FAQs
+
+What does a CDP do?
+
+It collects first-party customer data, joins it into one profile per person and sends audiences to other tools.
+
+What is the difference between a CDP and a DMP?
+
+A CDP keeps known, first-party profiles over time. A DMP mostly handled anonymous cookie audiences for ads.
+
+What is the difference between a CDP and a CRM?
+
+A CRM stores sales and service records. A CDP unifies data from every source, including the CRM.
+
+Do I need a CDP for retail media?
+
+Not always, but unified shopper data makes targeting and closed-loop measurement much easier.
+
+Related Terms
+
+
+
+=== demand-side-platform ===
+What Is a Demand-Side Platform (DSP)?
+
+DSP Explained
+
+Buying ads site by site does not scale. A DSP gives buyers one place to plan, launch and manage campaigns across thousands of publishers. It connects to ad exchanges and SSPs, reads every bid request it receives and decides in milliseconds whether to bid and how much.
+
+Inside a DSP, the buyer sets the audience, budget, bid strategy, creative and channels. The DSP uses data such as location, device, content and audience segments to bid on the impressions that fit. It also handles frequency caps, pacing, brand safety and reporting, so the buyer can see what each dollar delivered.
+
+DSPs come in two main models. Self-serve DSPs let the agency or brand run campaigns directly. Managed service means the DSP team runs them on the buyer's behalf. Some agencies use a white-label DSP, which they can offer to clients under their own brand. Fees are often a percentage of media spend.
+
+Choosing a DSP comes down to a few questions. Does it reach the channels and countries your clients need, such as CTV, in-app and regional publishers? Does it connect to quality supply, including Google demand and private marketplaces? How clear are the fees, and are there setup fees or monthly minimums?
+
+Can your team get detailed data, ideally at log level, to prove results to clients? And does the provider offer support while your team learns, or a managed option for busy months? Agencies that answer these questions before signing avoid costly moves later.
+
+How DSP Works
+
+A DSP buys ads in four steps.
+
+Campaign is set
+
+The buyer sets goals, audience, budget, bids, creatives and channels in the DSP.
+
+Bid requests arrive
+
+Exchanges and SSPs send the DSP details of available impressions.
+
+DSP decides
+
+The DSP checks each impression against the campaign and bids if it fits.
+
+Ad runs and reports
+
+Winning ads are served, and the DSP tracks spend, reach and results.
+
+What a DSP Gives Buyers
+
+One platform, many sources
+
+Access to display, video, native, audio and CTV across many exchanges.
+
+Audience and context
+
+Targeting by audience, location, device, content and first-party data.
+
+Budgets and safety
+
+Pacing, frequency caps, brand safety rules and deal management.
+
+Reporting
+
+Data on impressions, clicks, conversions and costs, sometimes at log level.
+
+A Worked Example
+
+The Scenario
+
+Say a performance agency runs programmatic for six clients by renting seats on a large DSP. It faces monthly minimums, limited reporting and a platform its clients see as someone else's product.
+
+The agency moves to Adster DSP, a white-label DSP with no setup fee and no monthly minimum. It runs display, video, native and CTV for every client from one console, alongside Google and Meta. With log-level data, the team can show clients exactly where their ads ran and what they paid.
+
+How to Measure DSP
+
+CPM: Cost per 1,000 impressions bought.
+
+Win rate: How often the DSP wins the impressions it bids on.
+
+CPA: Cost per conversion or action.
+
+ROAS: Revenue earned per unit of ad spend.
+
+Common DSP Mistakes
+
+Hidden fees
+
+Some DSPs charge layered fees. Ask for a clear fee as a percentage of spend.
+
+Broad targeting
+
+Bidding on everything wastes budget on audiences that never convert.
+
+No supply path checks
+
+Buying the same impression through many resellers raises cost. Use SPO.
+
+Black-box reporting
+
+Without detailed data, agencies cannot prove results to clients.
+
+How Adster Helps
+
+Adster DSP is a white-label DSP built for agencies. It offers display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console, with fees of 10, 8 or 6 percent of spend by tier.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+DSP FAQs
+
+What does a demand-side platform do?
+
+It lets advertisers and agencies buy ad impressions automatically across many publishers, bidding in real time based on targeting and budget.
+
+What is the difference between a DSP and an SSP?
+
+A DSP is used by buyers to purchase ads. An SSP is used by publishers to sell ad space.
+
+What is a white-label DSP?
+
+A DSP that an agency can offer under its own brand, while the technology is run by the DSP provider.
+
+How much does a DSP cost?
+
+Many DSPs charge a percentage of media spend, and some add setup fees or monthly minimums. Compare the total cost across all fees.
+
+Related Terms
+
+
+
+=== display-advertising ===
+What Is Display Advertising?
+
+Display Advertising Explained
+
+Display ads are the image and rich media ads you see around articles, in apps and across the web. They are different from search ads, which are text ads shown for a search query, and from social feed ads, although the line blurs on some platforms.
+
+Formats include standard banner ads such as the 300x250 and 728x90, native ads that match the look of the page, interstitials that cover the screen, and rich media with animation or video.
+
+Display is bought through networks such as the Google Display Network, through programmatic DSPs, or directly from publishers. Most display is priced on CPM.
+
+Display suits awareness, consideration and retargeting. Results depend heavily on placement quality, so viewability and brand safety matter as much as price.
+
+How Display Advertising Works
+
+Programmatic display works in four steps.
+
+Page loads
+
+A visitor opens a site or app with ad slots.
+
+Ad request goes out
+
+The publisher's ad server or SSP sends the impression to buyers.
+
+DSPs bid
+
+Buyers bid based on audience, context and price, often in real time.
+
+Winning ad shows
+
+The highest eligible bid wins and the ad is rendered in the slot.
+
+Main Display Formats
+
+Standard sizes
+
+The IAB sizes such as 300x250, 728x90 and 320x50.
+
+In-content
+
+Ads styled to match the surrounding content.
+
+Interactive
+
+Animation, expansion, video or games inside the ad.
+
+Full screen
+
+Covers the screen at natural breaks, common in apps.
+
+A Worked Example
+
+The Scenario
+
+Say a real estate developer launches a new project in Austin. Its agency runs display across news and property sites, targeting people in the city researching homes, at a $5 CPM.
+
+After the first week it drops placements with under 50% viewability, adds a native unit on property portals, and retargets site visitors with rich media showing floor plans, which brings site visit bookings down to a lower CPA.
+
+How to Measure Display Advertising
+
+CPM: Cost of 1,000 impressions.
+
+CTR: Clicks as a share of impressions.
+
+Viewability: Share of ads seen.
+
+CPA: Cost per lead or sale.
+
+Common Display Advertising Mistakes
+
+Buying on price alone
+
+Cheap CPMs usually mean low viewability or fraud. Compare on viewable CPM, not CPM.
+
+No brand safety rules
+
+Ads next to unsafe content hurt the brand. Use exclusion lists and verification.
+
+One creative size
+
+Missing common sizes cuts reach, especially on mobile. Supply the standard IAB set.
+
+No frequency cap
+
+Over-exposure wastes spend and annoys people. Cap per user per week across all display buys.
+
+How Adster Helps
+
+Adster DSP gives agencies display, native, video and CTV in one login, with brand-safety, viewability and fraud filters, and log-level reporting on every placement.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Display Advertising FAQs
+
+What is display advertising?
+
+Visual ads such as banners and native units shown on websites and apps.
+
+How is display advertising different from search?
+
+Search ads show for a query. Display ads show around content to people who may not be searching.
+
+How much does display advertising cost?
+
+Most display is bought on CPM, which varies by audience, format, country and season.
+
+What are the most common display ad sizes?
+
+300x250, 728x90, 320x50, 160x600 and 300x600.
+
+Related Terms
+
+
+
+=== dv360 ===
+What Is DV360?
+
+DV360 Explained
+
+DV360 is Google's DSP for large buyers. It replaced DoubleClick Bid Manager and works with Campaign Manager 360, Search Ads 360 and Google Analytics.
+
+It gives access to YouTube inventory, Google Ad Manager supply, and dozens of third-party exchanges, along with private marketplaces and programmatic guaranteed deals.
+
+DV360 is not the same as Google Ads. Google Ads is self-serve for search, display and YouTube with simpler controls. DV360 adds exchange buying, deal management, more detailed frequency and supply controls, and is sold through Google or a reseller agreement.
+
+Agencies usually access DV360 under a contract with platform fees and minimums, which is why smaller agencies often use a partner or a white-label DSP instead.
+
+How DV360 Works
+
+DV360 campaigns work in four steps.
+
+Set up the advertiser
+
+The agency creates advertisers, campaigns and insertion orders.
+
+Build line items
+
+Each line item sets format, audience, inventory, bid strategy and budget.
+
+Bid across supply
+
+DV360 bids on YouTube, Google Ad Manager and other exchanges in real time.
+
+Report and adjust
+
+Reports and Google Analytics links show results so bids and supply can be tuned.
+
+What Buyers Weigh
+
+YouTube access
+
+Programmatic YouTube buying is a key reason teams choose DV360.
+
+Google stack
+
+Links with Campaign Manager 360 and Analytics simplify measurement.
+
+Fees and minimums
+
+Contracts suit larger, steady budgets.
+
+Learning curve
+
+Setup and optimization need trained traders.
+
+A Worked Example
+
+The Scenario
+
+Say an agency runs YouTube and display for a beverage brand. In Google Ads it can buy YouTube, but it also wants premium publisher deals and unified frequency capping across exchanges.
+
+It moves the campaign into DV360 to combine YouTube, a private marketplace with news publishers and open exchange display under one frequency cap, and reads reach and CPM across all three in one report.
+
+How to Measure DV360
+
+CPM: Cost of 1,000 impressions.
+
+Unique reach: People reached across all lines.
+
+Viewability: Share of ads seen.
+
+CPV: Cost per video view on YouTube lines.
+
+Common DV360 Mistakes
+
+Running it like Google Ads
+
+DV360's edge is deals, exchange controls and cross-channel frequency. Buying only YouTube and open display means paying DV360 fees for a Google Ads result. Set up PMP and PG deals and supply controls from day one.
+
+Too many line items
+
+Splitting budget into dozens of small line items starves automated bidding of data. Consolidate by goal and audience, and split only where bids or creative really differ.
+
+Capping per line, not per campaign
+
+Caps set on each line item let the same person see the ad on every exchange. Set the cap at insertion order or campaign level across YouTube, PMPs and open exchange.
+
+Not counting fees
+
+DV360 platform fees plus reseller or agency margins can take a big share of spend. Report working media, the spend that reaches publishers, not just total spend.
+
+How Adster Helps
+
+Adster DSP gives agencies Google, Meta and open programmatic in one white-label login, with no setup fee and no monthly minimum, so they can offer programmatic to clients without a large DSP contract.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+DV360 FAQs
+
+What does DV360 stand for?
+
+Display & Video 360, Google's demand-side platform in Google Marketing Platform.
+
+What is the difference between DV360 and Google Ads?
+
+Google Ads is self-serve with simpler controls. DV360 adds third-party exchanges, deals and advanced controls for large buyers.
+
+Can you buy YouTube in DV360?
+
+Yes. YouTube is available programmatically in DV360.
+
+Is DV360 free?
+
+No. It charges platform fees, usually through a contract with Google or a reseller.
+
+Related Terms
+
+
+
+=== ecpm ===
+What Is eCPM? Formula and Meaning
+
+eCPM Explained
+
+Ads are sold in different ways. Some buyers pay per 1,000 impressions, which is CPM. Others pay per click (CPC) or per action (CPA).
+
+That makes it hard to say which ad unit, network or deal is really earning the most. eCPM solves this by turning every model into the same unit: earnings per 1,000 impressions.
+
+The formula is simple. Take total earnings, divide by total impressions, then multiply by 1,000. If an app earns $50 from 20,000 impressions, its eCPM is $2.50.
+
+The same math works for a single ad unit, a country, a network or a whole site, which is why eCPM is the most watched number in publisher and app monetization.
+
+eCPM is a result, so it moves with many factors at once. Ad format, placement, user country, device, season, viewability and the number of buyers in the auction all play a part. Rewarded and interstitial ads in apps, for example, usually have a much higher eCPM than small banners.
+
+For apps, eCPM is usually tracked per ad unit and per country in the mediation dashboard. For websites, it is tracked per ad unit and alongside page RPM.
+
+How eCPM Works
+
+eCPM is worked out in four simple steps.
+
+Total the earnings
+
+Add up revenue from every source for the period, whatever the pricing model, such as CPM, CPC or CPA deals.
+
+Count impressions
+
+Count the impressions served in the same period for the same unit, network or country.
+
+Divide and scale
+
+Divide earnings by impressions and multiply by 1,000 to get the earnings per 1,000 impressions.
+
+Compare and act
+
+Compare eCPM across units, networks and countries, then move traffic and floors toward what earns most.
+
+What Drives eCPM
+
+Ad format
+
+Full screen and video formats tend to earn more than small banners because buyers value the attention.
+
+User country
+
+Buyers pay more for users in some markets, so the same app can see very different eCPMs by country.
+
+Buyer competition
+
+More bidders in the auction push prices up. Fewer bidders mean weaker bids win.
+
+Viewability and fraud
+
+Ads that are seen by real people earn more. Low viewability and invalid traffic pull prices down.
+
+A Worked Example
+
+The Scenario
+
+Say a puzzle game app shows banners on every screen and an interstitial after every level. Its overall eCPM looks low, so the team assumes its players are not worth much to advertisers.
+
+They split eCPM by format and country. Banners earn very little, while rewarded ads earn many times more and players like them.
+
+The team adds a rewarded video for extra lives, cuts one banner, and works with Adster to add more DSP demand and set floors by country. Blended eCPM rises, and so does session length.
+
+How to Measure eCPM
+
+eCPM by format: Which ad formats earn the most per 1,000 impressions.
+
+Fill rate: The share of ad requests that return an ad.
+
+ARPDAU: Average revenue per daily active user, for apps.
+
+Page RPM: Revenue per 1,000 page views, for websites.
+
+Common eCPM Mistakes
+
+Chasing eCPM alone
+
+A high eCPM with a low fill rate can earn less in total. Always look at total revenue too.
+
+Blended averages
+
+A single eCPM hides big gaps between formats, countries and networks. Break it down.
+
+Ignoring the user
+
+Too many high eCPM full-screen ads can drive users away and shrink future revenue.
+
+Static floors
+
+Floors set once and never changed either block good bids or let weak bids win.
+
+How Adster Helps
+
+eCPM rises when more buyers compete for each impression. Adster's Publisher Platform brings 10+ DSP integrations, private marketplaces and direct deals into the auction, with AI-driven bid optimization and dynamic floors for web, app and CTV inventory.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+eCPM FAQs
+
+What is a good eCPM?
+
+It depends on format, country and platform. Rewarded video in top markets usually earns far more than banners in emerging markets, so compare against your own history and format.
+
+What is the difference between CPM and eCPM?
+
+CPM is the price a buyer agrees to pay per 1,000 impressions. eCPM is what you actually earned per 1,000 impressions across every pricing model.
+
+How do I calculate eCPM?
+
+Divide total earnings by total impressions and multiply by 1,000. For example, $50 from 20,000 impressions gives an eCPM of $2.50.
+
+Why does eCPM drop?
+
+Common causes include seasonality, fewer bidders, lower viewability, more traffic from lower paying countries and changes in ad formats or floors.
+
+Related Terms
+
+
+
+=== fill-rate ===
+What Is Fill Rate in Advertising?
+
+Fill Rate Explained
+
+Every time a page or app screen loads an ad slot, it sends an ad request. If a buyer wins the auction, an ad is served.
+
+If no one bids, or every bid is below the floor, the slot stays empty or shows a house ad. Fill rate tells you how often the first outcome happens.
+
+The formula is impressions divided by ad requests, shown as a percentage. If an app sends 100,000 requests and 85,000 return an ad, fill rate is 85 percent. The other 15 percent are unfilled impressions, which earn nothing.
+
+Fill rate always needs to be read next to eCPM. You can push fill to nearly 100 percent by dropping floors to zero, but then cheap ads win and total revenue can fall.
+
+The goal is the right balance: as many paid impressions as possible at prices worth taking. More demand partners in the auction is usually the healthiest way to lift both at once.
+
+Fill rate also depends on how it is counted. Some platforms divide impressions by all requests, while others divide by matched requests only. Pick one definition and use it in every report.
+
+How Fill Rate Works
+
+Fill rate is shaped at four points in the ad flow.
+
+Request is sent
+
+The page or app asks for an ad, along with signals such as size, device and location.
+
+Buyers bid
+
+Demand partners decide whether the impression is worth buying and at what price.
+
+Floor is checked
+
+Bids below the price floor are rejected. If nothing clears it, the slot goes unfilled.
+
+Ad is served
+
+The winning ad loads and counts as an impression, which adds to the fill rate.
+
+Why Fill Rate Drops
+
+Too few buyers
+
+With only one or two demand partners, many impressions get no bid at all.
+
+Floors set too high
+
+Strict floors block bids that would have been worth taking.
+
+Hard-to-sell traffic
+
+Users from smaller markets or rare devices attract fewer bidders.
+
+Setup errors
+
+Wrong ad unit IDs, missing ads.txt lines or timeouts stop ads from serving.
+
+A Worked Example
+
+The Scenario
+
+Say a news app uses one ad network for all its banners. In the US, fill rate is fine, but for its users in Latin America and Southeast Asia, almost half the requests come back empty. Those users read a lot, so the app is leaving real money on the table.
+
+The team adds more demand through Adster, which brings 10+ DSPs into the auction, and sets floors by country with room to adjust. Requests that once went unfilled now get bids from buyers who target those markets. Fill rate rises in every region, and total revenue grows without adding more ad slots.
+
+How to Measure Fill Rate
+
+Fill rate: Impressions divided by ad requests, by country and format.
+
+eCPM: What filled impressions actually earn.
+
+Bid rate: How often demand partners respond to requests.
+
+Total revenue: The final check that higher fill is paying off.
+
+Common Fill Rate Mistakes
+
+Fill at any price
+
+Dropping floors to zero raises fill but can lower revenue and let poor ads through.
+
+One demand source
+
+Relying on a single network leaves gaps whenever it has no buyer.
+
+Mixing definitions
+
+Some tools count fill against matched requests. Compare like with like.
+
+No geo breakdown
+
+A healthy average can hide very low fill in specific countries or devices.
+
+How Adster Helps
+
+Fill rate grows when more buyers bid on every request. Adster's Publisher Platform brings 10+ DSP integrations, private marketplaces and direct deals to compete for your inventory, with dynamic floors that balance fill and price.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Fill Rate FAQs
+
+What is a good fill rate?
+
+Many publishers aim for 90 percent or more in their main markets, but the right level depends on floors, format and country. Always check it alongside eCPM.
+
+How is fill rate calculated?
+
+Divide impressions served by ad requests and multiply by 100. For example, 85,000 impressions from 100,000 requests is an 85 percent fill rate.
+
+Why is my ad fill rate low?
+
+Common reasons are too few demand partners, floors set too high, traffic from hard-to-sell regions and technical setup errors.
+
+Does a higher fill rate always mean more revenue?
+
+No. If fill rises because floors were cut too far, cheaper ads win and total revenue can fall.
+
+Related Terms
+
+
+
+=== google-ad-manager ===
+What Is Google Ad Manager (GAM)?
+
+Google Ad Manager Explained
+
+Google Ad Manager is the control room for a publisher's ads. The publisher defines its ad units, sets up direct campaigns as line items, connects programmatic demand and sets price floors. Each time a page or app loads, GAM looks at every eligible option and serves the one that fits the rules and pays best.
+
+GAM was formed in 2018 by merging DoubleClick for Publishers (DFP) and DoubleClick Ad Exchange. That is why it does two jobs: it is an ad server for a publisher's own deals and the gateway to Google AdX, Google's premium marketplace.
+
+Large publishers get their own GAM account. Many small and mid-size publishers reach GAM and AdX through a Google partner under Multiple Customer Management (MCM), which lets an approved partner manage the account and its demand for them.
+
+How Google Ad Manager Works
+
+GAM picks an ad for every slot in four steps.
+
+The page calls GAM
+
+The Google Publisher Tag on the page, or the SDK in the app, sends an ad request for each slot with its size and key-values.
+
+Line items compete
+
+GAM lines up eligible direct line items, header bidding bids and Open Bidding partners by priority and price.
+
+AdX joins in
+
+Dynamic allocation lets AdX compete with remnant line items in real time, so the highest net price wins.
+
+The ad serves
+
+GAM serves the winning creative, counts the impression and adds it to reporting by ad unit, partner and country.
+
+The Main Parts of Google Ad Manager
+
+Ad units
+
+Named slots that define where ads show. Every report and rule is built on them.
+
+Orders and line items
+
+The campaigns and rules that decide which ads compete, at what price and priority.
+
+AdX and Open Bidding
+
+Google's exchange plus third-party exchanges bidding inside the same auction.
+
+Unified pricing rules
+
+One set of floors that applies across AdX, Open Bidding and other programmatic demand.
+
+A Worked Example
+
+The Scenario
+
+Say a news site with 3 million monthly page views runs AdSense and wants better prices. AdSense gives it little control over floors or demand partners, and the site is too small for Google to open a direct Ad Manager 360 account.
+
+It moves to Google Ad Manager through a partner under MCM, such as Adster's MCM operations. The partner sets up ad units, adds AdX and header bidding demand, and tunes floors by country and device. The site keeps control of its pages while the partner manages yield every week.
+
+How to Measure Google Ad Manager
+
+eCPM: Revenue per 1,000 impressions, by ad unit and demand source.
+
+Fill rate: The share of ad requests GAM filled with a paying ad.
+
+Viewability: How many served ads were actually seen, which buyers price in.
+
+Page RPM: Total ad revenue per 1,000 page views, the number that shows real growth.
+
+Common Google Ad Manager Mistakes
+
+Too many line items
+
+Messy priorities and thousands of header bidding line items slow delivery and hide what is really earning.
+
+Floors set once
+
+Floors that never change either block good bids or sell impressions cheaply. Review them by country and device.
+
+Ignoring policy warnings
+
+Google policy violations can stop ads from serving on whole sections. Fix flagged pages fast.
+
+No partner checks
+
+Unclear MCM or reseller terms can cost revenue. Know who manages your account and what share they keep.
+
+How Adster Helps
+
+Getting into Google Ad Manager and AdX is often the biggest step up from AdSense, and the setup decides how much it pays. Adster manages GAM and AdX for publishers through Google's MCM program, adds 10+ DSP integrations and private deals, and tunes floors and partners with AI.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Google Ad Manager FAQs
+
+Is Google Ad Manager free?
+
+The standard version of Google Ad Manager is free for publishers. Ad Manager 360, the enterprise version, is paid and built for large publishers.
+
+What is the difference between AdSense and Google Ad Manager?
+
+AdSense is a simple, automated way to show Google ads. Google Ad Manager is a full ad server that lets publishers run direct deals, add other demand partners and control floors and priorities.
+
+Is Google Ad Manager the same as DFP?
+
+Yes. Google Ad Manager replaced DoubleClick for Publishers (DFP) in 2018 and combined it with DoubleClick Ad Exchange.
+
+What is MCM in Google Ad Manager?
+
+Multiple Customer Management (MCM) is Google's program that lets an approved partner manage Ad Manager and AdX inventory for many publishers.
+
+Related Terms
+
+
+
+=== google-admob ===
+What Is Google AdMob?
+
+Google AdMob Explained
+
+AdMob lets Android and iOS developers show ads inside their apps and get paid for them. The developer adds the AdMob SDK, creates ad units for banners, interstitials, rewarded ads and native ads, and Google fills those slots with ads from its advertisers.
+
+AdMob also includes mediation. Mediation lets one SDK call several ad networks, so if Google's demand doesn't pay enough for an impression, another network can fill it. Modern setups use bidding, where networks bid in real time, alongside an older waterfall of fixed prices.
+
+Most app developers start with AdMob because it is free and easy to add. As an app grows, revenue depends less on any single network and more on how many buyers compete for each impression and how well the setup is tuned.
+
+How Google AdMob Works
+
+AdMob fills an in-app ad slot in four steps.
+
+The app requests an ad
+
+At a natural moment, such as a level end, the app asks the AdMob SDK to load an ad for an ad unit.
+
+Mediation runs
+
+AdMob sends the request to bidding networks and its waterfall, based on the mediation group for that unit.
+
+The best offer wins
+
+The highest bid or first waterfall network that meets its floor fills the request.
+
+The ad shows
+
+The SDK renders the ad, tracks the impression and reports revenue per ad unit and network.
+
+The Main AdMob Ad Formats
+
+Banner
+
+A small ad at the top or bottom of the screen. Low impact, low eCPM, steady volume.
+
+Interstitial
+
+A full-screen ad at natural breaks. Higher eCPMs, but placement must not annoy users.
+
+Rewarded
+
+Users choose to watch for a reward. Usually the highest eCPM and well liked by players.
+
+Native
+
+Ads styled to match the app's own content, such as a card in a feed.
+
+A Worked Example
+
+The Scenario
+
+Say an indie studio runs a word puzzle game with 200,000 daily active users. It earns mostly from AdMob banners and interstitials, and its eCPMs in the US are strong while eCPMs in other markets lag.
+
+The studio adds rewarded ads for extra hints and adds the Adster SDK to bring more buyers into its auctions. With more demand competing and floors set by country, more impressions sell at a better price, without adding more ads per session.
+
+How to Measure Google AdMob
+
+eCPM: Earnings per 1,000 impressions, by format and country.
+
+ARPDAU: Average revenue per daily active user, the best single health number for app ads.
+
+Fill rate: The share of ad requests that got an ad.
+
+Retention: Whether ads are pushing players away. Revenue that kills retention is not growth.
+
+Common Google AdMob Mistakes
+
+Interstitials everywhere
+
+Showing full-screen ads too often hurts retention. Tie them to natural breaks and cap frequency.
+
+One network only
+
+Relying on a single demand source leaves money unsold. More bidders raise the price of each impression.
+
+Never testing floors
+
+Floors and waterfall prices drift. Review them by country and format at least monthly.
+
+Clicking your own ads
+
+Test with test ads. Real clicks from developers count as invalid activity and can get accounts suspended.
+
+How Adster Helps
+
+AdMob is a strong start, but most apps earn more when more buyers compete for each impression. Adster's SDKs for Android, iOS and Unity bring 10+ DSP integrations, private marketplaces and direct deals into your app auctions, with AI-tuned floors and refresh rates.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Google AdMob FAQs
+
+Is Google AdMob free to use?
+
+Yes. AdMob is free. Google keeps a share of ad revenue and pays the rest to the developer.
+
+What is the difference between AdMob and AdSense?
+
+AdMob is for mobile apps and uses an SDK. AdSense is for websites and uses ad code on web pages.
+
+Which AdMob ad format pays the most?
+
+Rewarded ads usually earn the highest eCPMs, followed by interstitials. Banners pay least per impression but show more often.
+
+What is AdMob mediation?
+
+Mediation lets AdMob call other ad networks for the same ad request, so the best-paying source fills each impression.
+
+Related Terms
+
+
+
+=== google-adsense ===
+What Is Google AdSense?
+
+Google AdSense Explained
+
+AdSense is the easiest way for a website to start earning from ads. You add a code snippet to your pages, Google approves the site, and ads from Google Ads advertisers and other buyers start to show. There is no direct selling and no ad server to run.
+
+Publishers keep 80% of the revenue AdSense earns for display ads, with the rest going to Google, and Google pays out monthly once earnings pass a set threshold. Earnings are usually reported as page RPM, the revenue for every 1,000 page views.
+
+AdSense suits small and mid-size sites. As traffic grows, many publishers move to Google Ad Manager, which adds direct deals, header bidding and more control over price floors. Apps use Google AdMob instead.
+
+Auto ads let Google choose where ads appear, which is quick but can crowd a page. Manual ad units give more control over ad placement and user experience.
+
+How Google AdSense Works
+
+AdSense works in four steps.
+
+Apply and verify
+
+You add the AdSense code to your site and Google reviews it against its program policies.
+
+Ads are requested
+
+When a page loads, the code asks Google for ads that fit the page and the visitor.
+
+Auction runs
+
+Google Ads advertisers and other buyers compete, and the highest-paying eligible ad is shown.
+
+You get paid
+
+Earnings build up daily and are paid monthly once you pass the payment threshold.
+
+What Moves AdSense Earnings
+
+Visitor country
+
+Traffic from the US and UK usually earns more than traffic from India.
+
+Topic of the page
+
+Finance, insurance and software pages attract higher-paying advertisers.
+
+Ad placement
+
+Ads that are seen without being intrusive earn more and keep readers.
+
+Valid traffic
+
+Invalid clicks lead to clawbacks, limits or a closed account.
+
+A Worked Example
+
+The Scenario
+
+Say a sports news site gets 3 million page views a month and runs AdSense auto ads. It earns a page RPM of about $3, or about $9,000 a month.
+
+The publisher moves to manual units above the fold and in-article, cuts one sticky unit that hurt load time, and starts testing header bidding through a Google Ad Manager setup. More demand competing for each impression lifts RPM without adding more ads.
+
+How to Measure Google AdSense
+
+Page RPM: Earnings per 1,000 page views.
+
+CTR: Clicks as a share of ad impressions.
+
+Viewability: Share of ads actually seen.
+
+CPC: What advertisers paid per click on your ads.
+
+Common Google AdSense Mistakes
+
+Clicking your own ads
+
+Self-clicks break policy and can close the account.
+
+Too many ads per page
+
+Crowded pages hurt speed, viewability and returning visitors.
+
+Ignoring ads.txt
+
+Without a correct ads.txt file, buyers may skip your inventory.
+
+Staying on AdSense too long
+
+Large sites leave money on the table without more demand sources.
+
+How Adster Helps
+
+Adster helps publishers that have outgrown AdSense add Google Ad Manager, header bidding and more demand partners, with reporting across every source in one place.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Google AdSense FAQs
+
+How much does AdSense pay?
+
+Publishers keep 80% of display ad revenue. What that comes to depends on traffic country, topic and layout, so RPMs vary widely.
+
+What is the AdSense payment threshold?
+
+Google pays once your balance reaches the threshold for your currency, which is $100 in the US and 1,000 rupees in India.
+
+What is the difference between AdSense and Ad Manager?
+
+AdSense fills ads automatically from Google demand. Ad Manager is a full ad server with direct deals, other exchanges and more control.
+
+Can I use AdSense on an app?
+
+No. Apps use Google AdMob instead.
+
+Related Terms
+
+
+
+=== google-display-network ===
+What Is the Google Display Network?
+
+Google Display Network Explained
+
+When advertisers run display campaigns in Google Ads, those ads appear across the GDN: millions of sites and apps that earn through Google AdSense, AdMob and Ad Manager, plus Google properties such as Gmail and YouTube.
+
+Advertisers target by audience, such as interests, in-market segments and their own lists, and by content, such as topics, keywords and chosen sites. Responsive display ads let Google assemble the ad from headlines and images to fit each slot.
+
+The GDN is bought through Google Ads, mostly on CPC or with automated bidding toward CPA or ROAS targets. It is simpler than DV360, which adds third-party exchanges and deals for large buyers.
+
+Because it is so broad, placement quality varies. Reviewing where ads ran and excluding poor sites and apps is a core part of managing GDN campaigns.
+
+How Google Display Network Works
+
+GDN campaigns work in four steps.
+
+Create a campaign
+
+The advertiser sets a goal, budget and bid strategy in Google Ads.
+
+Choose targeting
+
+They pick audiences, topics or placements, plus exclusions.
+
+Ads enter auctions
+
+Ads compete for slots on sites and apps in the network.
+
+Review placements
+
+Reports show where ads ran so poor placements can be excluded.
+
+GDN Targeting Options
+
+Interests and intent
+
+Affinity, in-market and custom audiences.
+
+Lists
+
+Site visitors and customer lists for retargeting.
+
+Topics and keywords
+
+Ads shown on pages about related subjects.
+
+Chosen sites
+
+Pick or exclude specific sites, apps and channels.
+
+A Worked Example
+
+The Scenario
+
+Say a coaching institute runs GDN with broad targeting. Spend climbs fast, but many clicks come from mobile games and the CPA is high.
+
+The agency excludes mobile app categories, adds in-market audiences for exam prep, targets education topics and builds a retargeting list of site visitors. CPA falls by about 40% within a month.
+
+How to Measure Google Display Network
+
+CPC: Cost of each click.
+
+CPA: Cost per lead or sale.
+
+Placement report: Sites and apps where ads ran.
+
+Viewability: Share of ads seen.
+
+Common Google Display Network Mistakes
+
+Never checking placements
+
+Low-quality apps and sites eat budget with accidental clicks. Review the placement report weekly and exclude poor performers.
+
+Running display inside search
+
+Display expansion in search campaigns mixes results and hides where conversions came from. Run display as its own campaign.
+
+Broad targeting, no exclusions
+
+Reach grows but CPA climbs. Layer audiences or topics and add content exclusions.
+
+No frequency cap
+
+The same users see the ad too often. Set a frequency cap and check reach reports.
+
+How Adster Helps
+
+Adster DSP gives agencies Google, Meta and open programmatic in one login, so they can run GDN alongside curated supply and compare results on one report.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Google Display Network FAQs
+
+What is the Google Display Network?
+
+The sites, apps and Google properties where Google Ads display ads appear.
+
+How do I advertise on the GDN?
+
+Create a display campaign in Google Ads and choose audiences, content or placements.
+
+What is the difference between GDN and DV360?
+
+GDN is bought through Google Ads. DV360 is Google's enterprise DSP with third-party exchanges and deals.
+
+Can I choose which sites my ads appear on?
+
+Yes. You can target or exclude specific sites, apps and categories.
+
+Related Terms
+
+
+
+=== header-bidding ===
+What Is Header Bidding?
+
+Header Bidding Explained
+
+Before header bidding, publishers sold leftover impressions through a waterfall. The ad server offered each impression to one demand partner at a time, in a fixed order, and the first partner to accept at its set price won.
+
+A partner lower in the list might have paid more, but it never got the chance to bid.
+
+Header bidding fixes that. A small piece of code, usually Prebid.js, sends a bid request to several SSPs and exchanges at once while the page loads.
+
+Their bids come back within a set timeout, and the best ones are passed to the ad server as key values, where they compete with direct deals and Google AdX.
+
+For publishers, the result is a fairer auction with more demand. Each impression goes to whoever values it most, which tends to lift eCPM and fill rate.
+
+For buyers, it means access to inventory they could not reach before. The trade-off is extra setup and some added page weight, which a good setup keeps in check.
+
+How Header Bidding Works
+
+A header bidding auction runs in four steps, all within a fraction of a second.
+
+Page or app loads
+
+The wrapper code in the page header or app SDK reads which ad slots need filling and builds a bid request for each one.
+
+Bidders are called
+
+The request goes to every connected SSP and exchange at the same time, each of which asks its own buyers to bid.
+
+Bids return
+
+Each bidder replies with a price before the timeout. Late bids are dropped so the page does not wait on slow partners.
+
+Ad server decides
+
+The top bids go to the ad server, which compares them with direct deals and other demand and serves the highest paying ad.
+
+Types of Header Bidding
+
+Client-side bidding
+
+The auction runs in the user's browser. It is easy to set up and gives good cookie matching, but every extra bidder adds load time.
+
+Server-side bidding
+
+The auction runs on a server, such as Prebid Server. Pages stay light, so publishers can add more bidders.
+
+Hybrid setup
+
+Top bidders run in the browser and the rest on a server. Many large publishers use this to balance revenue and speed.
+
+In-app bidding
+
+The app version, where an SDK runs the auction across ad networks. It is often called in-app bidding.
+
+A Worked Example
+
+The Scenario
+
+Say a personal finance site sells its leftover inventory through a waterfall with four ad networks. The top network often takes impressions at its floor price, even when another partner would have paid more. Fill on mobile is patchy, and the team has no clear view of what each partner is worth.
+
+The site moves to header bidding with six SSPs, a 1,000 millisecond timeout and lazy loading for slots below the fold. Every partner now bids on every impression at once. With Adster adding more DSP demand and tuning floors, the winning bids get stronger and the team can finally compare partners side by side.
+
+How to Measure Header Bidding
+
+eCPM: Revenue per 1,000 impressions, before and after the switch.
+
+Bid rate: How often each bidder responds with a bid.
+
+Win rate: How often each bidder wins the impressions it bids on.
+
+Latency: How long the auction adds to page load, by bidder.
+
+Common Header Bidding Mistakes
+
+Too many bidders
+
+Each extra client-side bidder slows the page. Past a point, the speed cost wipes out the revenue gain.
+
+Loose timeouts
+
+A long timeout waits on slow partners and hurts page speed, while a very short one drops good bids.
+
+No floor strategy
+
+Without sensible price floors, weak bids can win and drag down average prices.
+
+Set and forget
+
+Bidders change over time. Partners that add no revenue should be removed after regular reviews.
+
+How Adster Helps
+
+Header bidding works best when strong buyers are in the auction. Adster's Publisher Platform brings 10+ DSP integrations, private marketplaces and direct deals to compete for every impression, with AI-tuned floors and refresh rates across web, app and CTV.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Header Bidding FAQs
+
+What is header bidding in simple terms?
+
+It is an auction where a publisher offers each ad impression to many buyers at the same time, before the ad server decides. The highest bid wins, which usually raises revenue.
+
+What is the difference between header bidding and a waterfall?
+
+A waterfall offers an impression to one partner at a time in a fixed order. Header bidding lets all partners bid at once, so the impression goes to the highest bidder.
+
+Is header bidding still used?
+
+Yes. It is the standard way most web publishers sell open market inventory, and in-app bidding brings the same idea to mobile apps.
+
+Does header bidding slow down websites?
+
+Client-side setups can add some load time. Server-side bidding, sensible timeouts and lazy loading keep the impact small.
+
+Related Terms
+
+
+
+=== interstitial-ad ===
+What Is an Interstitial Ad?
+
+Interstitial Ad Explained
+
+Interstitials take over the whole screen for a few seconds. They can be static images, video or playable ads, and the user closes them with an X or after a short countdown. Because they fill the screen, they get attention and usually earn far higher eCPMs than banners.
+
+The key is timing. An interstitial at a natural pause, like finishing a level, feels like part of the flow. One that pops up in the middle of a task feels like an interruption and can push users to leave.
+
+On the web, Google penalizes intrusive interstitials on mobile that block content as soon as a page opens. In apps, platform rules require a clear way to close the ad and ban ads that trick users into clicking.
+
+How Interstitial Ad Works
+
+An app interstitial works in four steps.
+
+Preload
+
+The SDK loads the ad in the background before it is needed, so it shows instantly.
+
+Wait for a break
+
+The app checks for a natural pause, such as a level end or screen change.
+
+Show the ad
+
+The ad covers the screen, and the impression is counted and auctioned to buyers.
+
+Return the user
+
+The user closes the ad and goes straight back to where they were.
+
+Good Places for Interstitial Ads
+
+Between levels
+
+After a level is won or lost, before the next one starts.
+
+After a task
+
+Once a scan, export or edit is finished and saved.
+
+Between screens
+
+When moving from one section or article to another.
+
+On exit or transitions
+
+Between pages, never covering content right after a visitor arrives from search.
+
+A Worked Example
+
+The Scenario
+
+Say a casual puzzle game shows an interstitial after every level. Session length is dropping, and players complain in reviews that ads come too often.
+
+The studio shows interstitials only after every third level, adds a 60-second cap between them and offers a rewarded ad for hints instead. Running the Adster SDK with more demand competing, each interstitial earns more, so total revenue holds while day 7 retention improves.
+
+How to Measure Interstitial Ad
+
+eCPM: Earnings per 1,000 interstitial impressions, by country.
+
+Impressions per DAU: How many interstitials each daily user sees.
+
+Retention: Whether ad frequency is driving players away.
+
+ARPDAU: Total ad revenue per daily active user.
+
+Common Interstitial Ad Mistakes
+
+Too often
+
+High frequency lifts revenue for a week and then hurts retention. Cap per session and per minute.
+
+Bad timing
+
+Ads that interrupt a task feel hostile. Only show them at natural breaks.
+
+Hidden close buttons
+
+A hard-to-find X breaks platform rules and creates accidental clicks.
+
+Ads on landing pages
+
+On mobile web, interstitials that cover content on arrival can hurt Google rankings.
+
+How Adster Helps
+
+Interstitials earn the most when more buyers compete for each one. Adster's SDKs for Android, iOS and Unity bring 10+ DSP integrations, private marketplaces and direct deals to interstitial, rewarded, banner and native slots, with AI-tuned floors.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Interstitial Ad FAQs
+
+What is an interstitial ad?
+
+A full-screen ad shown at a natural break in an app or website, which the user closes to return to the content.
+
+Do interstitial ads pay more than banners?
+
+Yes. Interstitials usually earn much higher eCPMs because they fill the screen and get full attention.
+
+Does Google penalize interstitial ads?
+
+Google can rank mobile pages lower if intrusive interstitials block content right after a visitor arrives. App interstitials aren't part of search ranking.
+
+What is the difference between an interstitial and a rewarded ad?
+
+A rewarded ad is opted into by the user in exchange for a reward. A standard interstitial appears at a break without the user choosing it.
+
+Related Terms
+
+
+
+=== media-buying ===
+What Is Media Buying?
+
+Media Buying Explained
+
+Media planning decides where and when ads should run. Media buying turns that plan into booked inventory: negotiating rates, placing orders, launching campaigns and managing them in flight.
+
+Buying can be direct, where the buyer agrees a deal with a publisher or broadcaster, or programmatic, where software buys impressions automatically through a DSP. Many plans use both, often through private marketplaces and programmatic guaranteed deals.
+
+Pricing models include CPM, CPC, CPV, CPA and flat fees. A good buyer picks the model that fits the goal and protects the client from paying for low-quality inventory.
+
+Agencies usually earn a fee or margin on media spend. Transparency about that fee and about the supply path has become a key question for brands.
+
+How Media Buying Works
+
+Media buying works in four steps.
+
+Brief and plan
+
+The buyer agrees goals, audience, budget and channel mix.
+
+Negotiate and book
+
+They secure rates, deals or DSP setups for each channel.
+
+Launch and optimize
+
+Campaigns go live and budgets move toward what performs.
+
+Report and reconcile
+
+Delivery is checked against orders and results are reported.
+
+Ways to Buy Media
+
+Insertion orders
+
+Fixed deals agreed with a publisher or network.
+
+Open auction
+
+Real-time bidding across exchanges through a DSP.
+
+PMP and PG
+
+Curated or guaranteed inventory bought programmatically.
+
+Platforms
+
+Buying inside Google, Meta, Amazon and similar platforms.
+
+A Worked Example
+
+The Scenario
+
+Say an agency gets a $500,000 quarterly budget for an insurance brand. It books a direct homepage takeover on a finance portal, runs YouTube through a platform, and buys display and CTV through a DSP.
+
+Mid-flight, the DSP lines show a lower CPA than the takeover, so the buyer moves $100,000 into programmatic and agrees a PMP with the portal instead of a second takeover.
+
+How to Measure Media Buying
+
+Delivery vs plan: Impressions and spend against booking.
+
+CPM or CPA: Cost of reach or results.
+
+Working media: Share of spend reaching publishers.
+
+ROAS: Revenue returned per unit of spend.
+
+Common Media Buying Mistakes
+
+Buying on price alone
+
+Cheap inventory often hides fraud or low viewability. Judge buys on viewable CPM and outcomes.
+
+Setting and forgetting
+
+Campaigns drift once live. Review pacing, placements and CPA weekly and move budget to what works.
+
+Hidden margins
+
+Clients who find undisclosed fees later stop trusting the agency. Disclose the fee model upfront.
+
+Siloed channels
+
+Separate buys reach the same people twice and inflate frequency. Plan reach and caps across channels together.
+
+How Adster Helps
+
+Adster DSP gives agencies Google, Meta and open programmatic in one white-label login, with log-level reporting so buyers can show clients exactly where every dollar went.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Media Buying FAQs
+
+What does a media buyer do?
+
+Negotiates, books and manages ad space and time, then optimizes campaigns while they run.
+
+What is the difference between media planning and media buying?
+
+Planning decides where and when to advertise. Buying secures the inventory and runs the campaign.
+
+What is programmatic media buying?
+
+Using software and real-time auctions to buy ad impressions automatically.
+
+How do media buyers get paid?
+
+Usually through a fee or a percentage of media spend.
+
+Related Terms
+
+
+
+=== multiple-customer-management ===
+What Is Google MCM (Multiple Customer Management)?
+
+MCM Explained
+
+Google AdX is one of the largest sources of programmatic demand, but direct access is hard to get for small and mid-sized publishers. MCM solves this. An approved MCM partner, called the parent publisher, links to the child publisher in Google Ad Manager and handles monetization for them.
+
+MCM replaced Google's older Scaled Partner Management program. It gives Google clear visibility into who owns each site or app, because every child publisher is verified and linked by name. That helps keep the supply chain clean, and the child publisher's account appears correctly in sellers.json and ads.txt.
+
+There are two ways to link. In Manage Account, the partner runs the child's whole Ad Manager account, from ad units to reporting. In Manage Inventory, the child keeps its own account and the partner manages selected inventory inside the partner's network. The child gets paid by the partner, and Google pays the partner.
+
+For publishers, the choice of MCM partner matters as much as the AdX access itself. A good partner sets up ad units correctly, tunes floors and line items, watches for invalid traffic and pays on time.
+
+Before linking, publishers should ask about revenue share, payment terms, reporting access and which demand sources the partner adds beyond AdX.
+
+How MCM Works
+
+An MCM relationship is set up in four steps.
+
+Partner invites
+
+The MCM partner sends an invitation from Ad Manager to the publisher's business email.
+
+Publisher accepts
+
+The publisher accepts and verifies ownership of its sites or apps, and Google reviews the account.
+
+Ads.txt updated
+
+The publisher adds the partner's Google line with its own child publisher ID to ads.txt or app-ads.txt.
+
+Monetization starts
+
+The partner sets up ad units and line items and starts selling through AdX and other demand.
+
+Key Parts of MCM
+
+Parent and child
+
+The parent is the approved partner. The child is the publisher that owns the inventory.
+
+Manage Account
+
+The partner runs the full Ad Manager account on the publisher's behalf.
+
+Manage Inventory
+
+The publisher keeps its account, and the partner sells chosen inventory.
+
+Policy compliance
+
+Child publishers must follow Google's policies, or the partner and the child can both face action.
+
+A Worked Example
+
+The Scenario
+
+Say a regional news portal applies for direct AdX access and is turned down because its traffic is too small. It relies on AdSense and a few ad networks, and its eCPM is low.
+
+The portal links to an MCM partner like Adster through Manage Account. After verification and an ads.txt update, its inventory is sold through Google AdX alongside other demand, with floors and ad units managed by the partner.
+
+The portal now gets access to premium buyers it could not reach on its own, and its team spends less time on ad operations.
+
+How to Measure MCM
+
+eCPM: What AdX and other demand pay after linking.
+
+Fill rate: How much inventory gets sold through the partner.
+
+Revenue share: The share of revenue the publisher keeps.
+
+Invalid traffic: Policy and traffic quality flags in Ad Manager.
+
+Common MCM Mistakes
+
+Unvetted partners
+
+Pick an MCM partner with a clean record. A partner's policy issues can affect every child.
+
+Wrong ads.txt line
+
+The MCM line must include the child publisher ID. A generic line blocks demand.
+
+Policy blind spots
+
+Invalid traffic or content violations can get the account limited. Keep traffic clean.
+
+Unclear terms
+
+Agree on revenue share, payment timing and reporting access before linking.
+
+How Adster Helps
+
+Adster runs MCM operations for publishers who want access to Google AdX along with wider demand. Its Publisher Platform adds 10+ DSP integrations, private marketplaces and AI-tuned floors on top, for web, app and CTV inventory.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+MCM FAQs
+
+What is Google MCM?
+
+Multiple Customer Management is a Google Ad Manager program where an approved partner manages and sells ad inventory for other publishers.
+
+What is an MCM partner?
+
+A company approved by Google to manage inventory for other publishers. It is also called the parent publisher.
+
+What is the difference between Manage Account and Manage Inventory?
+
+In Manage Account, the partner runs the publisher's whole Ad Manager account. In Manage Inventory, the publisher keeps its account and the partner sells selected inventory.
+
+How do I get Google AdX access as a small publisher?
+
+The usual route is through a Google MCM partner, which can link your site or app and sell it through AdX.
+
+Related Terms
+
+
+
+=== native-advertising ===
+What Is Native Advertising?
+
+Native Advertising Explained
+
+A native ad looks like it belongs on the page. It appears as a headline, image and short text styled like the site's own content, inside a feed, a list of recommended articles or an app screen.
+
+In programmatic buying, native ads are built from parts. The advertiser supplies a title, image, description, logo and call to action, and each publisher assembles them in its own design using the OpenRTB Native standard. One campaign can then run across thousands of sites and apps.
+
+Native ads must be clearly labeled as sponsored or promoted. When they are, readers tend to engage more than with banners, because the ad doesn't interrupt what they came to read.
+
+How Native Advertising Works
+
+A programmatic native ad runs in four steps.
+
+Assets are uploaded
+
+The advertiser adds headlines, images, descriptions and a call to action to the DSP.
+
+A native slot loads
+
+A publisher's feed or widget requests a native ad with the fields and sizes it needs.
+
+The DSP bids
+
+The DSP sends a bid with the matching assets if the impression fits the campaign.
+
+The publisher renders it
+
+The publisher's own template displays the ad so it fits the page, with a sponsored label.
+
+The Main Native Ad Formats
+
+In-feed ads
+
+Cards between articles or posts in a content feed.
+
+Content recommendations
+
+Sponsored links in a recommended for you block under articles.
+
+Sponsored listings
+
+Promoted products inside search results on retail sites.
+
+Sponsored content
+
+Full articles made with or for an advertiser and labeled as sponsored.
+
+A Worked Example
+
+The Scenario
+
+Say an agency promotes an investing app to first-time investors. Banners on finance sites get low clicks, and the client wants more installs at a lower cost.
+
+The agency runs native in-feed ads through Adster DSP, with five headlines framed as questions investors ask and images of real app screens. It rotates the assets, keeps the top two by install rate and pauses sites with low viewability.
+
+How to Measure Native Advertising
+
+CTR: Clicks per impression, usually higher than display banners.
+
+Engagement: Time on the landing page after the click.
+
+Cost per action: What each install, lead or sale costs.
+
+Viewability: Whether the native card actually came into view.
+
+Common Native Advertising Mistakes
+
+Clickbait headlines
+
+Misleading titles get clicks that bounce and can break platform rules.
+
+Hiding the label
+
+Native ads must be marked as sponsored. Hiding it damages trust and can break advertising rules.
+
+One creative only
+
+Native performance depends on headlines and images. Test several and rotate.
+
+Weak landing pages
+
+A native click expects content. Sending it to a hard sales form wastes it.
+
+How Adster Helps
+
+Native works best as part of a full plan, not a separate buy. Adster DSP runs native alongside display, video and CTV in one white-label platform, so agencies can compare formats and shift budget in one place.
+
+Adster DSP
+
+A white-label DSP with display, video, native and CTV, supply from Google Authorized Buyers, OpenRTB partners and private marketplaces, and Google, Meta and programmatic in one console.
+
+Native Advertising FAQs
+
+What is an example of native advertising?
+
+A sponsored article card in a news feed, a promoted listing in shopping results or a sponsored link in a recommended for you widget.
+
+What is the difference between native ads and display ads?
+
+Display ads sit in fixed boxes like banners. Native ads match the style and format of the content around them.
+
+Are native ads effective?
+
+They usually get more engagement than banners because they don't interrupt the page, as long as they are clearly labeled.
+
+How are native ads bought programmatically?
+
+Through DSPs using the OpenRTB Native standard, which sends headlines, images and text that each publisher assembles in its own design.
+
+Related Terms
+
+
+
+=== offerwall ===
+What Is an Offerwall?
+
+Offerwall Explained
+
+Offerwalls are a form of rewarded advertising, common in mobile games and reward apps. Instead of watching one ad, the user picks from a menu of offers and earns coins, gems or other rewards for completing them.
+
+Advertisers pay for the completed action, usually on a CPA or cost-per-engagement basis, and the app developer earns a share. Because the offers are worth more to advertisers than a single impression, offerwalls can earn more per engaged user than most other formats.
+
+Offerwalls sit alongside rewarded video and interstitials in an app's ad mix. Rewarded video gives a small reward for a short view, while the offerwall suits users willing to do more for a bigger reward.
+
+Quality matters. Weak offerwalls attract low-intent installs that advertisers later reject, which leads to clawbacks and lower payouts. Platform rules also apply, especially for incentivized installs on app stores.
+
+How Offerwall Works
+
+An offerwall works in four steps.
+
+User opens the wall
+
+A button or store screen opens the offerwall inside the app.
+
+Offers are listed
+
+The offerwall provider shows tasks with the reward for each.
+
+User completes a task
+
+They install an app, reach a level or fill a survey.
+
+Reward is paid
+
+The provider confirms completion and the app credits the reward.
+
+What Moves Offerwall Revenue
+
+Easy to find
+
+Entry points near the in-app store get more opens.
+
+Exchange rate
+
+Fair rewards keep users coming back.
+
+Fill and quality
+
+More relevant offers lift completions.
+
+Engaged players
+
+Engaged users finish more and higher-value tasks.
+
+A Worked Example
+
+The Scenario
+
+Say a casual puzzle game earns mostly from rewarded video, with an ARPDAU of about $0.03. It adds an offerwall behind a coins button in its store.
+
+About 5% of daily players open it and 1% complete an offer, but each completion pays far more than a video view. Total ad revenue rises, and the developer tunes rewards so the wall does not replace in-app purchases.
+
+How to Measure Offerwall
+
+ARPDAU: Ad revenue per daily active user.
+
+Open rate: Users who open the wall.
+
+Completion rate: Opens that finish an offer.
+
+eCPM: Revenue per 1,000 impressions.
+
+Common Offerwall Mistakes
+
+Hiding the entry point
+
+Users cannot use a wall they cannot find.
+
+Unfair rewards
+
+Low payouts make users stop trying.
+
+Ignoring quality
+
+Low-quality installs lead to rejected payouts.
+
+Breaking store rules
+
+Some incentivized offers break app store policies.
+
+How Adster Helps
+
+Adster helps app developers grow ad revenue across rewarded, interstitial, banner and native formats, with mediation, more demand partners and reporting in one place.
+
+Adster Publisher Platform
+
+Monetize web, app and CTV inventory with 10+ DSP integrations, private marketplaces, direct deals and AI-driven bid optimization, dynamic floors and refresh rates.
+
+Offerwall FAQs
+
+What is an offerwall?
+
+An in-app list of tasks that users complete to earn rewards.
+
+How do publishers earn from offerwalls?
+
+Advertisers pay for completed actions, and the app earns a share.
+
+What is the difference between an offerwall and rewarded video?
+
+Rewarded video gives a small reward for watching an ad. An offerwall gives bigger rewards for completing tasks.
+
+Are offerwalls allowed on app stores?
+
+Yes, but incentivized installs and rewards must follow each store's rules.
+
+Related Terms
+
+
+
+=== onsite-vs-offsite-retail-media ===
+Onsite vs Offsite Retail Media: What Is the Difference?
+
+Onsite vs Offsite Retail Media Explained
+
+A retail media network can sell two kinds of reach. Onsite reach is the retailer's own traffic: people searching and browsing its app and site. Offsite reach is everyone else, found through the retailer's data on what shoppers buy, then targeted on the open web, social platforms and CTV.
+
+Onsite is where most retailers start. Sponsored products, sponsored brands and banners appear right next to the buy button, so they tend to drive sales quickly and are easy to measure. The limit is scale. Onsite ads can only reach people already on the platform, and too many ads can crowd the shopping experience.
+
+Offsite extends that reach. A brand can target people who bought a related product, or who browsed a category but did not buy, on other channels.
+
+Because the retailer can match ad exposure to later purchases, offsite campaigns still get closed-loop measurement. It needs more setup, such as data partnerships, a clean room and a DSP connection.
+
+For most retailers, the order is clear. They start with onsite sponsored products, because the inventory is already there and results show up quickly. Once brands trust the numbers, they add onsite banners and brand stores, then offsite campaigns for brands that want more reach.
+
+Offsite usually needs partners to run the media, such as a DSP, social platforms and CTV, plus strong privacy controls on shopper data. Retailers that build onsite well first tend to find offsite easier to sell, because brands already know what the retailer's data can do.
+
+How Onsite vs Offsite Retail Media Works
+
+Onsite and offsite work together in four steps.
+
+Shopper data is gathered
+
+The retailer collects first-party data on searches, views and purchases.
+
+Onsite ads run
+
+Brands buy sponsored listings and banners shown to shoppers on the platform.
+
+Audiences go offsite
+
+Shopper segments are used to target ads on other sites, social and CTV.
+
+Sales are matched
+
+Both onsite and offsite ad exposure are linked back to purchases.
+
+Onsite vs Offsite at a Glance
+
+Onsite reach
+
+On the retailer's own site, app and search results.
+
+Offsite reach
+
+On other websites, apps, social platforms and CTV.
+
+Onsite strength
+
+Very close to purchase, fast results and simple to measure.
+
+Offsite strength
+
+Much wider reach, with the retailer's data for targeting.
+
+A Worked Example
+
+The Scenario
+
+Say a grocery delivery app runs sponsored listings for brands on its own platform. Brands like the sales results, but some want to reach more households than the app's daily users.
+
+The app keeps onsite sponsored products as the core, then tests offsite campaigns that use its shopper segments, such as recent buyers of baby care products, on other channels.
+
+Using Adster's Retail Media Platform for onsite ads under its own brand, the app grows ad revenue while giving brands more reach and measuring both onsite and offsite results.
+
+How to Measure Onsite vs Offsite Retail Media
+
+ROAS: Sales per unit of spend, onsite and offsite.
+
+Attributed sales: Purchases linked to each channel.
+
+Incrementality: Sales that would not have happened without the ads.
+
+New-to-brand: New customers reached through each channel.
+
+Common Onsite vs Offsite Retail Media Mistakes
+
+Crowding onsite
+
+Too many onsite ads hurt the shopping experience and conversion.
+
+Offsite without data rules
+
+Sharing shopper data without consent and clear rules creates privacy risk.
+
+Mixed measurement
+
+Using different attribution rules for onsite and offsite makes them hard to compare.
+
+Ignoring incrementality
+
+High ROAS onsite can include sales that would have happened anyway.
+
+How Adster Helps
+
+Adster's white-label Retail Media Platform lets marketplaces and retailers sell sponsored listings, banners, video and brand stores on their own app and site, under their own brand, as one partner across buy side, sell side and retail media.
+
+Adster Retail Media Platform
+
+Sell sponsored listings, banners, video and brand stores to the brands and sellers on your marketplace, under your own brand.
+
+Onsite vs Offsite Retail Media FAQs
+
+What is onsite retail media?
+
+Ads shown on a retailer's own site or app, such as sponsored listings, search ads and banners.
+
+What is offsite retail media?
+
+Ads that use a retailer's shopper data but run on other sites, social media or streaming TV.
+
+Which is better, onsite or offsite retail media?
+
+Onsite drives fast, measurable sales close to purchase. Offsite adds reach. Most brands use both.
+
+How is offsite retail media measured?
+
+The retailer matches people who saw the ad with later purchases, often through a clean room, for closed-loop results.
+
+Related Terms
